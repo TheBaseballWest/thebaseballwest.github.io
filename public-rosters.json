@@ -3232,6 +3232,415 @@
       ],
       "source": "https://goseattleu.com/sports/baseball/roster?view=table",
       "team": "sea"
+    },
+    {
+      "coaches": [
+        {
+          "name": "Donegal Fergus",
+          "role": "Head Coach"
+        },
+        {
+          "name": "Sean Isaac",
+          "role": "Pitching Coach"
+        },
+        {
+          "name": "Eli Orona",
+          "role": "Assistant Coach"
+        },
+        {
+          "name": "Dan Cox",
+          "role": "Recruiting Coordinator"
+        },
+        {
+          "name": "Taylor Hunt",
+          "role": "Director of Operations"
+        },
+        {
+          "name": "Robbie Duchesne",
+          "role": "Assistant Pitching Coach"
+        },
+        {
+          "name": "Christian Dicochea",
+          "role": "Infield Coach"
+        },
+        {
+          "name": "Griffin Williams",
+          "role": "Catching Coordinator"
+        },
+        {
+          "name": "Derek Stoetzer",
+          "role": "Assistant General Manager"
+        },
+        {
+          "name": "Dylan Singh",
+          "role": "Pitching Development Coach"
+        },
+        {
+          "name": "Vance Watkins",
+          "role": "Player Development Coach"
+        },
+        {
+          "name": "Brad Haskell",
+          "role": "Analytics Coordinator"
+        }
+      ],
+      "head_coach_count": 1,
+      "players": [
+        {
+          "class": "Junior",
+          "history": [],
+          "id": "f1dfc7b72b6ad24e56c1e24b",
+          "jersey": "0",
+          "name": "Matt Moreno",
+          "position": "INF/RHP"
+        },
+        {
+          "class": "Sophomore",
+          "history": [],
+          "id": "983a05fafc13dc128146f8ff",
+          "jersey": "2",
+          "name": "Alex Gamboa",
+          "position": "INF"
+        },
+        {
+          "class": "Freshman",
+          "history": [],
+          "id": "8b668704833247bcb6537605",
+          "jersey": "3",
+          "name": "Shaw Jenkins",
+          "position": "INF"
+        },
+        {
+          "class": "Sophomore",
+          "history": [],
+          "id": "aca251ff32ac7fe36a8cf688",
+          "jersey": "4",
+          "name": "Andrew Mhoon",
+          "position": "INF"
+        },
+        {
+          "class": "Senior",
+          "history": [],
+          "id": "e956f4c0fcda1ef480c386b8",
+          "jersey": "5",
+          "name": "JD Dunn",
+          "position": "OF"
+        },
+        {
+          "class": "Graduate Student",
+          "history": [],
+          "id": "416810b8cd103266930c5a89",
+          "jersey": "6",
+          "name": "Andrew Estrella",
+          "position": "IF"
+        },
+        {
+          "class": "Freshman",
+          "history": [],
+          "id": "f7aed7c06c54d388187f45d7",
+          "jersey": "7",
+          "name": "Blake Killinger",
+          "position": "RHP"
+        },
+        {
+          "class": "Graduate Student",
+          "history": [],
+          "id": "058ffd0f9b0ac41fa40bb120",
+          "jersey": "8",
+          "name": "Gavin Jacobsen",
+          "position": "LHP"
+        },
+        {
+          "class": "Junior",
+          "history": [],
+          "id": "41b08efc1a134691461f5272",
+          "jersey": "9",
+          "name": "Johnny Casale",
+          "position": "OF/LHP"
+        },
+        {
+          "class": "Sophomore",
+          "history": [],
+          "id": "cc69ed37589a1895885105d6",
+          "jersey": "11",
+          "name": "Nate Stiveson",
+          "position": "UTIL"
+        },
+        {
+          "class": "Sophomore",
+          "history": [],
+          "id": "8c39f77f6162d3a7c8b484f1",
+          "jersey": "12",
+          "name": "Max Schneider",
+          "position": "RHP"
+        },
+        {
+          "class": "Sophomore",
+          "history": [],
+          "id": "0f213c5c10419037ff4d500d",
+          "jersey": "13",
+          "name": "Caleb Sweeney",
+          "position": "LHP"
+        },
+        {
+          "class": "Junior",
+          "history": [],
+          "id": "26548b005140d651f3f31df5",
+          "jersey": "14",
+          "name": "Braden Burness",
+          "position": "RHP"
+        },
+        {
+          "class": "Sophomore",
+          "history": [],
+          "id": "1fabefe09985242d08d69901",
+          "jersey": "15",
+          "name": "Richie Klosek",
+          "position": "OF/1B"
+        },
+        {
+          "class": "Junior",
+          "history": [],
+          "id": "535612c7a79e49a12f16dfee",
+          "jersey": "16",
+          "name": "Jake Lyall",
+          "position": "C"
+        },
+        {
+          "class": "Junior",
+          "history": [],
+          "id": "f40e21c2cfc2b1ddba5daeec",
+          "jersey": "17",
+          "name": "Lucas Geren",
+          "position": "RHP"
+        },
+        {
+          "class": "Freshman",
+          "history": [],
+          "id": "65c3f72838e30bb5ff66be1d",
+          "jersey": "19",
+          "name": "Charlie Ushijima",
+          "position": "RHP"
+        },
+        {
+          "class": "Junior",
+          "history": [],
+          "id": "f1e4e891b82300630f6c5bca",
+          "jersey": "20",
+          "name": "Noah Malone",
+          "position": "OF"
+        },
+        {
+          "class": "Junior",
+          "history": [],
+          "id": "d754ff1b15c8917afac9be21",
+          "jersey": "21",
+          "name": "Niko Riera",
+          "position": "RHP"
+        },
+        {
+          "class": "Sophomore",
+          "history": [],
+          "id": "4dec1df0d5d33fc5aff8cc8d",
+          "jersey": "22",
+          "name": "Eric Erdmann",
+          "position": "1B/RHP"
+        },
+        {
+          "class": "Sophomore",
+          "history": [],
+          "id": "a4f9d2e7d2760cf8ddea1358",
+          "jersey": "23",
+          "name": "Will Kaczynski",
+          "position": "RHP"
+        },
+        {
+          "class": "Senior",
+          "history": [],
+          "id": "d37cd0923568cb6cc7e327d6",
+          "jersey": "24",
+          "name": "Adam Behrens",
+          "position": "RHP"
+        },
+        {
+          "class": "Senior",
+          "history": [],
+          "id": "2fb355a468dd9e6e382b773b",
+          "jersey": "25",
+          "name": "Brock Leitgeb",
+          "position": "C"
+        },
+        {
+          "class": "Redshirt Sophomore",
+          "history": [],
+          "id": "cd3b8d4d72b4f434f6eae9dd",
+          "jersey": "26",
+          "name": "Matt Champion",
+          "position": "INF/RHP"
+        },
+        {
+          "class": "Freshman",
+          "history": [],
+          "id": "25195ff993a75f44f3733914",
+          "jersey": "27",
+          "name": "Sawyer Nelson",
+          "position": "INF"
+        },
+        {
+          "class": "Senior",
+          "history": [],
+          "id": "b7ce7892a50cdf601e767e52",
+          "jersey": "28",
+          "name": "Cole Stucky",
+          "position": "RHP"
+        },
+        {
+          "class": "Junior",
+          "history": [],
+          "id": "03be72f1428f359449af0808",
+          "jersey": "29",
+          "name": "Donnie Morgan",
+          "position": "OF /LHP"
+        },
+        {
+          "class": "Sophomore",
+          "history": [],
+          "id": "78cb802fddd69b291a75ecea",
+          "jersey": "30",
+          "name": "Travis Friend",
+          "position": "OF"
+        },
+        {
+          "class": "Senior",
+          "history": [],
+          "id": "a531fbd9e9887233fbe9faa2",
+          "jersey": "31",
+          "name": "Alec Johnson",
+          "position": "LHP"
+        },
+        {
+          "class": "Junior",
+          "history": [],
+          "id": "79a9dc7f0acb86a69bdd4263",
+          "jersey": "32",
+          "name": "Cam Casado",
+          "position": "1B"
+        },
+        {
+          "class": "Junior",
+          "history": [],
+          "id": "2891f036594f1c1df76e64b8",
+          "jersey": "33",
+          "name": "Theo Kim",
+          "position": "INF"
+        },
+        {
+          "class": "Senior",
+          "history": [],
+          "id": "5d102799a1245c655f0a88f6",
+          "jersey": "34",
+          "name": "Zach Wadas",
+          "position": "OF/1B"
+        },
+        {
+          "class": "Sophomore",
+          "history": [],
+          "id": "cf1b5460d40d55341a904e81",
+          "jersey": "35",
+          "name": "Jordan Ortiz",
+          "position": "C"
+        },
+        {
+          "class": "Freshman",
+          "history": [],
+          "id": "f37c1345bb56430a8f2360ed",
+          "jersey": "36",
+          "name": "Ari Silva",
+          "position": "LHP"
+        },
+        {
+          "class": "Junior",
+          "history": [],
+          "id": "5155b0e42a913994ca36c6ec",
+          "jersey": "37",
+          "name": "Corbin Giesen",
+          "position": "RHP"
+        },
+        {
+          "class": "Junior",
+          "history": [],
+          "id": "8975a405a09e2a199b0858f4",
+          "jersey": "38",
+          "name": "Andrew Phillips",
+          "position": "RHP"
+        },
+        {
+          "class": "Junior",
+          "history": [],
+          "id": "1cb5128f2f1a0c3a2c758d56",
+          "jersey": "40",
+          "name": "Brayden Flores",
+          "position": "INF"
+        },
+        {
+          "class": "Freshman",
+          "history": [],
+          "id": "9099d247ffb1b75151391d78",
+          "jersey": "41",
+          "name": "Colten Landen",
+          "position": "RHP"
+        },
+        {
+          "class": "Freshman",
+          "history": [],
+          "id": "3c3b8686596150f411f4fca9",
+          "jersey": "42",
+          "name": "Branson Wade",
+          "position": "RHP"
+        },
+        {
+          "class": "Freshman",
+          "history": [],
+          "id": "795baae65ded55ba7c26d5f0",
+          "jersey": "45",
+          "name": "Luca Marucci",
+          "position": "C"
+        },
+        {
+          "class": "Freshman",
+          "history": [],
+          "id": "2ec6c4a4617e2b8bd9369db7",
+          "jersey": "46",
+          "name": "Ryan Bresaw",
+          "position": "RHP"
+        },
+        {
+          "class": "Freshman",
+          "history": [],
+          "id": "7fb58bd31e68b251cd8c5dd5",
+          "jersey": "47",
+          "name": "Holden Newhouse",
+          "position": "RHP"
+        },
+        {
+          "class": "Redshirt Senior",
+          "history": [],
+          "id": "bcef75b41d467a0eeed17901",
+          "jersey": "55",
+          "name": "Lucas Gabay",
+          "position": "INF"
+        },
+        {
+          "class": "Sophomore",
+          "history": [],
+          "id": "1f70fa8737097f8df0a640a0",
+          "jersey": "99",
+          "name": "Win Gurney",
+          "position": "OF/1B"
+        }
+      ],
+      "source": "https://lmulions.com/sports/baseball/roster",
+      "team": "lmu"
     }
   ]
 }
