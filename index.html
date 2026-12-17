@@ -1,91 +1,305 @@
-<!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#111e2e"><meta name="description" content="Independent West Coast Conference baseball power rankings — 2027 prototype."><title>The Baseball West | 2027 Baseball Power Rankings</title><style>:root{font-family:Inter,-apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif;line-height:1.45;color:#172630;background:#f3f5f5;--ink:#172630;--muted:#667580;--navy:#111e2e;--line:#dfe5e6;--green:#147b4d;--red:#bd3c3c;--gold:#d0af6a}
-*{box-sizing:border-box}body{margin:0}button,select,a{font:inherit}button{cursor:pointer}button:focus-visible,a:focus-visible,select:focus-visible{outline:3px solid #3879ad;outline-offset:3px}header{background:var(--navy);color:white;border-bottom:3px solid #bfa05d}.header-inner{max-width:1040px;margin:auto;min-height:76px;padding:14px 24px;display:flex;align-items:center;justify-content:space-between;gap:20px}.brand{display:flex;align-items:center;gap:12px;text-decoration:none;color:#e4c987;font-weight:800;font-size:13px;letter-spacing:2px;line-height:1.15}.brand-bottom{display:block;font-size:22px;color:white;letter-spacing:3px}.mark{width:35px;height:35px;position:relative;border:2px solid #d6ba78;transform:rotate(45deg);border-radius:5px;display:grid;place-items:center}.mark i{width:19px;height:19px;border:1px solid #d6ba78;border-radius:3px}.mark b{width:5px;height:5px;background:#d6ba78;position:absolute;bottom:4px;right:4px}.navlink{color:#bfc9d1;text-decoration:none;font-weight:600;font-size:14px;padding:10px 12px}.navlink:hover,.navlink.active{color:#fff}.navlink.active{border-bottom:2px solid #d6ba78}
-main{max-width:1040px;margin:auto;padding:28px 24px 45px}.heading{margin-bottom:24px}.overline{font-size:12px;letter-spacing:1.8px;font-weight:800;color:#536a70}.overline span{color:#aab4b7;margin:0 3px}h1{margin:8px 0 4px;font-size:clamp(32px,4.3vw,54px);letter-spacing:-2px;line-height:1.07;font-weight:800}h2,h3,p{margin-top:0}.heading-sub{display:flex;align-items:center;justify-content:space-between;gap:14px;flex-wrap:wrap}.heading-sub p{margin:8px 0 0;color:var(--muted);font-size:16px}.demo{display:inline-flex;align-items:center;background:#f6eacb;color:#795b17;border-radius:4px;padding:5px 9px;font-size:12px;font-weight:800;letter-spacing:.55px}.mobile-break{display:none}.rankings-panel{border:1px solid var(--line);border-radius:12px;background:white;overflow:hidden;box-shadow:0 4px 20px #1c344508}.panel-top{padding:20px 24px 16px}.section-head{display:flex;align-items:center;justify-content:space-between;gap:12px}.section-head h2{margin:0;font-size:20px;letter-spacing:-.45px}.sort-label{font-size:13px;color:var(--muted);display:flex;align-items:center;gap:8px}.sort-label select{border:1px solid #cdd7d9;padding:8px 10px;border-radius:7px;background:white;color:var(--ink);font-size:14px;max-width:155px}.legend{display:flex;align-items:center;gap:28px;margin-top:16px}.spectrum{flex:1;max-width:440px}.spectrum-colors{height:7px;border-radius:5px;background:linear-gradient(90deg,#d34c4c,#e6b63f 50%,#23905d)}.scale,.marker-key{display:flex;justify-content:space-between;color:var(--muted);font-size:12px;gap:8px}.scale{margin-top:5px}.marker-key{flex-wrap:wrap;gap:15px;align-items:center}.marker-key span{display:flex;align-items:center;gap:6px;white-space:nowrap}.key-circle,.key-diamond{width:11px;height:11px;display:inline-block;border:2px solid #203e3b}.key-circle{background:#203e3b;border-radius:50%}.key-diamond{transform:rotate(45deg);background:#fff}.table-header{background:#f3f6f6;padding:10px 24px;display:flex;justify-content:space-between;font-size:11px;font-weight:800;letter-spacing:1.2px;color:#61727c;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}.team{border-bottom:1px solid var(--line)}.team:last-child{border:0}.team-button{width:100%;border:0;background:white;text-align:left;display:block;padding:15px 24px;color:var(--ink)}.team-button:hover,.player-button:hover{background:#f7faf9}.team-button[aria-expanded=true]{background:#f7faf9}.team-top{display:grid;grid-template-columns:32px 48px minmax(0,1fr) auto 18px;gap:12px;align-items:center}.rank{font-size:22px;font-weight:750;color:#657581;font-variant-numeric:tabular-nums}.team-logo{border-radius:9px;width:48px;height:48px;display:grid;place-items:center;background:var(--team);color:white;font-size:15px;font-weight:850;letter-spacing:-.5px}.team-name{font-size:19px;font-weight:750;line-height:1.15;letter-spacing:-.35px}.team-meta{font-size:13px;color:var(--muted);margin-top:4px;display:flex;gap:9px;flex-wrap:wrap;align-items:center}.trend{font-size:13px;font-weight:700;white-space:nowrap}.up{color:var(--green)}.down{color:var(--red)}.flat{color:var(--muted)}.score{text-align:right;font-size:27px;line-height:1;font-weight:800;letter-spacing:-1.1px;font-variant-numeric:tabular-nums;color:var(--score)}.score-label{font-size:11px;font-weight:600;letter-spacing:.2px;color:var(--muted);display:block;margin-top:5px}.chevron{width:10px;height:10px;border:solid #6e7d85;border-width:0 2px 2px 0;transform:rotate(45deg);margin:auto}.team-button[aria-expanded=true] .chevron{transform:rotate(225deg)}.team-bar{margin:11px 30px 0 92px}.bar{height:18px;position:relative;margin:0 8px}.track,.fill,.forecast-link{position:absolute;top:6px;height:7px;border-radius:6px}.track{width:100%;background:linear-gradient(90deg,#edc5c3,#f4e3ad 50%,#b3dfca)}.fill{width:var(--current);background:var(--score)}.forecast-link{left:var(--lo);width:var(--difference);border-top:2px dashed var(--project);height:0;top:9px;border-radius:0;z-index:2}.current-marker,.project-marker{position:absolute;left:var(--current);top:9px;width:15px;height:15px;transform:translate(-50%,-50%);background:var(--score);border:2px solid white;box-shadow:0 0 0 1px var(--score);border-radius:50%;z-index:3}.project-marker{left:var(--projected);background:white;border:2px solid var(--project);box-shadow:none;border-radius:1px;width:12px;height:12px;transform:translate(-50%,-50%) rotate(45deg);z-index:4}.bar-caption{display:flex;justify-content:space-between;gap:10px;color:var(--muted);font-size:13px;margin-top:3px}.bar-caption strong{font-weight:700;color:var(--ink)}.expanded{padding:16px 24px 23px 116px;background:#f6f8f7;border-top:1px solid #e5ebea}.expanded[hidden]{display:none}.metrics{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-bottom:14px}.metric{background:white;padding:12px 14px;border:1px solid var(--line);border-radius:8px;color:var(--muted);font-size:13px}.metric strong{display:block;color:var(--ink);font-size:22px;letter-spacing:-.6px}.tabs{display:flex;gap:5px;padding:4px;background:#e5ecea;border-radius:8px;margin:14px 0}.tab{flex:1;background:transparent;color:#46585b;border:0;border-radius:6px;padding:10px 4px;font-weight:650;font-size:14px}.tab[aria-pressed=true]{background:white;color:#165e43;box-shadow:0 1px 3px #0001}.players{background:white;border:1px solid var(--line);border-radius:9px;overflow:hidden}.player-button{background:white;border:0;border-bottom:1px solid var(--line);width:100%;text-align:left;padding:13px 14px;color:var(--ink)}.player-button:last-child{border:0}.player-top{display:flex;align-items:center;gap:10px}.player-rank{width:20px;color:var(--muted);font-weight:700}.player-info{flex:1;min-width:0}.player-info strong{font-size:16px}.player-info small{display:block;font-size:13px;color:var(--muted)}.player-score{font-weight:800;font-size:20px;color:var(--score)}.player-bar{margin:10px 0 0 30px}.confidence{font-size:13px;color:var(--muted);margin-top:12px}.details-link{color:#176d4c;background:transparent;border:1px solid #b7d3c6;border-radius:6px;padding:8px 12px;font-size:14px;font-weight:700;margin:0 0 12px}.panel-foot{background:#f5f7f7;padding:13px 24px;font-size:13px;color:var(--muted);border-top:1px solid var(--line)}.methodology{scroll-margin-top:20px;margin-top:42px}.methodology h2{font-size:30px;margin:6px 0 12px;letter-spacing:-1px}.methodology p{max-width:800px;color:#4a5c68}.method-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:20px 0}.detail-card,.method-card{border:1px solid var(--line);background:white;border-radius:10px;padding:20px}.method-card h3{margin-bottom:14px;font-size:17px}.weight{display:flex;justify-content:space-between;font-size:14px;gap:8px;margin:8px 0}.weight-track{height:5px;background:#e4ece8;border-radius:8px}.weight-track div{height:100%;background:#267d5d;border-radius:8px}.detail-card p:last-child{margin-bottom:0}footer{background:var(--navy);color:#b9c5cf}.footer-inner{max-width:1040px;margin:auto;padding:30px 24px 40px;font-size:13px}.footer-inner strong{color:#e4c987;letter-spacing:1.25px}.footer-inner p{margin:8px 0}.footer-inner span{color:#96a7b7}
-dialog{border:1px solid var(--line);border-radius:14px;padding:0;width:min(620px,calc(100% - 20px));max-height:90dvh;overflow:auto;box-shadow:0 12px 48px #0004;color:var(--ink)}dialog::backdrop{background:#111e2e99}.profile-inner{padding:25px}.profile-top{display:flex;justify-content:space-between;align-items:start;gap:15px}.profile-top h2{font-size:28px;line-height:1.13;margin:7px 0}.close{border:1px solid var(--line);border-radius:50%;width:37px;height:37px;background:white;font-size:25px;line-height:1;color:#43515a}.profile-score{display:flex;gap:20px;margin:18px 0;font-size:13px;color:var(--muted);flex-wrap:wrap}.profile-score strong{display:block;font-size:27px;color:var(--ink);letter-spacing:-.7px}.profile-inner canvas{display:block;width:100%;height:200px;margin:14px 0}.chart-legend{display:flex;gap:16px;font-size:13px;color:var(--muted)}.chart-legend i{display:inline-block;width:19px;border-top:2px solid #177e52;vertical-align:middle}.chart-legend i.dashed{border-top:2px dashed #54758d}.stat-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-bottom:16px}.stat-grid div{background:#f2f5f4;padding:12px;border-radius:7px;color:var(--muted);font-size:13px}.stat-grid strong{display:block;color:var(--ink);font-size:21px}.profile-note{color:#5a6972;font-size:13px;margin:0}
-@media(max-width:685px){.header-inner{padding:14px 15px;min-height:70px;gap:9px}.brand{gap:10px;font-size:10px;letter-spacing:1.5px}.brand-bottom{font-size:17px;letter-spacing:2px}.mark{width:29px;height:29px}.mark i{width:15px;height:15px}.navlink{font-size:12px;padding:9px 5px}.header-inner nav{display:flex;gap:5px}main{padding:22px 12px 30px}.heading{padding:0 4px;margin-bottom:20px}h1{font-size:35px;letter-spacing:-1.4px}.heading-sub{gap:8px}.heading-sub p{font-size:14px}.demo{font-size:10px;padding:5px 6px}.panel-top{padding:14px}.section-head h2{font-size:18px}.sort-label{font-size:0}.sort-label select{font-size:13px;padding:7px;max-width:139px}.legend{display:block;margin-top:15px}.marker-key{margin-top:12px;gap:8px;justify-content:space-between;font-size:11px}.table-header{padding:9px 14px}.team-button{padding:14px 12px}.team-top{grid-template-columns:22px 39px minmax(0,1fr) auto 12px;gap:7px}.rank{font-size:19px}.team-logo{width:39px;height:39px;font-size:13px}.team-name{font-size:16px}.team-meta{gap:5px;font-size:12px}.trend{font-size:12px}.score{font-size:23px}.score-label{font-size:10px}.team-bar{margin:10px 0 0 29px}.bar-caption{font-size:11px}.expanded{padding:13px 12px}.metric{padding:9px;font-size:12px}.metric strong{font-size:20px}.player-button{padding:12px 9px}.player-info strong{font-size:15px}.player-info small{font-size:12px}.panel-foot{padding:13px 14px;font-size:12px}.method-grid{grid-template-columns:1fr}.methodology{margin-top:28px;padding:0 4px}.methodology h2{font-size:26px}.profile-inner{padding:18px}.profile-top h2{font-size:25px}.stat-grid{grid-template-columns:repeat(2,1fr)}.footer-inner{padding:24px 16px}.mobile-break{display:block}}
-@media(prefers-reduced-motion:no-preference){.team-button,.player-button{transition:background .15s}.tab{transition:background .15s}} 
-.bar{height:23px}.track,.fill{top:10px}.forecast-link{top:13px}.current-marker,.project-marker{top:13px}.project-marker.near{top:3px;width:10px;height:10px}
-@media(max-width:380px){.team-meta{gap:4px}.team-meta .trend{font-size:11px}.team-top{gap:5px}.team-name{font-size:15px}.team-logo{width:35px;height:35px}.team-top{grid-template-columns:18px 35px minmax(0,1fr) auto 10px}}
-</style></head>
-<body><header><div class="header-inner"><a class="brand" href="#" aria-label="The Baseball West home"><span class="mark"><i></i><b></b></span><span>THE BASEBALL<span class="brand-bottom">WEST</span></span></a><nav aria-label="Main navigation"><a href="#rankings" class="navlink active">Rankings</a><a href="#methodology" class="navlink">Methodology</a></nav></div></header>
-<main id="app"><section class="heading" id="rankings"><div class="overline">2027 SEASON <span>·</span> NCAA DIVISION I</div><h1>WCC Baseball<br class="mobile-break"> Power Rankings</h1><div class="heading-sub"><p>West Coast Conference <span class="dot">·</span> 9 teams</p><span class="demo">PRESEASON DEMO</span></div><p style="margin-top:12px;color:#795b17;font-weight:650">Prototype preview — all rankings and statistics below are fictional. Verified 2027 data is not yet available.</p></section>
-<section class="rankings-panel" aria-label="Team rankings"><div class="panel-top"><div class="section-head"><h2>Team rankings</h2><label class="sort-label">Sort by <select id="sort"><option value="current">Current score</option><option value="projected">Projection</option><option value="momentum">Momentum</option></select></label></div><div class="legend"><div class="spectrum"><div class="spectrum-colors"></div><div class="scale"><span>0 · Struggling</span><span>50 · Average</span><span>100 · Elite</span></div></div><div class="marker-key"><span><i class="key-circle"></i> Current</span><span><i class="key-diamond"></i> Projected</span><span><b class="trend up">▲</b> Rank movement</span></div></div></div>
-<div class="table-header"><span>RANK / TEAM</span><span>POWER SCORE</span></div><div id="teams"></div><div class="panel-foot">All scores, records, player identities and charts are fictional examples.</div></section>
-<section id="methodology" class="methodology"><div class="overline">HOW IT WORKS</div><h2>Transparent by design.</h2><p>Power scores combine multiple dimensions of baseball performance — not just wins and losses. All examples on this site use synthetic inputs; no 2027 results are represented.</p><div class="method-grid" id="methods"></div><div class="detail-card"><h3>Current vs. projected</h3><p>Current score is a weighted mean of normalized 0–100 component scores. The intended production projection will blend current performance, historical potential and remaining schedule outlook. This preview uses precomputed fictional forecasts. Forecasts are estimates, not guarantees.</p><p>Momentum indicates change from the previous published snapshot. Rank movement is calculated from the same snapshots. Coaching is intentionally more stable and should be refreshed monthly once verified data is available.</p><p>In the production model, position players and pitchers will be normalized by role, with small samples shrunk toward historical or league averages. Unverified or missing statistics must not be treated as zero.</p><p><strong>Data source plan:</strong> Official university athletics schedules, rosters, stats, box scores and recaps; conference and NCAA statistics for reconciliation. The prototype does not collect live data.</p></div></section></main>
-<footer><div class="footer-inner"><strong>THE BASEBALL WEST</strong><p>Independent baseball analytics. Not affiliated with the WCC, NCAA or its member institutions.</p><span>2027 prototype · Demo only</span></div></footer>
-<dialog id="profile"><div id="profile-content"></div></dialog><script type="module">const WEIGHTS={
-  team: [['Pitching',25],['Offense',25],['Strength of schedule',15],['Coaching',10],['Record',10],['Defense',10],['Roster potential',5]],
-  Fielders:[['On-base & slugging',25],['Adjusted offense',20],['Contact',10],['Plate discipline',10],['Defense',15],['Baserunning',10],['Consistency & opponent quality',10]],
-  Pitchers:[['Run prevention',25],['WHIP',20],['Strikeout-to-walk',20],['Opponent batting',10],['Workload',10],['Opponent quality',10],['Consistency',5]],
-  Coaches:[['Program history',25],['Player development',25],['Relative performance',20],['Game management',15],['Roster retention',10],['Postseason',5]]
-};
-const clamp=n=>Math.max(0,Math.min(100,n));
-const round=n=>Math.round(n*10)/10;
-function ranked(entities,type){return [...entities].sort((a,b)=>a.rank-b.rank)}
-const color=n=>n>=85?'#178552':n>=70?'#508b36':n>=55?'#a17a16':n>=40?'#c47725':'#c34444';
-const level=n=>n>=85?'Elite':n>=70?'Strong':n>=55?'Competitive':n>=40?'Below average':'Struggling';
-
-const dataset={"schemaVersion":1,"season":2027,"conference":"WCC","status":"illustrative","source":null,"snapshot":"fictional sample snapshot","teams":[{"id":"sm","name":"Saint Mary’s","components":[96,94,92,95,93,93,94],"confidence":60,"meta":"Gaels","stats":{"Overall":"8–2","Conference":"3–0"},"history":[83,91,86,89],"mascot":"Gaels","abbr":"SM","color":"#a61936","record":"8–2","conferenceRecord":"3–0","groups":{"Fielders":[{"id":"sm-fielders-1","name":"Demo SS 1","components":[99,97,95,98,96,97,97],"confidence":82,"meta":"SS · .354 AVG","stats":{"AVG":".354","OPS":"1.003","HR":4,"RBI":17,"PA":30,"SB":4},"history":[86,94,89,92],"current":97.3,"projected":97.6,"momentum":5.3,"rank":1,"move":1},{"id":"sm-fielders-2","name":"Demo CF 2","components":[96,94,92,95,93,94,94],"confidence":72,"meta":"CF · .349 AVG","stats":{"AVG":".349","OPS":"0.987","HR":4,"RBI":17,"PA":38,"SB":4},"history":[90,98,93,96],"current":94.3,"projected":95.8,"momentum":-1.7,"rank":2,"move":-1},{"id":"sm-fielders-3","name":"Demo 1B 3","components":[92,90,88,91,89,90,90],"confidence":64,"meta":"1B · .343 AVG","stats":{"AVG":".343","OPS":"0.965","HR":4,"RBI":16,"PA":46,"SB":4},"history":[77,85,80,83],"current":90.3,"projected":88,"momentum":7.3,"rank":3,"move":1},{"id":"sm-fielders-4","name":"Demo 2B 4","components":[85,83,81,84,82,83,83],"confidence":56,"meta":"2B · .331 AVG","stats":{"AVG":".331","OPS":"0.926","HR":4,"RBI":15,"PA":54,"SB":3},"history":[80,88,83,86],"current":83.3,"projected":84.1,"momentum":-2.7,"rank":4,"move":-1},{"id":"sm-fielders-5","name":"Demo C 5","components":[81,79,77,80,78,79,79],"confidence":49,"meta":"C · .324 AVG","stats":{"AVG":".324","OPS":"0.904","HR":3,"RBI":14,"PA":62,"SB":3},"history":[72,80,75,78],"current":79.3,"projected":82,"momentum":1.3,"rank":5,"move":0},{"id":"sm-fielders-6","name":"Demo RF 6","components":[77,75,73,76,74,75,75],"confidence":43,"meta":"RF · .317 AVG","stats":{"AVG":".317","OPS":"0.882","HR":3,"RBI":14,"PA":70,"SB":3},"history":[65,73,68,71],"current":75.3,"projected":76.6,"momentum":4.3,"rank":6,"move":0}],"Pitchers":[{"id":"sm-pitchers-1","name":"Demo SP 1","components":[99,97,95,98,96,97,97],"confidence":82,"meta":"SP · 2.37 ERA","stats":{"ERA":"2.37","WHIP":"1.13","IP":"12.0","SO":34,"BB":5,"Role":"SP"},"history":[86,94,89,92],"current":97.1,"projected":97.4,"momentum":5.1,"rank":1,"move":1},{"id":"sm-pitchers-2","name":"Demo SP 2","components":[96,94,92,95,93,94,94],"confidence":72,"meta":"SP · 2.53 ERA","stats":{"ERA":"2.53","WHIP":"1.15","IP":"15.0","SO":33,"BB":6,"Role":"SP"},"history":[90,98,93,96],"current":94.1,"projected":95.7,"momentum":-1.9,"rank":2,"move":-1},{"id":"sm-pitchers-3","name":"Demo RP 3","components":[92,90,88,91,89,90,90],"confidence":64,"meta":"RP · 2.75 ERA","stats":{"ERA":"2.75","WHIP":"1.19","IP":"18.0","SO":31,"BB":6,"Role":"RP"},"history":[77,85,80,83],"current":90.1,"projected":87.9,"momentum":7.1,"rank":3,"move":1},{"id":"sm-pitchers-4","name":"Demo RP 4","components":[85,83,81,84,82,83,83],"confidence":56,"meta":"RP · 3.13 ERA","stats":{"ERA":"3.13","WHIP":"1.25","IP":"21.0","SO":29,"BB":7,"Role":"RP"},"history":[80,88,83,86],"current":83.1,"projected":84,"momentum":-2.9,"rank":4,"move":-1}],"Coaches":[{"id":"sm-coaches-1","name":"Demo Head coach","components":[99,97,95,98,96,97],"confidence":76,"meta":"Head coach","stats":{"Role":"Head coach","Sample seasons":3,"Review":"Monthly"},"history":[86,94,89,92],"current":97.1,"projected":97.4,"momentum":5.1,"rank":1,"move":1},{"id":"sm-coaches-2","name":"Demo Pitching coach","components":[96,94,92,95,93,94],"confidence":76,"meta":"Pitching coach","stats":{"Role":"Pitching coach","Sample seasons":3,"Review":"Monthly"},"history":[90,98,93,96],"current":94.2,"projected":95.7,"momentum":-1.8,"rank":2,"move":-1},{"id":"sm-coaches-3","name":"Demo Hitting coach","components":[92,90,88,91,89,90],"confidence":76,"meta":"Hitting coach","stats":{"Role":"Hitting coach","Sample seasons":3,"Review":"Monthly"},"history":[77,85,80,83],"current":90.2,"projected":88.2,"momentum":7.2,"rank":3,"move":0}]},"current":94.1,"projected":95.1,"momentum":5.1,"rank":1,"move":1},{"id":"sd","name":"San Diego","components":[91,89,87,90,88,88,89],"confidence":67,"meta":"Toreros","stats":{"Overall":"7–3","Conference":"2–1"},"history":[87,95,90,93],"mascot":"Toreros","abbr":"USD","color":"#1a638d","record":"7–3","conferenceRecord":"2–1","groups":{"Fielders":[{"id":"sd-fielders-1","name":"Demo SS 1","components":[96,94,92,95,93,94,94],"confidence":82,"meta":"SS · .349 AVG","stats":{"AVG":".349","OPS":"0.987","HR":4,"RBI":17,"PA":30,"SB":4},"history":[83,91,86,89],"current":94.3,"projected":95.6,"momentum":5.3,"rank":1,"move":1},{"id":"sd-fielders-2","name":"Demo CF 2","components":[92,90,88,91,89,90,90],"confidence":72,"meta":"CF · .343 AVG","stats":{"AVG":".343","OPS":"0.965","HR":4,"RBI":16,"PA":38,"SB":4},"history":[86,94,89,92],"current":90.3,"projected":93.4,"momentum":-1.7,"rank":2,"move":-1},{"id":"sd-fielders-3","name":"Demo 1B 3","components":[85,83,81,84,82,83,83],"confidence":64,"meta":"1B · .331 AVG","stats":{"AVG":".331","OPS":"0.926","HR":4,"RBI":15,"PA":46,"SB":3},"history":[70,78,73,76],"current":83.3,"projected":81,"momentum":7.3,"rank":3,"move":1},{"id":"sd-fielders-4","name":"Demo 2B 4","components":[81,79,77,80,78,79,79],"confidence":56,"meta":"2B · .324 AVG","stats":{"AVG":".324","OPS":"0.904","HR":3,"RBI":14,"PA":54,"SB":3},"history":[76,84,79,82],"current":79.3,"projected":80.1,"momentum":-2.7,"rank":4,"move":-1},{"id":"sd-fielders-5","name":"Demo C 5","components":[77,75,73,76,74,75,75],"confidence":49,"meta":"C · .317 AVG","stats":{"AVG":".317","OPS":"0.882","HR":3,"RBI":14,"PA":62,"SB":3},"history":[68,76,71,74],"current":75.3,"projected":78,"momentum":1.3,"rank":5,"move":0},{"id":"sd-fielders-6","name":"Demo RF 6","components":[70,68,66,69,67,68,68],"confidence":43,"meta":"RF · .305 AVG","stats":{"AVG":".305","OPS":"0.844","HR":3,"RBI":12,"PA":70,"SB":3},"history":[58,66,61,64],"current":68.3,"projected":69.6,"momentum":4.3,"rank":6,"move":0}],"Pitchers":[{"id":"sd-pitchers-1","name":"Demo SP 1","components":[96,94,92,95,93,94,94],"confidence":82,"meta":"SP · 2.53 ERA","stats":{"ERA":"2.53","WHIP":"1.15","IP":"12.0","SO":33,"BB":6,"Role":"SP"},"history":[83,91,86,89],"current":94.1,"projected":95.5,"momentum":5.1,"rank":1,"move":1},{"id":"sd-pitchers-2","name":"Demo SP 2","components":[92,90,88,91,89,90,90],"confidence":72,"meta":"SP · 2.75 ERA","stats":{"ERA":"2.75","WHIP":"1.19","IP":"15.0","SO":31,"BB":6,"Role":"SP"},"history":[86,94,89,92],"current":90.1,"projected":93.2,"momentum":-1.9,"rank":2,"move":-1},{"id":"sd-pitchers-3","name":"Demo RP 3","components":[85,83,81,84,82,83,83],"confidence":64,"meta":"RP · 3.13 ERA","stats":{"ERA":"3.13","WHIP":"1.25","IP":"18.0","SO":29,"BB":7,"Role":"RP"},"history":[70,78,73,76],"current":83.1,"projected":80.9,"momentum":7.1,"rank":3,"move":1},{"id":"sd-pitchers-4","name":"Demo RP 4","components":[81,79,77,80,78,79,79],"confidence":56,"meta":"RP · 3.36 ERA","stats":{"ERA":"3.36","WHIP":"1.29","IP":"21.0","SO":28,"BB":7,"Role":"RP"},"history":[76,84,79,82],"current":79.1,"projected":80,"momentum":-2.9,"rank":4,"move":-1}],"Coaches":[{"id":"sd-coaches-1","name":"Demo Head coach","components":[96,94,92,95,93,94],"confidence":76,"meta":"Head coach","stats":{"Role":"Head coach","Sample seasons":3,"Review":"Monthly"},"history":[83,91,86,89],"current":94.2,"projected":95.7,"momentum":5.2,"rank":1,"move":1},{"id":"sd-coaches-2","name":"Demo Pitching coach","components":[92,90,88,91,89,90],"confidence":76,"meta":"Pitching coach","stats":{"Role":"Pitching coach","Sample seasons":3,"Review":"Monthly"},"history":[86,94,89,92],"current":90.2,"projected":93.2,"momentum":-1.8,"rank":2,"move":-1},{"id":"sd-coaches-3","name":"Demo Hitting coach","components":[85,83,81,84,82,83],"confidence":76,"meta":"Hitting coach","stats":{"Role":"Hitting coach","Sample seasons":3,"Review":"Monthly"},"history":[70,78,73,76],"current":83.2,"projected":81.2,"momentum":7.2,"rank":3,"move":0}]},"current":89.1,"projected":91.1,"momentum":-3.9,"rank":2,"move":-1},{"id":"sc","name":"Santa Clara","components":[85,83,81,84,82,82,83],"confidence":74,"meta":"Broncos","stats":{"Overall":"7–4","Conference":"2–1"},"history":[68,76,71,74],"mascot":"Broncos","abbr":"SC","color":"#8e2637","record":"7–4","conferenceRecord":"2–1","groups":{"Fielders":[{"id":"sc-fielders-1","name":"Demo SS 1","components":[91,89,87,90,88,89,89],"confidence":82,"meta":"SS · .341 AVG","stats":{"AVG":".341","OPS":"0.960","HR":4,"RBI":16,"PA":30,"SB":4},"history":[78,86,81,84],"current":89.3,"projected":91.7,"momentum":5.3,"rank":1,"move":0},{"id":"sc-fielders-2","name":"Demo CF 2","components":[84,82,80,83,81,82,82],"confidence":72,"meta":"CF · .329 AVG","stats":{"AVG":".329","OPS":"0.921","HR":4,"RBI":15,"PA":38,"SB":3},"history":[78,86,81,84],"current":82.3,"projected":87,"momentum":-1.7,"rank":2,"move":0},{"id":"sc-fielders-3","name":"Demo 1B 3","components":[80,78,76,79,77,78,78],"confidence":64,"meta":"1B · .322 AVG","stats":{"AVG":".322","OPS":"0.899","HR":3,"RBI":14,"PA":46,"SB":3},"history":[65,73,68,71],"current":78.3,"projected":76,"momentum":7.3,"rank":3,"move":1},{"id":"sc-fielders-4","name":"Demo 2B 4","components":[76,74,72,75,73,74,74],"confidence":56,"meta":"2B · .315 AVG","stats":{"AVG":".315","OPS":"0.877","HR":3,"RBI":13,"PA":54,"SB":3},"history":[71,79,74,77],"current":74.3,"projected":75.1,"momentum":-2.7,"rank":4,"move":-1},{"id":"sc-fielders-5","name":"Demo C 5","components":[69,67,65,68,66,67,67],"confidence":49,"meta":"C · .303 AVG","stats":{"AVG":".303","OPS":"0.839","HR":3,"RBI":12,"PA":62,"SB":3},"history":[60,68,63,66],"current":67.3,"projected":70,"momentum":1.3,"rank":5,"move":0},{"id":"sc-fielders-6","name":"Demo RF 6","components":[65,63,61,64,62,63,63],"confidence":43,"meta":"RF · .297 AVG","stats":{"AVG":".297","OPS":"0.817","HR":3,"RBI":11,"PA":70,"SB":2},"history":[53,61,56,59],"current":63.3,"projected":64.6,"momentum":4.3,"rank":6,"move":0}],"Pitchers":[{"id":"sc-pitchers-1","name":"Demo SP 1","components":[91,89,87,90,88,89,89],"confidence":82,"meta":"SP · 2.80 ERA","stats":{"ERA":"2.80","WHIP":"1.20","IP":"12.0","SO":31,"BB":6,"Role":"SP"},"history":[78,86,81,84],"current":89.1,"projected":91.6,"momentum":5.1,"rank":1,"move":0},{"id":"sc-pitchers-2","name":"Demo SP 2","components":[84,82,80,83,81,82,82],"confidence":72,"meta":"SP · 3.19 ERA","stats":{"ERA":"3.19","WHIP":"1.26","IP":"15.0","SO":29,"BB":7,"Role":"SP"},"history":[78,86,81,84],"current":82.1,"projected":86.8,"momentum":-1.9,"rank":2,"move":0},{"id":"sc-pitchers-3","name":"Demo RP 3","components":[80,78,76,79,77,78,78],"confidence":64,"meta":"RP · 3.41 ERA","stats":{"ERA":"3.41","WHIP":"1.30","IP":"18.0","SO":27,"BB":7,"Role":"RP"},"history":[65,73,68,71],"current":78.1,"projected":75.9,"momentum":7.1,"rank":3,"move":1},{"id":"sc-pitchers-4","name":"Demo RP 4","components":[76,74,72,75,73,74,74],"confidence":56,"meta":"RP · 3.63 ERA","stats":{"ERA":"3.63","WHIP":"1.33","IP":"21.0","SO":26,"BB":8,"Role":"RP"},"history":[71,79,74,77],"current":74.1,"projected":75,"momentum":-2.9,"rank":4,"move":-1}],"Coaches":[{"id":"sc-coaches-1","name":"Demo Head coach","components":[91,89,87,90,88,89],"confidence":76,"meta":"Head coach","stats":{"Role":"Head coach","Sample seasons":3,"Review":"Monthly"},"history":[78,86,81,84],"current":89.2,"projected":91.8,"momentum":5.2,"rank":1,"move":0},{"id":"sc-coaches-2","name":"Demo Pitching coach","components":[84,82,80,83,81,82],"confidence":76,"meta":"Pitching coach","stats":{"Role":"Pitching coach","Sample seasons":3,"Review":"Monthly"},"history":[78,86,81,84],"current":82.1,"projected":86.7,"momentum":-1.9,"rank":2,"move":0},{"id":"sc-coaches-3","name":"Demo Hitting coach","components":[80,78,76,79,77,78],"confidence":76,"meta":"Hitting coach","stats":{"Role":"Hitting coach","Sample seasons":3,"Review":"Monthly"},"history":[65,73,68,71],"current":78.2,"projected":76.2,"momentum":7.2,"rank":3,"move":0}]},"current":83.1,"projected":88.9,"momentum":9.1,"rank":3,"move":1},{"id":"por","name":"Portland","components":[79,77,75,78,76,76,77],"confidence":81,"meta":"Pilots","stats":{"Overall":"6–5","Conference":"2–1"},"history":[75,83,78,81],"mascot":"Pilots","abbr":"UP","color":"#5c427e","record":"6–5","conferenceRecord":"2–1","groups":{"Fielders":[{"id":"por-fielders-1","name":"Demo SS 1","components":[83,81,79,82,80,81,81],"confidence":82,"meta":"SS · .327 AVG","stats":{"AVG":".327","OPS":"0.915","HR":3,"RBI":15,"PA":30,"SB":3},"history":[70,78,73,76],"current":81.2,"projected":83.7,"momentum":5.2,"rank":1,"move":1},{"id":"por-fielders-2","name":"Demo CF 2","components":[79,77,75,78,76,77,77],"confidence":72,"meta":"CF · .320 AVG","stats":{"AVG":".320","OPS":"0.893","HR":3,"RBI":14,"PA":38,"SB":3},"history":[73,81,76,79],"current":77.3,"projected":82,"momentum":-1.7,"rank":2,"move":-1},{"id":"por-fielders-3","name":"Demo 1B 3","components":[75,73,71,74,72,73,73],"confidence":64,"meta":"1B · .314 AVG","stats":{"AVG":".314","OPS":"0.871","HR":3,"RBI":13,"PA":46,"SB":3},"history":[60,68,63,66],"current":73.3,"projected":71,"momentum":7.3,"rank":3,"move":1},{"id":"por-fielders-4","name":"Demo 2B 4","components":[68,66,64,67,65,66,66],"confidence":56,"meta":"2B · .302 AVG","stats":{"AVG":".302","OPS":"0.833","HR":3,"RBI":12,"PA":54,"SB":2},"history":[63,71,66,69],"current":66.3,"projected":67.1,"momentum":-2.7,"rank":4,"move":-1},{"id":"por-fielders-5","name":"Demo C 5","components":[64,62,60,63,61,62,62],"confidence":49,"meta":"C · .295 AVG","stats":{"AVG":".295","OPS":"0.811","HR":2,"RBI":11,"PA":62,"SB":2},"history":[55,63,58,61],"current":62.3,"projected":65,"momentum":1.3,"rank":5,"move":0},{"id":"por-fielders-6","name":"Demo RF 6","components":[60,58,56,59,57,58,58],"confidence":43,"meta":"RF · .288 AVG","stats":{"AVG":".288","OPS":"0.789","HR":2,"RBI":10,"PA":70,"SB":2},"history":[48,56,51,54],"current":58.3,"projected":59.6,"momentum":4.3,"rank":6,"move":0}],"Pitchers":[{"id":"por-pitchers-1","name":"Demo SP 1","components":[83,81,79,82,80,81,81],"confidence":82,"meta":"SP · 3.25 ERA","stats":{"ERA":"3.25","WHIP":"1.27","IP":"12.0","SO":28,"BB":7,"Role":"SP"},"history":[70,78,73,76],"current":81.1,"projected":83.6,"momentum":5.1,"rank":1,"move":1},{"id":"por-pitchers-2","name":"Demo SP 2","components":[79,77,75,78,76,77,77],"confidence":72,"meta":"SP · 3.46 ERA","stats":{"ERA":"3.46","WHIP":"1.31","IP":"15.0","SO":27,"BB":7,"Role":"SP"},"history":[73,81,76,79],"current":77.1,"projected":81.8,"momentum":-1.9,"rank":2,"move":-1},{"id":"por-pitchers-3","name":"Demo RP 3","components":[75,73,71,74,72,73,73],"confidence":64,"meta":"RP · 3.69 ERA","stats":{"ERA":"3.69","WHIP":"1.34","IP":"18.0","SO":26,"BB":8,"Role":"RP"},"history":[60,68,63,66],"current":73.1,"projected":70.9,"momentum":7.1,"rank":3,"move":1},{"id":"por-pitchers-4","name":"Demo RP 4","components":[68,66,64,67,65,66,66],"confidence":56,"meta":"RP · 4.07 ERA","stats":{"ERA":"4.07","WHIP":"1.41","IP":"21.0","SO":23,"BB":8,"Role":"RP"},"history":[63,71,66,69],"current":66.1,"projected":67,"momentum":-2.9,"rank":4,"move":-1}],"Coaches":[{"id":"por-coaches-1","name":"Demo Head coach","components":[83,81,79,82,80,81],"confidence":76,"meta":"Head coach","stats":{"Role":"Head coach","Sample seasons":3,"Review":"Monthly"},"history":[70,78,73,76],"current":81.1,"projected":83.7,"momentum":5.1,"rank":1,"move":1},{"id":"por-coaches-2","name":"Demo Pitching coach","components":[79,77,75,78,76,77],"confidence":76,"meta":"Pitching coach","stats":{"Role":"Pitching coach","Sample seasons":3,"Review":"Monthly"},"history":[73,81,76,79],"current":77.1,"projected":81.7,"momentum":-1.9,"rank":2,"move":-1},{"id":"por-coaches-3","name":"Demo Hitting coach","components":[75,73,71,74,72,73],"confidence":76,"meta":"Hitting coach","stats":{"Role":"Hitting coach","Sample seasons":3,"Review":"Monthly"},"history":[60,68,63,66],"current":73.2,"projected":71.2,"momentum":7.2,"rank":3,"move":0}]},"current":77.1,"projected":72.7,"momentum":-3.9,"rank":4,"move":-1},{"id":"lmu","name":"Loyola Marymount","components":[73,71,69,72,70,70,71],"confidence":60,"meta":"Lions","stats":{"Overall":"6–5","Conference":"1–2"},"history":[62,70,65,68],"mascot":"Lions","abbr":"LMU","color":"#96314d","record":"6–5","conferenceRecord":"1–2","groups":{"Fielders":[{"id":"lmu-fielders-1","name":"Demo SS 1","components":[78,76,74,77,75,76,76],"confidence":82,"meta":"SS · .319 AVG","stats":{"AVG":".319","OPS":"0.888","HR":3,"RBI":14,"PA":30,"SB":3},"history":[65,73,68,71],"current":76.3,"projected":78.7,"momentum":5.3,"rank":1,"move":1},{"id":"lmu-fielders-2","name":"Demo CF 2","components":[74,72,70,73,71,72,72],"confidence":72,"meta":"CF · .312 AVG","stats":{"AVG":".312","OPS":"0.866","HR":3,"RBI":13,"PA":38,"SB":3},"history":[68,76,71,74],"current":72.3,"projected":77,"momentum":-1.7,"rank":2,"move":-1},{"id":"lmu-fielders-3","name":"Demo 1B 3","components":[67,65,63,66,64,65,65],"confidence":64,"meta":"1B · .300 AVG","stats":{"AVG":".300","OPS":"0.827","HR":3,"RBI":12,"PA":46,"SB":2},"history":[52,60,55,58],"current":65.3,"projected":63,"momentum":7.3,"rank":3,"move":1},{"id":"lmu-fielders-4","name":"Demo 2B 4","components":[63,61,59,62,60,61,61],"confidence":56,"meta":"2B · .293 AVG","stats":{"AVG":".293","OPS":"0.805","HR":2,"RBI":11,"PA":54,"SB":2},"history":[58,66,61,64],"current":61.3,"projected":62.1,"momentum":-2.7,"rank":4,"move":-1},{"id":"lmu-fielders-5","name":"Demo C 5","components":[59,57,55,58,56,57,57],"confidence":49,"meta":"C · .286 AVG","stats":{"AVG":".286","OPS":"0.783","HR":2,"RBI":10,"PA":62,"SB":2},"history":[50,58,53,56],"current":57.3,"projected":60,"momentum":1.3,"rank":5,"move":0},{"id":"lmu-fielders-6","name":"Demo RF 6","components":[52,50,48,51,49,50,50],"confidence":43,"meta":"RF · .275 AVG","stats":{"AVG":".275","OPS":"0.745","HR":2,"RBI":9,"PA":70,"SB":2},"history":[40,48,43,46],"current":50.3,"projected":51.6,"momentum":4.3,"rank":6,"move":0}],"Pitchers":[{"id":"lmu-pitchers-1","name":"Demo SP 1","components":[78,76,74,77,75,76,76],"confidence":82,"meta":"SP · 3.52 ERA","stats":{"ERA":"3.52","WHIP":"1.32","IP":"12.0","SO":27,"BB":7,"Role":"SP"},"history":[65,73,68,71],"current":76.1,"projected":78.6,"momentum":5.1,"rank":1,"move":1},{"id":"lmu-pitchers-2","name":"Demo SP 2","components":[74,72,70,73,71,72,72],"confidence":72,"meta":"SP · 3.74 ERA","stats":{"ERA":"3.74","WHIP":"1.35","IP":"15.0","SO":25,"BB":8,"Role":"SP"},"history":[68,76,71,74],"current":72.1,"projected":76.8,"momentum":-1.9,"rank":2,"move":-1},{"id":"lmu-pitchers-3","name":"Demo RP 3","components":[67,65,63,66,64,65,65],"confidence":64,"meta":"RP · 4.12 ERA","stats":{"ERA":"4.12","WHIP":"1.42","IP":"18.0","SO":23,"BB":8,"Role":"RP"},"history":[52,60,55,58],"current":65.1,"projected":62.9,"momentum":7.1,"rank":3,"move":1},{"id":"lmu-pitchers-4","name":"Demo RP 4","components":[63,61,59,62,60,61,61],"confidence":56,"meta":"RP · 4.35 ERA","stats":{"ERA":"4.35","WHIP":"1.45","IP":"21.0","SO":21,"BB":9,"Role":"RP"},"history":[58,66,61,64],"current":61.1,"projected":62,"momentum":-2.9,"rank":4,"move":-1}],"Coaches":[{"id":"lmu-coaches-1","name":"Demo Head coach","components":[78,76,74,77,75,76],"confidence":76,"meta":"Head coach","stats":{"Role":"Head coach","Sample seasons":3,"Review":"Monthly"},"history":[65,73,68,71],"current":76.1,"projected":78.7,"momentum":5.1,"rank":1,"move":1},{"id":"lmu-coaches-2","name":"Demo Pitching coach","components":[74,72,70,73,71,72],"confidence":76,"meta":"Pitching coach","stats":{"Role":"Pitching coach","Sample seasons":3,"Review":"Monthly"},"history":[68,76,71,74],"current":72.1,"projected":76.7,"momentum":-1.9,"rank":2,"move":-1},{"id":"lmu-coaches-3","name":"Demo Hitting coach","components":[67,65,63,66,64,65],"confidence":76,"meta":"Hitting coach","stats":{"Role":"Hitting coach","Sample seasons":3,"Review":"Monthly"},"history":[52,60,55,58],"current":65.2,"projected":63.2,"momentum":7.2,"rank":3,"move":0}]},"current":71.1,"projected":81.6,"momentum":3.1,"rank":5,"move":0},{"id":"pep","name":"Pepperdine","components":[64,62,60,63,61,61,62],"confidence":67,"meta":"Waves","stats":{"Overall":"5–6","Conference":"1–2"},"history":[55,63,58,61],"mascot":"Waves","abbr":"PEP","color":"#d16c2a","record":"5–6","conferenceRecord":"1–2","groups":{"Fielders":[{"id":"pep-fielders-1","name":"Demo SS 1","components":[70,68,66,69,67,68,68],"confidence":82,"meta":"SS · .305 AVG","stats":{"AVG":".305","OPS":"0.844","HR":3,"RBI":12,"PA":30,"SB":3},"history":[57,65,60,63],"current":68.3,"projected":70.7,"momentum":5.3,"rank":1,"move":0},{"id":"pep-fielders-2","name":"Demo CF 2","components":[63,61,59,62,60,61,61],"confidence":72,"meta":"CF · .293 AVG","stats":{"AVG":".293","OPS":"0.805","HR":2,"RBI":11,"PA":38,"SB":2},"history":[57,65,60,63],"current":61.3,"projected":66,"momentum":-1.7,"rank":2,"move":0},{"id":"pep-fielders-3","name":"Demo 1B 3","components":[59,57,55,58,56,57,57],"confidence":64,"meta":"1B · .286 AVG","stats":{"AVG":".286","OPS":"0.783","HR":2,"RBI":10,"PA":46,"SB":2},"history":[44,52,47,50],"current":57.3,"projected":55,"momentum":7.3,"rank":3,"move":1},{"id":"pep-fielders-4","name":"Demo 2B 4","components":[55,53,51,54,52,53,53],"confidence":56,"meta":"2B · .280 AVG","stats":{"AVG":".280","OPS":"0.761","HR":2,"RBI":10,"PA":54,"SB":2},"history":[50,58,53,56],"current":53.2,"projected":54,"momentum":-2.8,"rank":4,"move":-1},{"id":"pep-fielders-5","name":"Demo C 5","components":[48,46,44,47,45,46,46],"confidence":49,"meta":"C · .268 AVG","stats":{"AVG":".268","OPS":"0.723","HR":2,"RBI":8,"PA":62,"SB":1},"history":[39,47,42,45],"current":46.3,"projected":49,"momentum":1.3,"rank":5,"move":0},{"id":"pep-fielders-6","name":"Demo RF 6","components":[44,42,40,43,41,42,42],"confidence":43,"meta":"RF · .261 AVG","stats":{"AVG":".261","OPS":"0.701","HR":1,"RBI":8,"PA":70,"SB":1},"history":[32,40,35,38],"current":42.3,"projected":43.6,"momentum":4.3,"rank":6,"move":0}],"Pitchers":[{"id":"pep-pitchers-1","name":"Demo SP 1","components":[70,68,66,69,67,68,68],"confidence":82,"meta":"SP · 3.96 ERA","stats":{"ERA":"3.96","WHIP":"1.39","IP":"12.0","SO":24,"BB":8,"Role":"SP"},"history":[57,65,60,63],"current":68.1,"projected":70.6,"momentum":5.1,"rank":1,"move":0},{"id":"pep-pitchers-2","name":"Demo SP 2","components":[63,61,59,62,60,61,61],"confidence":72,"meta":"SP · 4.35 ERA","stats":{"ERA":"4.35","WHIP":"1.45","IP":"15.0","SO":21,"BB":9,"Role":"SP"},"history":[57,65,60,63],"current":61.1,"projected":65.8,"momentum":-1.9,"rank":2,"move":0},{"id":"pep-pitchers-3","name":"Demo RP 3","components":[59,57,55,58,56,57,57],"confidence":64,"meta":"RP · 4.56 ERA","stats":{"ERA":"4.56","WHIP":"1.49","IP":"18.0","SO":20,"BB":9,"Role":"RP"},"history":[44,52,47,50],"current":57.1,"projected":54.9,"momentum":7.1,"rank":3,"move":1},{"id":"pep-pitchers-4","name":"Demo RP 4","components":[55,53,51,54,52,53,53],"confidence":56,"meta":"RP · 4.79 ERA","stats":{"ERA":"4.79","WHIP":"1.52","IP":"21.0","SO":19,"BB":10,"Role":"RP"},"history":[50,58,53,56],"current":53.1,"projected":54,"momentum":-2.9,"rank":4,"move":-1}],"Coaches":[{"id":"pep-coaches-1","name":"Demo Head coach","components":[70,68,66,69,67,68],"confidence":76,"meta":"Head coach","stats":{"Role":"Head coach","Sample seasons":3,"Review":"Monthly"},"history":[57,65,60,63],"current":68.2,"projected":70.8,"momentum":5.2,"rank":1,"move":0},{"id":"pep-coaches-2","name":"Demo Pitching coach","components":[63,61,59,62,60,61],"confidence":76,"meta":"Pitching coach","stats":{"Role":"Pitching coach","Sample seasons":3,"Review":"Monthly"},"history":[57,65,60,63],"current":61.1,"projected":65.7,"momentum":-1.9,"rank":2,"move":0},{"id":"pep-coaches-3","name":"Demo Hitting coach","components":[59,57,55,58,56,57],"confidence":76,"meta":"Hitting coach","stats":{"Role":"Hitting coach","Sample seasons":3,"Review":"Monthly"},"history":[44,52,47,50],"current":57.2,"projected":55.2,"momentum":7.2,"rank":3,"move":0}]},"current":62.1,"projected":68.5,"momentum":1.1,"rank":6,"move":0},{"id":"sf","name":"San Francisco","components":[55,53,51,54,52,52,53],"confidence":74,"meta":"Dons","stats":{"Overall":"4–7","Conference":"1–2"},"history":[52,60,55,58],"mascot":"Dons","abbr":"USF","color":"#176343","record":"4–7","conferenceRecord":"1–2","groups":{"Fielders":[{"id":"sf-fielders-1","name":"Demo SS 1","components":[59,57,55,58,56,57,57],"confidence":82,"meta":"SS · .286 AVG","stats":{"AVG":".286","OPS":"0.783","HR":2,"RBI":10,"PA":30,"SB":2},"history":[46,54,49,52],"current":57.3,"projected":59.7,"momentum":5.3,"rank":1,"move":1},{"id":"sf-fielders-2","name":"Demo CF 2","components":[55,53,51,54,52,53,53],"confidence":72,"meta":"CF · .280 AVG","stats":{"AVG":".280","OPS":"0.761","HR":2,"RBI":10,"PA":38,"SB":2},"history":[49,57,52,55],"current":53.2,"projected":57.9,"momentum":-1.8,"rank":2,"move":-1},{"id":"sf-fielders-3","name":"Demo 1B 3","components":[51,49,47,50,48,49,49],"confidence":64,"meta":"1B · .273 AVG","stats":{"AVG":".273","OPS":"0.739","HR":2,"RBI":9,"PA":46,"SB":2},"history":[36,44,39,42],"current":49.3,"projected":47,"momentum":7.3,"rank":3,"move":1},{"id":"sf-fielders-4","name":"Demo 2B 4","components":[44,42,40,43,41,42,42],"confidence":56,"meta":"2B · .261 AVG","stats":{"AVG":".261","OPS":"0.701","HR":1,"RBI":8,"PA":54,"SB":1},"history":[39,47,42,45],"current":42.3,"projected":43.1,"momentum":-2.7,"rank":4,"move":-1},{"id":"sf-fielders-5","name":"Demo C 5","components":[40,38,36,39,37,38,38],"confidence":49,"meta":"C · .254 AVG","stats":{"AVG":".254","OPS":"0.679","HR":1,"RBI":7,"PA":62,"SB":1},"history":[31,39,34,37],"current":38.3,"projected":41,"momentum":1.3,"rank":5,"move":0},{"id":"sf-fielders-6","name":"Demo RF 6","components":[36,34,32,35,33,34,34],"confidence":43,"meta":"RF · .247 AVG","stats":{"AVG":".247","OPS":"0.657","HR":1,"RBI":6,"PA":70,"SB":1},"history":[24,32,27,30],"current":34.3,"projected":35.6,"momentum":4.3,"rank":6,"move":0}],"Pitchers":[{"id":"sf-pitchers-1","name":"Demo SP 1","components":[59,57,55,58,56,57,57],"confidence":82,"meta":"SP · 4.56 ERA","stats":{"ERA":"4.56","WHIP":"1.49","IP":"12.0","SO":20,"BB":9,"Role":"SP"},"history":[46,54,49,52],"current":57.1,"projected":59.6,"momentum":5.1,"rank":1,"move":1},{"id":"sf-pitchers-2","name":"Demo SP 2","components":[55,53,51,54,52,53,53],"confidence":72,"meta":"SP · 4.79 ERA","stats":{"ERA":"4.79","WHIP":"1.52","IP":"15.0","SO":19,"BB":10,"Role":"SP"},"history":[49,57,52,55],"current":53.1,"projected":57.8,"momentum":-1.9,"rank":2,"move":-1},{"id":"sf-pitchers-3","name":"Demo RP 3","components":[51,49,47,50,48,49,49],"confidence":64,"meta":"RP · 5.01 ERA","stats":{"ERA":"5.01","WHIP":"1.56","IP":"18.0","SO":17,"BB":10,"Role":"RP"},"history":[36,44,39,42],"current":49.1,"projected":46.9,"momentum":7.1,"rank":3,"move":1},{"id":"sf-pitchers-4","name":"Demo RP 4","components":[44,42,40,43,41,42,42],"confidence":56,"meta":"RP · 5.39 ERA","stats":{"ERA":"5.39","WHIP":"1.62","IP":"21.0","SO":15,"BB":11,"Role":"RP"},"history":[39,47,42,45],"current":42.1,"projected":43,"momentum":-2.9,"rank":4,"move":-1}],"Coaches":[{"id":"sf-coaches-1","name":"Demo Head coach","components":[59,57,55,58,56,57],"confidence":76,"meta":"Head coach","stats":{"Role":"Head coach","Sample seasons":3,"Review":"Monthly"},"history":[46,54,49,52],"current":57.2,"projected":59.8,"momentum":5.2,"rank":1,"move":1},{"id":"sf-coaches-2","name":"Demo Pitching coach","components":[55,53,51,54,52,53],"confidence":76,"meta":"Pitching coach","stats":{"Role":"Pitching coach","Sample seasons":3,"Review":"Monthly"},"history":[49,57,52,55],"current":53.2,"projected":57.7,"momentum":-1.8,"rank":2,"move":-1},{"id":"sf-coaches-3","name":"Demo Hitting coach","components":[51,49,47,50,48,49],"confidence":76,"meta":"Hitting coach","stats":{"Role":"Hitting coach","Sample seasons":3,"Review":"Monthly"},"history":[36,44,39,42],"current":49.2,"projected":47.2,"momentum":7.2,"rank":3,"move":0}]},"current":53.1,"projected":47.6,"momentum":-4.9,"rank":7,"move":0},{"id":"pac","name":"Pacific","components":[43,41,39,42,40,40,41],"confidence":81,"meta":"Tigers","stats":{"Overall":"3–8","Conference":"0–3"},"history":[33,41,36,39],"mascot":"Tigers","abbr":"PAC","color":"#ca521f","record":"3–8","conferenceRecord":"0–3","groups":{"Fielders":[{"id":"pac-fielders-1","name":"Demo SS 1","components":[48,46,44,47,45,46,46],"confidence":82,"meta":"SS · .268 AVG","stats":{"AVG":".268","OPS":"0.723","HR":2,"RBI":8,"PA":30,"SB":1},"history":[35,43,38,41],"current":46.3,"projected":48.7,"momentum":5.3,"rank":1,"move":1},{"id":"pac-fielders-2","name":"Demo CF 2","components":[44,42,40,43,41,42,42],"confidence":72,"meta":"CF · .261 AVG","stats":{"AVG":".261","OPS":"0.701","HR":1,"RBI":8,"PA":38,"SB":1},"history":[38,46,41,44],"current":42.3,"projected":47,"momentum":-1.7,"rank":2,"move":-1},{"id":"pac-fielders-3","name":"Demo 1B 3","components":[37,35,33,36,34,35,35],"confidence":64,"meta":"1B · .249 AVG","stats":{"AVG":".249","OPS":"0.662","HR":1,"RBI":6,"PA":46,"SB":1},"history":[22,30,25,28],"current":35.3,"projected":33,"momentum":7.3,"rank":3,"move":1},{"id":"pac-fielders-4","name":"Demo 2B 4","components":[33,31,29,32,30,31,31],"confidence":56,"meta":"2B · .242 AVG","stats":{"AVG":".242","OPS":"0.640","HR":1,"RBI":6,"PA":54,"SB":1},"history":[28,36,31,34],"current":31.3,"projected":32.1,"momentum":-2.7,"rank":4,"move":-1},{"id":"pac-fielders-5","name":"Demo C 5","components":[29,27,25,28,26,27,27],"confidence":49,"meta":"C · .235 AVG","stats":{"AVG":".235","OPS":"0.618","HR":1,"RBI":5,"PA":62,"SB":0},"history":[20,28,23,26],"current":27.2,"projected":30,"momentum":1.2,"rank":5,"move":0},{"id":"pac-fielders-6","name":"Demo RF 6","components":[22,20,18,21,19,20,20],"confidence":43,"meta":"RF · .224 AVG","stats":{"AVG":".224","OPS":"0.580","HR":0,"RBI":4,"PA":70,"SB":0},"history":[10,18,13,16],"current":20.3,"projected":21.6,"momentum":4.3,"rank":6,"move":0}],"Pitchers":[{"id":"pac-pitchers-1","name":"Demo SP 1","components":[48,46,44,47,45,46,46],"confidence":82,"meta":"SP · 5.17 ERA","stats":{"ERA":"5.17","WHIP":"1.59","IP":"12.0","SO":16,"BB":10,"Role":"SP"},"history":[35,43,38,41],"current":46.1,"projected":48.6,"momentum":5.1,"rank":1,"move":1},{"id":"pac-pitchers-2","name":"Demo SP 2","components":[44,42,40,43,41,42,42],"confidence":72,"meta":"SP · 5.39 ERA","stats":{"ERA":"5.39","WHIP":"1.62","IP":"15.0","SO":15,"BB":11,"Role":"SP"},"history":[38,46,41,44],"current":42.1,"projected":46.8,"momentum":-1.9,"rank":2,"move":-1},{"id":"pac-pitchers-3","name":"Demo RP 3","components":[37,35,33,36,34,35,35],"confidence":64,"meta":"RP · 5.78 ERA","stats":{"ERA":"5.78","WHIP":"1.69","IP":"18.0","SO":12,"BB":12,"Role":"RP"},"history":[22,30,25,28],"current":35.1,"projected":32.9,"momentum":7.1,"rank":3,"move":1},{"id":"pac-pitchers-4","name":"Demo RP 4","components":[33,31,29,32,30,31,31],"confidence":56,"meta":"RP · 6.00 ERA","stats":{"ERA":"6.00","WHIP":"1.72","IP":"21.0","SO":11,"BB":12,"Role":"RP"},"history":[28,36,31,34],"current":31.1,"projected":32,"momentum":-2.9,"rank":4,"move":-1}],"Coaches":[{"id":"pac-coaches-1","name":"Demo Head coach","components":[48,46,44,47,45,46],"confidence":76,"meta":"Head coach","stats":{"Role":"Head coach","Sample seasons":3,"Review":"Monthly"},"history":[35,43,38,41],"current":46.1,"projected":48.7,"momentum":5.1,"rank":1,"move":1},{"id":"pac-coaches-2","name":"Demo Pitching coach","components":[44,42,40,43,41,42],"confidence":76,"meta":"Pitching coach","stats":{"Role":"Pitching coach","Sample seasons":3,"Review":"Monthly"},"history":[38,46,41,44],"current":42.2,"projected":46.7,"momentum":-1.8,"rank":2,"move":-1},{"id":"pac-coaches-3","name":"Demo Hitting coach","components":[37,35,33,36,34,35],"confidence":76,"meta":"Hitting coach","stats":{"Role":"Hitting coach","Sample seasons":3,"Review":"Monthly"},"history":[22,30,25,28],"current":35.2,"projected":33.2,"momentum":7.2,"rank":3,"move":0}]},"current":41.1,"projected":52.2,"momentum":2.1,"rank":8,"move":0},{"id":"sea","name":"Seattle U","components":[30,28,26,29,27,27,28],"confidence":60,"meta":"Redhawks","stats":{"Overall":"2–9","Conference":"0–3"},"history":[24,32,27,30],"mascot":"Redhawks","abbr":"SU","color":"#b12235","record":"2–9","conferenceRecord":"0–3","groups":{"Fielders":[{"id":"sea-fielders-1","name":"Demo SS 1","components":[36,34,32,35,33,34,34],"confidence":82,"meta":"SS · .247 AVG","stats":{"AVG":".247","OPS":"0.657","HR":1,"RBI":6,"PA":30,"SB":1},"history":[23,31,26,29],"current":34.3,"projected":36.7,"momentum":5.3,"rank":1,"move":0},{"id":"sea-fielders-2","name":"Demo CF 2","components":[29,27,25,28,26,27,27],"confidence":72,"meta":"CF · .235 AVG","stats":{"AVG":".235","OPS":"0.618","HR":1,"RBI":5,"PA":38,"SB":0},"history":[23,31,26,29],"current":27.2,"projected":31.9,"momentum":-1.8,"rank":2,"move":0},{"id":"sea-fielders-3","name":"Demo 1B 3","components":[25,23,21,24,22,23,23],"confidence":64,"meta":"1B · .229 AVG","stats":{"AVG":".229","OPS":"0.597","HR":0,"RBI":4,"PA":46,"SB":0},"history":[10,18,13,16],"current":23.3,"projected":21,"momentum":7.3,"rank":3,"move":1},{"id":"sea-fielders-4","name":"Demo 2B 4","components":[21,19,17,20,18,19,19],"confidence":56,"meta":"2B · .222 AVG","stats":{"AVG":".222","OPS":"0.575","HR":0,"RBI":3,"PA":54,"SB":0},"history":[16,24,19,22],"current":19.2,"projected":20,"momentum":-2.8,"rank":4,"move":-1},{"id":"sea-fielders-5","name":"Demo C 5","components":[19,17,15,18,16,17,17],"confidence":49,"meta":"C · .218 AVG","stats":{"AVG":".218","OPS":"0.564","HR":0,"RBI":3,"PA":62,"SB":0},"history":[10,18,13,16],"current":17.3,"projected":20,"momentum":1.3,"rank":5,"move":0},{"id":"sea-fielders-6","name":"Demo RF 6","components":[19,17,15,18,16,17,17],"confidence":43,"meta":"RF · .218 AVG","stats":{"AVG":".218","OPS":"0.564","HR":0,"RBI":3,"PA":70,"SB":0},"history":[7,15,10,13],"current":17.3,"projected":18.6,"momentum":4.3,"rank":6,"move":0}],"Pitchers":[{"id":"sea-pitchers-1","name":"Demo SP 1","components":[36,34,32,35,33,34,34],"confidence":82,"meta":"SP · 5.83 ERA","stats":{"ERA":"5.83","WHIP":"1.69","IP":"12.0","SO":12,"BB":12,"Role":"SP"},"history":[23,31,26,29],"current":34.1,"projected":36.6,"momentum":5.1,"rank":1,"move":0},{"id":"sea-pitchers-2","name":"Demo SP 2","components":[29,27,25,28,26,27,27],"confidence":72,"meta":"SP · 6.21 ERA","stats":{"ERA":"6.21","WHIP":"1.76","IP":"15.0","SO":9,"BB":12,"Role":"SP"},"history":[23,31,26,29],"current":27.1,"projected":31.8,"momentum":-1.9,"rank":2,"move":0},{"id":"sea-pitchers-3","name":"Demo RP 3","components":[25,23,21,24,22,23,23],"confidence":64,"meta":"RP · 6.44 ERA","stats":{"ERA":"6.44","WHIP":"1.79","IP":"18.0","SO":8,"BB":13,"Role":"RP"},"history":[10,18,13,16],"current":23.1,"projected":20.9,"momentum":7.1,"rank":3,"move":1},{"id":"sea-pitchers-4","name":"Demo RP 4","components":[21,19,17,20,18,19,19],"confidence":56,"meta":"RP · 6.66 ERA","stats":{"ERA":"6.66","WHIP":"1.83","IP":"21.0","SO":7,"BB":13,"Role":"RP"},"history":[16,24,19,22],"current":19.1,"projected":20,"momentum":-2.9,"rank":4,"move":-1}],"Coaches":[{"id":"sea-coaches-1","name":"Demo Head coach","components":[36,34,32,35,33,34],"confidence":76,"meta":"Head coach","stats":{"Role":"Head coach","Sample seasons":3,"Review":"Monthly"},"history":[23,31,26,29],"current":34.2,"projected":36.8,"momentum":5.2,"rank":1,"move":0},{"id":"sea-coaches-2","name":"Demo Pitching coach","components":[29,27,25,28,26,27],"confidence":76,"meta":"Pitching coach","stats":{"Role":"Pitching coach","Sample seasons":3,"Review":"Monthly"},"history":[23,31,26,29],"current":27.2,"projected":31.7,"momentum":-1.8,"rank":2,"move":0},{"id":"sea-coaches-3","name":"Demo Hitting coach","components":[25,23,21,24,22,23],"confidence":76,"meta":"Hitting coach","stats":{"Role":"Hitting coach","Sample seasons":3,"Review":"Monthly"},"history":[10,18,13,16],"current":23.2,"projected":21.2,"momentum":7.2,"rank":3,"move":0}]},"current":28.1,"projected":35.1,"momentum":-1.9,"rank":9,"move":0}]};
-const teams=ranked(dataset.teams,'team');
-const el=document.querySelector('#teams'), sort=document.querySelector('#sort'), dialog=document.querySelector('#profile');
-const $=s=>document.querySelector(s);
-let expanded=new Set(), tabByTeam={}, activeProfile=null, lastTrigger=null;
-const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
-const signed=n=>n>0?'+'+n:n===0?'±0':String(n);
-const trendClass=n=>n>0?'up':n<0?'down':'flat';
-const movement=n=>n>0?'▲ '+n:n<0?'▼ '+Math.abs(n):'— Steady';
-function bar(e){
- const d=round(e.projected-e.current);
- return '<div class="bar" role="img" aria-label="Current '+e.current+', projected '+e.projected+' out of 100; '+level(e.current)+'" style="--current:'+e.current+'%;--projected:'+e.projected+'%;--lo:'+Math.min(e.current,e.projected)+'%;--difference:'+Math.abs(d)+'%;--score:'+color(e.current)+';--project:'+color(e.projected)+'"><div class="track"></div><div class="fill"></div><div class="forecast-link"></div><div class="current-marker"></div><div class="project-marker '+(Math.abs(d)<4?'near':'')+'"></div></div><div class="bar-caption"><span>Projected <strong>'+e.projected.toFixed(1)+'</strong></span><span class="trend '+trendClass(d)+'">'+signed(d)+' pts outlook</span></div>';
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="Independent WCC baseball rankings, schedules and intelligence. 2027 preseason."><title>The Baseball West | 2027 WCC Baseball</title>
+<style>
+:root{--bg:#f5f7f5;--ink:#14252c;--muted:#586a70;--line:#d9e2df;--nav:#132a30;--green:#247953}*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:15px system-ui,-apple-system,sans-serif}header{background:var(--nav);color:#fff}header>div{max-width:1000px;margin:auto;padding:19px 20px;display:flex;justify-content:space-between;align-items:center;gap:14px}.brand{font-weight:900;letter-spacing:1.4px}.brand span{color:#a4e5bc}nav{display:flex;gap:14px}nav a{color:#e5f3ef;text-decoration:none;font-size:13px}main{max-width:1000px;margin:auto;padding:25px 18px 40px}h1{font-size:clamp(27px,6vw,44px);line-height:1.05;margin:9px 0}h2{font-size:21px}p{color:var(--muted);line-height:1.55}.over{font-size:12px;letter-spacing:1.3px;font-weight:800;color:var(--green)}.pill{border-radius:99px;padding:5px 10px;background:#e4f2e7;color:#1a5e3b;font-size:12px;font-weight:700}.list{background:white;border:1px solid var(--line);border-radius:14px;overflow:hidden;margin:18px 0 24px}details+details{border-top:1px solid var(--line)}summary{display:grid;grid-template-columns:35px 1fr auto;gap:10px;align-items:center;padding:15px;cursor:pointer;list-style:none}summary::-webkit-details-marker{display:none}.abbr{font-weight:800;color:#60797a;font-size:12px}.name{font-size:16px;font-weight:750}.score{text-align:right;color:var(--muted);font-size:12px}.score b{font-size:18px;display:block}.bar{height:6px;border-radius:99px;background:#dce3e1;margin-top:9px;width:100%}.inner{padding:0 16px 18px}.inner h3{font-size:13px;color:var(--green);margin:15px 0 4px}.row{display:flex;justify-content:space-between;gap:12px;border-top:1px solid var(--line);padding:9px 0;font-size:13px}.row span{color:var(--muted);text-align:right}.muted{color:var(--muted);font-size:13px}.box{background:white;border:1px solid var(--line);border-radius:14px;padding:17px;margin:18px 0}a{color:#146647}footer{border-top:1px solid var(--line);padding:18px;text-align:center;font-size:12px;color:var(--muted)}summary:focus-visible,a:focus-visible{outline:3px solid #247953;outline-offset:-3px}@media(max-width:600px){header>div{padding:15px 14px}nav{gap:9px}nav a{font-size:12px}main{padding:21px 13px}summary{grid-template-columns:30px 1fr auto;padding:13px 11px}}
+</style></head><body><header><div><div class="brand">THE BASEBALL <span>WEST</span></div><nav><a href="#rankings">Rankings</a><a href="#schedule">Schedule</a><a href="#method">Methodology</a></nav></div></header>
+<main><section id="rankings"><div class="over">2027 SEASON · NCAA DIVISION I</div><h1>WCC Baseball Power Rankings</h1><span class="pill">Preseason · unranked</span><p>2027 game statistics are not yet available. Teams are listed alphabetically; current scores, projections and momentum remain withheld until verified data and an approved ranking model are available.</p><div id="teams" class="list"></div></section>
+<section class="box" id="schedule"><h2>2027 conference schedule</h2><p>Official conference series announced by the West Coast Conference. Dates may change; check the source before attending.</p><div id="series"></div><p><a id="source" href="https://wccsports.com/">Official schedule announcement</a></p></section>
+<section class="box" id="method"><h2>How the rankings will work</h2><p>Our independent model is being tested on historical box scores. Current performance, projections, player and coach rankings will be distinguished from verified game statistics. Unavailable data will never be treated as zero. Forecasts will be labeled with confidence and methodology when approved for publication.</p><p>Not affiliated with the WCC, NCAA or its member institutions.</p></section></main><footer>THE BASEBALL WEST · Independent college baseball intelligence</footer>
+<script type="application/json" id="seed">{
+  "schema": "baseball-west-public-preseason-v1",
+  "season": 2027,
+  "status": "preseason",
+  "source": "https://wccsports.com/news/2026/12/2/west-coast-conference-announces-2027-baseball-conference-schedule.aspx",
+  "source_retrieved_at": "2026-12-17T20:48:31.286180+00:00",
+  "teams": [
+    {
+      "id": "lmu",
+      "name": "Loyola Marymount",
+      "score": null,
+      "projection": null,
+      "rank": null
+    },
+    {
+      "id": "pac",
+      "name": "Pacific",
+      "score": null,
+      "projection": null,
+      "rank": null
+    },
+    {
+      "id": "pep",
+      "name": "Pepperdine",
+      "score": null,
+      "projection": null,
+      "rank": null
+    },
+    {
+      "id": "por",
+      "name": "Portland",
+      "score": null,
+      "projection": null,
+      "rank": null
+    },
+    {
+      "id": "smc",
+      "name": "Saint Mary's",
+      "score": null,
+      "projection": null,
+      "rank": null
+    },
+    {
+      "id": "usd",
+      "name": "San Diego",
+      "score": null,
+      "projection": null,
+      "rank": null
+    },
+    {
+      "id": "usf",
+      "name": "San Francisco",
+      "score": null,
+      "projection": null,
+      "rank": null
+    },
+    {
+      "id": "scu",
+      "name": "Santa Clara",
+      "score": null,
+      "projection": null,
+      "rank": null
+    },
+    {
+      "id": "sea",
+      "name": "Seattle U",
+      "score": null,
+      "projection": null,
+      "rank": null
+    }
+  ],
+  "conference_series": [
+    {
+      "away": "sea",
+      "home": "pep",
+      "start": "2027-03-25",
+      "end": "2027-03-27"
+    },
+    {
+      "away": "pac",
+      "home": "scu",
+      "start": "2027-03-25",
+      "end": "2027-03-27"
+    },
+    {
+      "away": "lmu",
+      "home": "smc",
+      "start": "2027-03-25",
+      "end": "2027-03-27"
+    },
+    {
+      "away": "por",
+      "home": "usf",
+      "start": "2027-03-25",
+      "end": "2027-03-27"
+    },
+    {
+      "away": "usd",
+      "home": "lmu",
+      "start": "2027-04-02",
+      "end": "2027-04-04"
+    },
+    {
+      "away": "pep",
+      "home": "pac",
+      "start": "2027-04-02",
+      "end": "2027-04-04"
+    },
+    {
+      "away": "scu",
+      "home": "por",
+      "start": "2027-04-02",
+      "end": "2027-04-04"
+    },
+    {
+      "away": "smc",
+      "home": "sea",
+      "start": "2027-04-02",
+      "end": "2027-04-04"
+    },
+    {
+      "away": "lmu",
+      "home": "pep",
+      "start": "2027-04-09",
+      "end": "2027-04-11"
+    },
+    {
+      "away": "usf",
+      "home": "scu",
+      "start": "2027-04-09",
+      "end": "2027-04-11"
+    },
+    {
+      "away": "por",
+      "home": "smc",
+      "start": "2027-04-09",
+      "end": "2027-04-11"
+    },
+    {
+      "away": "pac",
+      "home": "usd",
+      "start": "2027-04-09",
+      "end": "2027-04-11"
+    },
+    {
+      "away": "smc",
+      "home": "pac",
+      "start": "2027-04-16",
+      "end": "2027-04-18"
+    },
+    {
+      "away": "sea",
+      "home": "por",
+      "start": "2027-04-16",
+      "end": "2027-04-18"
+    },
+    {
+      "away": "usd",
+      "home": "scu",
+      "start": "2027-04-16",
+      "end": "2027-04-18"
+    },
+    {
+      "away": "pep",
+      "home": "usf",
+      "start": "2027-04-16",
+      "end": "2027-04-18"
+    },
+    {
+      "away": "lmu",
+      "home": "por",
+      "start": "2027-04-23",
+      "end": "2027-04-25"
+    },
+    {
+      "away": "pac",
+      "home": "sea",
+      "start": "2027-04-23",
+      "end": "2027-04-25"
+    },
+    {
+      "away": "scu",
+      "home": "smc",
+      "start": "2027-04-23",
+      "end": "2027-04-25"
+    },
+    {
+      "away": "usf",
+      "home": "usd",
+      "start": "2027-04-23",
+      "end": "2027-04-25"
+    },
+    {
+      "away": "sea",
+      "home": "lmu",
+      "start": "2027-04-30",
+      "end": "2027-05-02"
+    },
+    {
+      "away": "por",
+      "home": "pac",
+      "start": "2027-04-30",
+      "end": "2027-05-02"
+    },
+    {
+      "away": "pep",
+      "home": "usd",
+      "start": "2027-04-30",
+      "end": "2027-05-02"
+    },
+    {
+      "away": "smc",
+      "home": "usf",
+      "start": "2027-04-30",
+      "end": "2027-05-02"
+    },
+    {
+      "away": "pac",
+      "home": "lmu",
+      "start": "2027-05-07",
+      "end": "2027-05-09"
+    },
+    {
+      "away": "scu",
+      "home": "pep",
+      "start": "2027-05-07",
+      "end": "2027-05-09"
+    },
+    {
+      "away": "usf",
+      "home": "sea",
+      "start": "2027-05-07",
+      "end": "2027-05-09"
+    },
+    {
+      "away": "usd",
+      "home": "smc",
+      "start": "2027-05-07",
+      "end": "2027-05-09"
+    },
+    {
+      "away": "smc",
+      "home": "pep",
+      "start": "2027-05-14",
+      "end": "2027-05-16"
+    },
+    {
+      "away": "sea",
+      "home": "scu",
+      "start": "2027-05-14",
+      "end": "2027-05-16"
+    },
+    {
+      "away": "por",
+      "home": "usd",
+      "start": "2027-05-14",
+      "end": "2027-05-16"
+    },
+    {
+      "away": "lmu",
+      "home": "usf",
+      "start": "2027-05-14",
+      "end": "2027-05-16"
+    },
+    {
+      "away": "scu",
+      "home": "lmu",
+      "start": "2027-05-20",
+      "end": "2027-05-22"
+    },
+    {
+      "away": "usf",
+      "home": "pac",
+      "start": "2027-05-20",
+      "end": "2027-05-22"
+    },
+    {
+      "away": "pep",
+      "home": "por",
+      "start": "2027-05-20",
+      "end": "2027-05-22"
+    },
+    {
+      "away": "usd",
+      "home": "sea",
+      "start": "2027-05-20",
+      "end": "2027-05-22"
+    }
+  ]
 }
-function playerRows(t,cat){
- return ranked(t.groups[cat],cat).map(p=>'<button class="player-button" data-profile="'+p.id+'" style="--score:'+color(p.current)+'"><div class="player-top"><span class="player-rank">'+p.rank+'</span><div class="player-info"><strong>'+esc(p.name)+'</strong><small>'+esc(p.meta)+' · <span class="trend '+trendClass(p.move)+'">'+movement(p.move)+'</span></small></div><span class="player-score">'+p.current.toFixed(1)+'</span><i class="chevron"></i></div><div class="player-bar">'+bar(p)+'</div></button>').join('');
-}
-function teamRow(t){
- const open=expanded.has(t.id), cat=tabByTeam[t.id]||'Fielders';
- const components=Object.fromEntries(WEIGHTS.team.map((w,i)=>[w[0],t.components[i]]));
- return '<article class="team" id="team-'+t.id+'"><button class="team-button" data-team="'+t.id+'" aria-expanded="'+open+'" aria-controls="details-'+t.id+'" style="--team:'+t.color+';--score:'+color(t.current)+'"><div class="team-top"><span class="rank">'+t.rank+'</span><span class="team-logo">'+t.abbr+'</span><div><div class="team-name">'+esc(t.name)+'</div><div class="team-meta"><span>'+esc(t.mascot)+' · '+esc(t.record)+'</span><span class="trend '+trendClass(t.move)+'">'+movement(t.move)+'</span><span class="trend '+trendClass(t.momentum)+'">'+signed(t.momentum)+' pts form</span></div></div><div class="score">'+t.current.toFixed(1)+'<span class="score-label">POWER SCORE</span></div><i class="chevron"></i></div><div class="team-bar">'+bar(t)+'</div></button><div class="expanded" id="details-'+t.id+'" '+(open?'':'hidden')+'><div class="metrics">'+['Offense','Pitching','Coaching'].map(m=>'<div class="metric">'+m+'<strong>'+components[m]+'</strong></div>').join('')+'</div><button class="details-link" data-profile="'+t.id+'">Team trends &amp; score breakdown</button><div class="tabs" role="group" aria-label="Ranking categories">'+Object.keys(t.groups).map(c=>'<button class="tab" aria-pressed="'+(cat===c)+'" data-tab="'+c+'" data-id="'+t.id+'">'+c+'</button>').join('')+'</div><div class="players">'+playerRows(t,cat)+'</div><div class="confidence">Forecast confidence: <strong>'+t.confidence+'%</strong> · Demo rankings within this team</div></div></article>';
-}
-function render(){
- const key=sort.value;
- let ordered=[...teams];if(key==='projected')ordered.sort((a,b)=>b.projected-a.projected||a.rank-b.rank);if(key==='momentum')ordered.sort((a,b)=>b.momentum-a.momentum||a.rank-b.rank);
- el.innerHTML=ordered.map(teamRow).join('');
-}
-sort.addEventListener('change',render);
-el.addEventListener('click',e=>{
- const team=e.target.closest('[data-team]'),tab=e.target.closest('[data-tab]'),profile=e.target.closest('[data-profile]');
- if(team){const id=team.dataset.team, open=expanded.has(id);if(open)expanded.delete(id);else expanded.add(id);team.setAttribute('aria-expanded',String(!open));$('#details-'+id).hidden=open;}
- if(tab){const id=tab.dataset.id;tabByTeam[id]=tab.dataset.tab;const row=$('#details-'+id);row.querySelectorAll('.tab').forEach(b=>{b.setAttribute('aria-pressed',String(b===tab));});row.querySelector('.players').innerHTML=playerRows(teams.find(t=>t.id===id),tab.dataset.tab);}
- if(profile){lastTrigger=profile;showProfile(profile.dataset.profile);}
-});
-function findProfile(id){for(const t of teams){if(t.id===id)return {entity:t,team:t,type:'team'};for(const cat in t.groups){const p=ranked(t.groups[cat],cat).find(p=>p.id===id);if(p)return {entity:p,team:t,type:cat};}}}
-function showProfile(id,updateHash=true){
- const found=findProfile(id);if(!found)return;
- activeProfile=found;const {entity:e,team,type}=found;
- $('#profile-content').innerHTML='<div class="profile-inner"><div class="profile-top"><div><span class="demo">ILLUSTRATIVE DATA</span><h2>'+esc(e.name)+'</h2><p class="profile-note">'+esc(type==='team'?team.mascot:team.name+' · '+e.meta)+'</p></div><button class="close" aria-label="Close profile">×</button></div><div class="profile-score"><div>Current<strong style="color:'+color(e.current)+'">'+e.current.toFixed(1)+'</strong></div><div>Projected<strong>'+e.projected.toFixed(1)+'</strong></div><div>Model confidence<strong>'+e.confidence+'%</strong></div></div>'+bar(e)+'<h3 style="margin:24px 0 0">Performance history</h3><canvas id="history" role="img" aria-label="Illustrative power score history '+[...e.history,e.current].join(', ')+'; projected '+e.projected+'"></canvas><div class="chart-legend"><span><i></i> Current history</span><span><i class="dashed"></i> Forecast</span></div><h3 style="margin:24px 0 10px">Sample statistics</h3><div class="stat-grid">'+Object.entries(e.stats).map(([label,val])=>'<div>'+esc(label)+'<strong>'+esc(val)+'</strong></div>').join('')+'</div><h3>Score breakdown</h3>'+WEIGHTS[type].map(([label,w],i)=>'<div class="weight"><span>'+label+' ('+w+'%)</span><strong>'+e.components[i]+'</strong></div><div class="weight-track"><div style="width:'+e.components[i]+'%;background:'+color(e.components[i])+'"></div></div>').join('')+'<p class="profile-note" style="margin:18px 0">Fictional history and scores; confidence is synthetic, not a calibrated probability.</p><button class="details-link" id="copy-profile">Copy profile link</button><span id="copy-status" class="profile-note" role="status"></span></div>';
- if(!dialog.open)dialog.showModal();if(updateHash)history.replaceState(null,'','#profile='+id);
- $('#profile-content .close').onclick=()=>dialog.close();
- $('#copy-profile').onclick=async()=>{try{await navigator.clipboard.writeText(location.href);$('#copy-status').textContent='Link copied';}catch{$('#copy-status').textContent='Copy the address from your browser.';}};
- requestAnimationFrame(drawChart);
-}
-function drawChart(){
- if(!activeProfile||!dialog.open)return;
- const e=activeProfile.entity,c=$('#history'),width=c.clientWidth,height=200,dpr=devicePixelRatio||1;
- if(!width)return;c.width=width*dpr;c.height=height*dpr;const ctx=c.getContext('2d');ctx.scale(dpr,dpr);
- const l=36,r=16,t=12,b=29,x=i=>l+(width-l-r)*i/7,y=v=>t+(100-v)*(height-t-b)/100;
- ctx.font='11px system-ui';ctx.fillStyle='#697b82';ctx.textAlign='right';ctx.textBaseline='middle';
- for(let v=0;v<=100;v+=25){ctx.strokeStyle='#dfe6e5';ctx.lineWidth=1;ctx.beginPath();ctx.moveTo(l,y(v));ctx.lineTo(width-r,y(v));ctx.stroke();ctx.fillText(v,l-7,y(v));}
- const vals=[...e.history,e.current];ctx.strokeStyle='#178552';ctx.lineWidth=2.5;ctx.beginPath();vals.forEach((v,i)=>i?ctx.lineTo(x(i),y(v)):ctx.moveTo(x(i),y(v)));ctx.stroke();
- vals.forEach((v,i)=>{ctx.beginPath();ctx.arc(x(i),y(v),3,0,Math.PI*2);ctx.fillStyle='#178552';ctx.fill()});
- ctx.strokeStyle='#54758d';ctx.setLineDash([6,4]);ctx.beginPath();ctx.moveTo(x(4),y(e.current));ctx.lineTo(x(7),y(e.projected));ctx.stroke();ctx.setLineDash([]);
- ctx.fillStyle='#54758d';ctx.beginPath();ctx.arc(x(7),y(e.projected),4,0,Math.PI*2);ctx.fill();
- ctx.fillStyle='#697b82';ctx.textAlign='center';ctx.textBaseline='top';[[0,'Week 1'],[2,'Week 3'],[4,'Current'],[7,'Season end']].forEach(([i,s])=>ctx.fillText(s,x(i)-(i===7?18:0),height-b+9));
-}
-dialog.addEventListener('close',()=>{activeProfile=null;if(location.hash.startsWith('#profile='))history.replaceState(null,'','#rankings');lastTrigger?.focus();});
-dialog.addEventListener('click',e=>{if(e.target===dialog){const r=dialog.getBoundingClientRect();if(e.clientX<r.left||e.clientX>r.right||e.clientY<r.top||e.clientY>r.bottom)dialog.close();}});
-window.addEventListener('resize',drawChart);
-window.addEventListener('hashchange',()=>{if(location.hash.startsWith('#profile='))showProfile(location.hash.slice(9),false);else if(dialog.open)dialog.close();});
-$('#methods').innerHTML=Object.entries(WEIGHTS).map(([type,terms])=>'<div class="method-card"><h3>'+(type==='team'?'Team power score':type)+'</h3>'+terms.map(([name,w])=>'<div class="weight"><span>'+name+'</span><strong>'+w+'%</strong></div><div class="weight-track"><div style="width:'+w+'%"></div></div>').join('')+'</div>').join('');
-render();if(location.hash.startsWith('#profile='))showProfile(location.hash.slice(9),false);
+</script><script>
+"use strict";const $=s=>document.getElementById(s),create=(t,txt,cl)=>{let a=document.createElement(t);a.textContent=txt||"";if(cl)a.className=cl;return a};const ids=new Set(["smc","usd","scu","por","lmu","pep","usf","pac","sea"]);const source="https://wccsports.com/news/2026/12/2/west-coast-conference-announces-2027-baseball-conference-schedule.aspx";
+function validate(d){return d?.schema==="baseball-west-public-preseason-v1"&&d.season===2027&&d.status==="preseason"&&d.source===source&&d.teams?.length===9&&new Set(d.teams.map(t=>t.id)).size===9&&d.teams.every(t=>ids.has(t.id)&&typeof t.name==="string"&&t.score===null&&t.rank===null&&t.projection===null)&&d.conference_series?.length===36&&d.conference_series.every(s=>ids.has(s.away)&&ids.has(s.home)&&s.away!==s.home&&/^2027-\d{2}-\d{2}$/.test(s.start)&&/^2027-\d{2}-\d{2}$/.test(s.end)&&s.start<=s.end)}
+function render(d){if(!validate(d))return;let names=Object.fromEntries(d.teams.map(t=>[t.id,t.name]));$("teams").replaceChildren();$("series").replaceChildren();$("source").href=source;
+for(const t of d.teams){let a=create("details"),s=create("summary"),left=create("div",t.id.toUpperCase(),"abbr"),name=create("div"),right=create("div","","score");name.append(create("div",t.name,"name"),create("div","","bar"));right.append(create("b","—"),create("span","Not ranked"));s.append(left,name,right);let body=create("div","","inner");body.append(create("p","Current score: unavailable · Projection: unavailable · Momentum: unavailable","muted"),create("h3","Fielders · Pitchers · Coaches"),create("p","Rankings will appear after verified player and coaching data are available.","muted"),create("h3","Conference series"));for(const g of d.conference_series.filter(g=>g.away===t.id||g.home===t.id)){let r=create("div","","row");r.append(create("strong",g.away===t.id?"at "+names[g.home]:"vs "+names[g.away]),create("span",g.start.slice(5)+" – "+g.end.slice(5)));body.append(r)}a.append(s,body);$("teams").append(a)}
+for(const g of d.conference_series){let r=create("div","","row");r.append(create("strong",names[g.away]+" at "+names[g.home]),create("span",g.start.slice(5)+" – "+g.end.slice(5)));$("series").append(r)}}
+const seed=JSON.parse($("seed").textContent);render(seed);if(location.protocol==="https:"||location.protocol==="http:")fetch("./public-feed.json",{cache:"no-store",credentials:"omit"}).then(r=>{if(!r.ok)throw Error();return r.json()}).then(d=>{if(validate(d))render(d)}).catch(()=>{});
 </script></body></html>
