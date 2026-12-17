@@ -1,0 +1,3237 @@
+{
+  "as_of": "2026-12-17",
+  "schema": "baseball-west-rosters-v1",
+  "season": 2027,
+  "teams": [
+    {
+      "coaches": [
+        {
+          "name": "Eric Valenzuela",
+          "role": "Head Coach"
+        },
+        {
+          "name": "Daniel Costanza",
+          "role": "Associate Head Coach & Recruiting Coordinator"
+        },
+        {
+          "name": "Ari Adut",
+          "role": "Assistant Coach - Hitting"
+        },
+        {
+          "name": "Andrew Shebloski",
+          "role": "Assistant Coach/Director of Baseball Operations"
+        }
+      ],
+      "head_coach_count": 1,
+      "players": [
+        {
+          "class": "Sr.",
+          "history": [],
+          "id": "11b74a8e056514c1f12bb8b1",
+          "jersey": "2",
+          "name": "Nick Allred",
+          "position": "OF"
+        },
+        {
+          "class": "Fr.",
+          "history": [],
+          "id": "73c28405d29a0fa8fa7a1c90",
+          "jersey": "3",
+          "name": "Evan Furuichi",
+          "position": "INF"
+        },
+        {
+          "class": "So.",
+          "history": [],
+          "id": "f70473bdb6a959dc231d8cf9",
+          "jersey": "4",
+          "name": "Ian Josephson",
+          "position": "INF"
+        },
+        {
+          "class": "Fr.",
+          "history": [],
+          "id": "1c5fd6bfb20da1f209c63c10",
+          "jersey": "5",
+          "name": "Brady McKay",
+          "position": "INF"
+        },
+        {
+          "class": "Fr.",
+          "history": [],
+          "id": "6e6fd0a8cf78b9dd3531bbd9",
+          "jersey": "6",
+          "name": "Jonah Castle",
+          "position": "C"
+        },
+        {
+          "class": "Jr.",
+          "history": [],
+          "id": "e9f1260755aa4e9b17272be7",
+          "jersey": "7",
+          "name": "Colin Linteo",
+          "position": "INF"
+        },
+        {
+          "class": "So.",
+          "history": [],
+          "id": "e9fbd4659bd283ff84ecc49a",
+          "jersey": "8",
+          "name": "Dario Freschi",
+          "position": "INF"
+        },
+        {
+          "class": "Fr.",
+          "history": [],
+          "id": "b5b5a33e807ebab3fd2ce37f",
+          "jersey": "9",
+          "name": "Wyatt Mohler",
+          "position": "INF"
+        },
+        {
+          "class": "Jr.",
+          "history": [],
+          "id": "dccdf183961d7e6a331a7d26",
+          "jersey": "12",
+          "name": "Jackson Norton",
+          "position": "OF"
+        },
+        {
+          "class": "So.",
+          "history": [],
+          "id": "7d48226656d224786578f6cf",
+          "jersey": "13",
+          "name": "Jake Nobles",
+          "position": "RHP/UTL"
+        },
+        {
+          "class": "Jr.",
+          "history": [],
+          "id": "1065c65498f13f153defa1c2",
+          "jersey": "14",
+          "name": "Sam Kretsch",
+          "position": "RHP"
+        },
+        {
+          "class": "So.",
+          "history": [],
+          "id": "e5c338343658094f1df95c34",
+          "jersey": "17",
+          "name": "Brayden Gutierrez",
+          "position": "C"
+        },
+        {
+          "class": "Fr.",
+          "history": [],
+          "id": "32806365bd4689510653a411",
+          "jersey": "18",
+          "name": "Hudson Osterhout",
+          "position": "OF"
+        },
+        {
+          "class": "R-Jr.",
+          "history": [],
+          "id": "0a9fbe302fe9795428caab13",
+          "jersey": "19",
+          "name": "Brett Williams",
+          "position": "C"
+        },
+        {
+          "class": "Fr.",
+          "history": [],
+          "id": "e110cac32d57f9d8286c80fd",
+          "jersey": "20",
+          "name": "Cameron Clouse",
+          "position": "C"
+        },
+        {
+          "class": "Gr.",
+          "history": [],
+          "id": "c2f40dc28fac368f858aaf66",
+          "jersey": "21",
+          "name": "Alex Dolan",
+          "position": "OF"
+        },
+        {
+          "class": "Fr.",
+          "history": [],
+          "id": "f4a993528004e901181e6fa9",
+          "jersey": "22",
+          "name": "Ari Rothman",
+          "position": "OF"
+        },
+        {
+          "class": "Jr.",
+          "history": [],
+          "id": "3f695cc10b5b048540b3f997",
+          "jersey": "23",
+          "name": "Makoa Sniffen",
+          "position": "INF"
+        },
+        {
+          "class": "So.",
+          "history": [],
+          "id": "8aa39c26d2f9ec990fa56459",
+          "jersey": "24",
+          "name": "Cooper Berger",
+          "position": "RHP"
+        },
+        {
+          "class": "Fr.",
+          "history": [],
+          "id": "56f2234966fa9351ab5a1e3d",
+          "jersey": "25",
+          "name": "Micah Boo",
+          "position": "LHP"
+        },
+        {
+          "class": "R-So.",
+          "history": [],
+          "id": "a074f2e5d18b188bcf506d25",
+          "jersey": "26",
+          "name": "Max Johnson",
+          "position": "RHP"
+        },
+        {
+          "class": "R-Jr.",
+          "history": [],
+          "id": "d3851ae35ce977c4bcd8abb4",
+          "jersey": "27",
+          "name": "Joel Roberts",
+          "position": "OF"
+        },
+        {
+          "class": "Fr.",
+          "history": [],
+          "id": "9db934b8a512f48c8e8e3e46",
+          "jersey": "28",
+          "name": "Elliot De La Torre",
+          "position": "LHP"
+        },
+        {
+          "class": "R-Fr.",
+          "history": [],
+          "id": "30d26605d8e8b3c7d5b97dec",
+          "jersey": "29",
+          "name": "Nolan Eberwein",
+          "position": "OF"
+        },
+        {
+          "class": "Gr.",
+          "history": [],
+          "id": "cab0910c27bc684a0628f7fb",
+          "jersey": "30",
+          "name": "Donovan Chriss",
+          "position": "RHP"
+        },
+        {
+          "class": "R-So.",
+          "history": [],
+          "id": "12b83015da8f1c76a99dc1f2",
+          "jersey": "31",
+          "name": "Chase Wagner",
+          "position": "RHP"
+        },
+        {
+          "class": "Jr.",
+          "history": [],
+          "id": "12cc3a0fb83c1fb6c6e12e53",
+          "jersey": "32",
+          "name": "Calvin Johnson",
+          "position": "RHP"
+        },
+        {
+          "class": "So.",
+          "history": [],
+          "id": "a08ef1bdbad11793e5dda8db",
+          "jersey": "33",
+          "name": "Theodore Anderson",
+          "position": "INF"
+        },
+        {
+          "class": "Fr.",
+          "history": [],
+          "id": "cfe3d0527dbc732fc9250c87",
+          "jersey": "35",
+          "name": "Johnny Villarreal",
+          "position": "LHP"
+        },
+        {
+          "class": "Fr.",
+          "history": [],
+          "id": "dfbda139fa4da3718e1980a0",
+          "jersey": "36",
+          "name": "Cole Knupfer",
+          "position": "LHP"
+        },
+        {
+          "class": "Fr.",
+          "history": [],
+          "id": "205a4373823a218495fce5b3",
+          "jersey": "37",
+          "name": "Ethan Williams",
+          "position": "RHP"
+        },
+        {
+          "class": "Fr.",
+          "history": [],
+          "id": "0e6a6469c2aada805eb92149",
+          "jersey": "38",
+          "name": "Morgan Winfield",
+          "position": "RHP/UTL"
+        },
+        {
+          "class": "Fr.",
+          "history": [],
+          "id": "e98fe57ce04cba49de33938d",
+          "jersey": "39",
+          "name": "Damian Catano",
+          "position": "LHP/UTL"
+        },
+        {
+          "class": "Jr.",
+          "history": [],
+          "id": "6d321488e72ea4c8988adc57",
+          "jersey": "40",
+          "name": "Malachi Bosschart",
+          "position": "RHP"
+        },
+        {
+          "class": "Rs.",
+          "history": [],
+          "id": "80770ccd006f8fe823fc284c",
+          "jersey": "41",
+          "name": "Aidan Harty",
+          "position": "RHP"
+        },
+        {
+          "class": "Jr.",
+          "history": [],
+          "id": "5c44e489975f505403e9cd23",
+          "jersey": "42",
+          "name": "Micah Nicholson",
+          "position": "INF"
+        },
+        {
+          "class": "Jr.",
+          "history": [],
+          "id": "f68d0cdb750e0e675898311f",
+          "jersey": "43",
+          "name": "Diego Lovesy",
+          "position": "RHP"
+        },
+        {
+          "class": "R-Jr.",
+          "history": [],
+          "id": "4137ed7fb1227cc1906d40cc",
+          "jersey": "44",
+          "name": "Andrew Wasilchuk",
+          "position": "OF"
+        },
+        {
+          "class": "So.",
+          "history": [],
+          "id": "cd9ee862b7d635921c53bd9c",
+          "jersey": "45",
+          "name": "Caden Miller",
+          "position": "LHP"
+        },
+        {
+          "class": "R-Jr.",
+          "history": [],
+          "id": "5d5481433f87b08b6b87247b",
+          "jersey": "46",
+          "name": "Jack Soares",
+          "position": "RHP"
+        },
+        {
+          "class": "Fr.",
+          "history": [],
+          "id": "94057a4d3d2b9e5596b6c80e",
+          "jersey": "47",
+          "name": "Vincent De Marcos",
+          "position": "RHP"
+        },
+        {
+          "class": "Fr.",
+          "history": [],
+          "id": "f5fe1cd98c81c56874c1a0ad",
+          "jersey": "48",
+          "name": "Aiden Simpson",
+          "position": "UTL"
+        },
+        {
+          "class": "So.",
+          "history": [],
+          "id": "cedfc59bedb13747053a9000",
+          "jersey": "51",
+          "name": "Jake Sekany",
+          "position": "RHP"
+        }
+      ],
+      "source": "https://smcgaels.com/sports/baseball/roster/2027",
+      "team": "smc"
+    },
+    {
+      "coaches": [
+        {
+          "name": "Brock Ungricht",
+          "role": "Head Coach"
+        },
+        {
+          "name": "Jake Silverman",
+          "role": "Assistant Coach/Recruiting Coordinator"
+        },
+        {
+          "name": "Nathan Bannister",
+          "role": "Assistant Coach - Pitching"
+        },
+        {
+          "name": "Grady Miller",
+          "role": "Assistant Coach"
+        },
+        {
+          "name": "Jared Suwyn",
+          "role": "Director of Baseball Operations"
+        },
+        {
+          "name": "Tyler Wilson",
+          "role": "Assistant Performance Coach"
+        },
+        {
+          "name": "Luke Bouchard",
+          "role": "Special Assistant to the Head Coach"
+        }
+      ],
+      "head_coach_count": 1,
+      "players": [
+        {
+          "class": "Fr.",
+          "history": [],
+          "id": "f79899a746b4a5a49d7b7a6c",
+          "jersey": "1",
+          "name": "Jordan Walczykowski",
+          "position": "OF"
+        },
+        {
+          "class": "Jr.",
+          "history": [],
+          "id": "9880cd8d90696450a131f685",
+          "jersey": "2",
+          "name": "Jackson Forbes",
+          "position": "INF"
+        },
+        {
+          "class": "Fr.",
+          "history": [],
+          "id": "f3781a53013515bba18e9620",
+          "jersey": "3",
+          "name": "Chase Marlow",
+          "position": "UTIL"
+        },
+        {
+          "class": "Jr.",
+          "history": [],
+          "id": "2f5fa07a3f33272b85d07a04",
+          "jersey": "4",
+          "name": "Owen Rodgers",
+          "position": "C"
+        },
+        {
+          "class": "Fr.",
+          "history": [],
+          "id": "6e7260395f4a866882a16d6d",
+          "jersey": "5",
+          "name": "Colton Christman",
+          "position": "LHP/OF"
+        },
+        {
+          "class": "Fr.",
+          "history": [],
+          "id": "01db3c99526bbf24260c8556",
+          "jersey": "6",
+          "name": "Devin Simonton",
+          "position": "INF"
+        },
+        {
+          "class": "Jr.",
+          "history": [],
+          "id": "052b4339460cec7af8b92872",
+          "jersey": "7",
+          "name": "CJ Moran",
+          "position": "UTIL"
+        },
+        {
+          "class": "So.",
+          "history": [],
+          "id": "b4207fd2d9f23b8121dbaaf8",
+          "jersey": "8",
+          "name": "Diego Gonzalez",
+          "position": "INF"
+        },
+        {
+          "class": "Jr.",
+          "history": [],
+          "id": "a8576e63640d98d588ff6cc0",
+          "jersey": "9",
+          "name": "David Mysza",
+          "position": "INF"
+        },
+        {
+          "class": "Jr.",
+          "history": [],
+          "id": "850bc320e5906dc11442a0eb",
+          "jersey": "11",
+          "name": "Luke Ulrich",
+          "position": "RHP"
+        },
+        {
+          "class": "Gr.",
+          "history": [],
+          "id": "908e041689e7ec5b9ace9153",
+          "jersey": "12",
+          "name": "Alessandro Castro",
+          "position": "LHP"
+        },
+        {
+          "class": "So.",
+          "history": [],
+          "id": "37f01a51d59496908c753e2f",
+          "jersey": "13",
+          "name": "Phoenix Brant",
+          "position": "OF/RHP"
+        },
+        {
+          "class": "Gr.",
+          "history": [],
+          "id": "a0133de8b2c0ad35d9f505ab",
+          "jersey": "14",
+          "name": "Kyle Becker",
+          "position": "OF"
+        },
+        {
+          "class": "Jr.",
+          "history": [],
+          "id": "c8ae8a216421566d585fe1ab",
+          "jersey": "15",
+          "name": "Justin Heffler",
+          "position": "OF"
+        },
+        {
+          "class": "Gr.",
+          "history": [],
+          "id": "6220c48e563232aeb29793f3",
+          "jersey": "16",
+          "name": "Gabe Miranda",
+          "position": "OF"
+        },
+        {
+          "class": "Fr.",
+          "history": [],
+          "id": "a23e12fc505a2f18e66facf0",
+          "jersey": "19",
+          "name": "Hunter Weller",
+          "position": "RHP"
+        },
+        {
+          "class": "Fr.",
+          "history": [],
+          "id": "61f20fd7d5663ca16ace8c1e",
+          "jersey": "20",
+          "name": "Hudson Hall",
+          "position": "C"
+        },
+        {
+          "class": "So.",
+          "history": [],
+          "id": "9e21681f58787e0a136888de",
+          "jersey": "21",
+          "name": "Caleb Sebek",
+          "position": "RHP"
+        },
+        {
+          "class": "Jr.",
+          "history": [],
+          "id": "71520383fef85984bb9e55ce",
+          "jersey": "22",
+          "name": "Murdoch Taylor",
+          "position": "RHP"
+        },
+        {
+          "class": "Fr.",
+          "history": [],
+          "id": "2dcd2c84122ee5a941628c19",
+          "jersey": "23",
+          "name": "Akanni Owodunni",
+          "position": "C"
+        },
+        {
+          "class": "Jr.",
+          "history": [],
+          "id": "323366db6d4c2d0ac4f97166",
+          "jersey": "24",
+          "name": "Wade Thewes",
+          "position": "RHP"
+        },
+        {
+          "class": "Fr.",
+          "history": [],
+          "id": "c32e50063a0535181c357036",
+          "jersey": "26",
+          "name": "Logan Brooks",
+          "position": "UTIL"
+        },
+        {
+          "class": "So.",
+          "history": [],
+          "id": "cdf5d597fb6a70477ceeb4da",
+          "jersey": "27",
+          "name": "Lucas Shannon",
+          "position": "RHP"
+        },
+        {
+          "class": "Fr.",
+          "history": [],
+          "id": "3ca606a2340397d7114fc0f1",
+          "jersey": "28",
+          "name": "Max Tello",
+          "position": "RHP"
+        },
+        {
+          "class": "Jr.",
+          "history": [],
+          "id": "04d072e3a2c789ba7426d134",
+          "jersey": "29",
+          "name": "Adrian Beltre Jr.",
+          "position": "INF/RHP"
+        },
+        {
+          "class": "Fr.",
+          "history": [],
+          "id": "7794f2f00555f4fc4c3b887b",
+          "jersey": "31",
+          "name": "Jake Robbins",
+          "position": "RHP"
+        },
+        {
+          "class": "Fr.",
+          "history": [],
+          "id": "d7d81056f4f2eb0b3920ace7",
+          "jersey": "32",
+          "name": "Jack McGuire",
+          "position": "RHP"
+        },
+        {
+          "class": "Jr.",
+          "history": [],
+          "id": "82bd95caa7b0e15f3868b759",
+          "jersey": "34",
+          "name": "Dane Leblanc",
+          "position": "RHP"
+        },
+        {
+          "class": "Gr.",
+          "history": [],
+          "id": "15d49713c11b4ad4731c9cbc",
+          "jersey": "36",
+          "name": "Ryan Hughes",
+          "position": "RHP"
+        },
+        {
+          "class": "Fr.",
+          "history": [],
+          "id": "2a41b90ae0ea6375a92bc301",
+          "jersey": "37",
+          "name": "Beau Friesen",
+          "position": "OF/RHP"
+        },
+        {
+          "class": "Jr.",
+          "history": [],
+          "id": "10742d2dd2aae270c3338b6d",
+          "jersey": "39",
+          "name": "Porter Rovin",
+          "position": "LHP"
+        },
+        {
+          "class": "Gr.",
+          "history": [],
+          "id": "33d73f0c6feeb923e030ee84",
+          "jersey": "44",
+          "name": "Charlie Rogan",
+          "position": "1B"
+        },
+        {
+          "class": "So.",
+          "history": [],
+          "id": "2aa0f92f48a8f72844e26d00",
+          "jersey": "45",
+          "name": "John Lisec",
+          "position": "RHP"
+        },
+        {
+          "class": "Fr.",
+          "history": [],
+          "id": "0b08252cc329bf683dac79e0",
+          "jersey": "47",
+          "name": "Maddox Ponsford",
+          "position": "INF"
+        },
+        {
+          "class": "Jr.",
+          "history": [],
+          "id": "ea0626c14a8318210935c56b",
+          "jersey": "48",
+          "name": "Chaz McRoberts",
+          "position": "RHP"
+        },
+        {
+          "class": "Jr.",
+          "history": [],
+          "id": "7815b40e3a3e29d83713c2f1",
+          "jersey": "49",
+          "name": "Andrew Padova",
+          "position": "RHP"
+        },
+        {
+          "class": "Sr.",
+          "history": [],
+          "id": "e2bbfd567a8bc2cdea5b64a6",
+          "jersey": "56",
+          "name": "Kyle Bade",
+          "position": "LHP"
+        }
+      ],
+      "source": "https://usdtoreros.com/sports/baseball/roster/2027",
+      "team": "usd"
+    },
+    {
+      "coaches": [
+        {
+          "name": "Rusty Filter",
+          "role": "Head Coach"
+        },
+        {
+          "name": "Jay Brossman",
+          "role": "Assistant Coach"
+        },
+        {
+          "name": "Jason Dicochea",
+          "role": "Assistant Coach"
+        },
+        {
+          "name": "Josh Goossen-Brown",
+          "role": "Assistant Coach"
+        },
+        {
+          "name": "Chris Perry",
+          "role": "Volunteer Coach"
+        }
+      ],
+      "head_coach_count": 1,
+      "players": [
+        {
+          "class": "Sr.",
+          "history": [],
+          "id": "55cb37f8aaeb9202e0303250",
+          "jersey": "1",
+          "name": "Payton Lambert",
+          "position": "OF"
+        },
+        {
+          "class": "R-Jr.",
+          "history": [],
+          "id": "c4a4052651921cb842ee0c65",
+          "jersey": "2",
+          "name": "Russ Filter",
+          "position": "INF/C"
+        },
+        {
+          "class": "Jr.",
+          "history": [],
+          "id": "0c4de7a00de7e028a25bc67c",
+          "jersey": "3",
+          "name": "Jacob Freer",
+          "position": "INF"
+        },
+        {
+          "class": "R-Sr.",
+          "history": [],
+          "id": "51748264557390971a15bd84",
+          "jersey": "4",
+          "name": "James Bose",
+          "position": "INF"
+        },
+        {
+          "class": "Fr.",
+          "history": [],
+          "id": "fe0f10bd547be8f98273a621",
+          "jersey": "5",
+          "name": "Cameron Davidson",
+          "position": "INF"
+        },
+        {
+          "class": "Fr.",
+          "history": [],
+          "id": "18dcdfefa699769e7a16ce17",
+          "jersey": "7",
+          "name": "Jack Moseley",
+          "position": "RHP"
+        },
+        {
+          "class": "Fr.",
+          "history": [],
+          "id": "b333845f35c696a9b3818d90",
+          "jersey": "8",
+          "name": "Nico Pollioni",
+          "position": "C/UTIL"
+        },
+        {
+          "class": "So.",
+          "history": [],
+          "id": "e0930395c3f10a4795d60dec",
+          "jersey": "10",
+          "name": "Hunter Fujimoto",
+          "position": "OF"
+        },
+        {
+          "class": "So.",
+          "history": [],
+          "id": "a8b2f11879094b6b096cce32",
+          "jersey": "11",
+          "name": "Max Reimers",
+          "position": "RHP"
+        },
+        {
+          "class": "Jr.",
+          "history": [],
+          "id": "eb9a1987cc8e1acad9defbfe",
+          "jersey": "12",
+          "name": "Tate Medicoff",
+          "position": "INF/OF"
+        },
+        {
+          "class": "So.",
+          "history": [],
+          "id": "04c6093d69c2f5355f8e2d90",
+          "jersey": "13",
+          "name": "Jackson Cook",
+          "position": "RHP"
+        },
+        {
+          "class": "R-Sr.",
+          "history": [],
+          "id": "1aa9d400db7e1fae9fdc1c33",
+          "jersey": "14",
+          "name": "Max Ross",
+          "position": "OF"
+        },
+        {
+          "class": "Sr.",
+          "history": [],
+          "id": "f80b054dec00cda3f93d3b8b",
+          "jersey": "15",
+          "name": "Koen Carston",
+          "position": "C"
+        },
+        {
+          "class": "R-So.",
+          "history": [],
+          "id": "213bffe0df00583821726c26",
+          "jersey": "16",
+          "name": "Tate Gargasz",
+          "position": "RHP"
+        },
+        {
+          "class": "Sr.",
+          "history": [],
+          "id": "969d547bc0940d8f5497f362",
+          "jersey": "17",
+          "name": "Will Anderson",
+          "position": "INF/OF"
+        },
+        {
+          "class": "R-Jr.",
+          "history": [],
+          "id": "2fbbb70ddbc3e20fbffd7a2e",
+          "jersey": "18",
+          "name": "Bryant Viskovich",
+          "position": "OF"
+        },
+        {
+          "class": "So.",
+          "history": [],
+          "id": "fc6e5ac525e5dfe7972bc005",
+          "jersey": "19",
+          "name": "Matthew Anderson",
+          "position": "RHP"
+        },
+        {
+          "class": "Fr.",
+          "history": [],
+          "id": "c5dda3099bf6df082f7c5d67",
+          "jersey": "20",
+          "name": "Joaquin Scholer",
+          "position": "INF/OF"
+        },
+        {
+          "class": "Fr.",
+          "history": [],
+          "id": "9c51c8911b84b07d9df7815b",
+          "jersey": "21",
+          "name": "Ethan Price",
+          "position": "OF"
+        },
+        {
+          "class": "So.",
+          "history": [],
+          "id": "98a1e404d8086d9d229dacd5",
+          "jersey": "22",
+          "name": "Mace Wheeler",
+          "position": "C"
+        },
+        {
+          "class": "So.",
+          "history": [],
+          "id": "cb90b2bd31a8d810ca7e8a3a",
+          "jersey": "23",
+          "name": "Chase Ruden",
+          "position": "RHP"
+        },
+        {
+          "class": "Jr.",
+          "history": [],
+          "id": "5d877d4dcc5d55f99d7b0772",
+          "jersey": "24",
+          "name": "Luke DeVine",
+          "position": "OF"
+        },
+        {
+          "class": "Fr.",
+          "history": [],
+          "id": "332480322896a343938f6a22",
+          "jersey": "25",
+          "name": "Gino Cappellazzo",
+          "position": "C/UTIL"
+        },
+        {
+          "class": "R-Fr.",
+          "history": [],
+          "id": "607406327362982f3b149a60",
+          "jersey": "26",
+          "name": "Christian Duarte",
+          "position": "LHP"
+        },
+        {
+          "class": "Jr.",
+          "history": [],
+          "id": "d21e577768f75c4820f5c50a",
+          "jersey": "27",
+          "name": "Andrew Rayment",
+          "position": "OF"
+        },
+        {
+          "class": "Jr.",
+          "history": [],
+          "id": "8dddea15795f11bee9903650",
+          "jersey": "28",
+          "name": "Gilbert Roth",
+          "position": "C"
+        },
+        {
+          "class": "R-Jr.",
+          "history": [],
+          "id": "a994a00f4e959bea8a2a25c5",
+          "jersey": "29",
+          "name": "Tyler Alleman",
+          "position": "RHP"
+        },
+        {
+          "class": "Jr.",
+          "history": [],
+          "id": "4f9d66d56fa559a59e0560f7",
+          "jersey": "31",
+          "name": "Andrew Habermann",
+          "position": "RHP"
+        },
+        {
+          "class": "Fr.",
+          "history": [],
+          "id": "5eee9be7c229ac9f4ba17313",
+          "jersey": "32",
+          "name": "Dashiell Story",
+          "position": "LHP"
+        },
+        {
+          "class": "R-Sr.",
+          "history": [],
+          "id": "4e23bbe403b3c90cf32844d7",
+          "jersey": "33",
+          "name": "Robert Aivazian",
+          "position": "RHP"
+        },
+        {
+          "class": "Jr.",
+          "history": [],
+          "id": "9b91f0de28d8ba666071e845",
+          "jersey": "34",
+          "name": "Vincent Braga",
+          "position": "RHP"
+        },
+        {
+          "class": "Sr.",
+          "history": [],
+          "id": "ed74c28ea3a3894004a18173",
+          "jersey": "36",
+          "name": "Jace Gillmore",
+          "position": "RHP"
+        },
+        {
+          "class": "Gr.",
+          "history": [],
+          "id": "a114164669907a4e56717679",
+          "jersey": "37",
+          "name": "Garret Plata",
+          "position": "LHP"
+        },
+        {
+          "class": "So.",
+          "history": [],
+          "id": "f1da64375076454dfcc18e06",
+          "jersey": "38",
+          "name": "Nick Chow",
+          "position": "RHP"
+        },
+        {
+          "class": "Sr.",
+          "history": [],
+          "id": "3c61bcfbf1673a28ac9b1b32",
+          "jersey": "39",
+          "name": "Nathan Huy",
+          "position": "LHP"
+        },
+        {
+          "class": "Fr.",
+          "history": [],
+          "id": "d79b77e52248736fa0191478",
+          "jersey": "40",
+          "name": "Brody Edmonds",
+          "position": "RHP"
+        },
+        {
+          "class": "So.",
+          "history": [],
+          "id": "47925ea75f99c7a4bfadfa2f",
+          "jersey": "41",
+          "name": "Trevor Banning",
+          "position": "RHP/INF"
+        },
+        {
+          "class": "Jr.",
+          "history": [],
+          "id": "218488796314b1f87685696d",
+          "jersey": "43",
+          "name": "RJ Meyn",
+          "position": "LHP"
+        },
+        {
+          "class": "Sr.",
+          "history": [],
+          "id": "22b5b960a0d0f8df4d85c403",
+          "jersey": "44",
+          "name": "Jack Lazark",
+          "position": "RHP"
+        },
+        {
+          "class": "Fr.",
+          "history": [],
+          "id": "35b8c5081e0d9bd3cd932098",
+          "jersey": "45",
+          "name": "Tyler Rogers",
+          "position": "RHP"
+        },
+        {
+          "class": "Fr.",
+          "history": [],
+          "id": "2d01b48cd9a900c85c83a947",
+          "jersey": "46",
+          "name": "Ryan Hubbard",
+          "position": "C/UTIL"
+        },
+        {
+          "class": "Fr.",
+          "history": [],
+          "id": "a67d8b7fc879e002f64473f3",
+          "jersey": "47",
+          "name": "Jimmy Gunn",
+          "position": "LHP"
+        },
+        {
+          "class": "R-Jr.",
+          "history": [],
+          "id": "8981bab21c6199b6337a7f23",
+          "jersey": "49",
+          "name": "Joey Halter",
+          "position": "RHP"
+        },
+        {
+          "class": "Fr.",
+          "history": [],
+          "id": "1e5590fffee1154e67e9ead3",
+          "jersey": "51",
+          "name": "Max Snakenborg",
+          "position": "RHP"
+        },
+        {
+          "class": "So.",
+          "history": [],
+          "id": "4d13a5815fcd29e612b7fb52",
+          "jersey": "52",
+          "name": "Waylon Walsh",
+          "position": "INF"
+        },
+        {
+          "class": "Sr.",
+          "history": [],
+          "id": "9c2b75a0a8271fe149d0f49e",
+          "jersey": "54",
+          "name": "Camden Sos",
+          "position": "INF"
+        }
+      ],
+      "source": "https://santaclarabroncos.com/sports/baseball/roster/2027",
+      "team": "scu"
+    },
+    {
+      "coaches": [
+        {
+          "name": "Tyler LaTorre",
+          "role": "Head Coach"
+        },
+        {
+          "name": "Bryson LeBlanc",
+          "role": "Head Assistant Coach/Recruiting Coordinator"
+        },
+        {
+          "name": "Rick Hubbard",
+          "role": "Pitching Coach"
+        },
+        {
+          "name": "Dane Stankiewicz",
+          "role": "Assistant Coach/Infield"
+        },
+        {
+          "name": "Brady Renck",
+          "role": "Director of Baseball Operations"
+        }
+      ],
+      "head_coach_count": 1,
+      "players": [
+        {
+          "class": "Sr.",
+          "history": [],
+          "id": "28127a060e6ffb2b85be4536",
+          "jersey": "1",
+          "name": "Dylan Osborne",
+          "position": "OF/LHP"
+        },
+        {
+          "class": "Sr.",
+          "history": [],
+          "id": "3e10138cd90f40231a142eae",
+          "jersey": "2",
+          "name": "Kai Laxa",
+          "position": "INF"
+        },
+        {
+          "class": "Gr.",
+          "history": [],
+          "id": "ccaaa3b9c3520d146a879a1f",
+          "jersey": "3",
+          "name": "AJ Bianchina",
+          "position": "UTL"
+        },
+        {
+          "class": "Gr.",
+          "history": [
+            {
+              "roles": [
+                {
+                  "role": "batting",
+                  "stats": {
+                    "2B": "4",
+                    "3B": "1",
+                    "AB": "180",
+                    "AVG": ".250",
+                    "BB": "18",
+                    "H": "45",
+                    "HR": "1",
+                    "OB%": ".325",
+                    "OPS": ".625",
+                    "R": "23",
+                    "RBI": "8",
+                    "SLG%": ".300",
+                    "SO": "38"
+                  }
+                }
+              ],
+              "season": 2025,
+              "source": "https://pepperdinewaves.com/sports/baseball/stats/2025",
+              "team": "pep"
+            }
+          ],
+          "id": "4e3af8d30911981322404a91",
+          "jersey": "4",
+          "name": "Joe Cardinale",
+          "position": "OF"
+        },
+        {
+          "class": "Fr.",
+          "history": [],
+          "id": "7799e33d0cbc644ba04bb7b4",
+          "jersey": "5",
+          "name": "Wyatt Denton",
+          "position": "C"
+        },
+        {
+          "class": "Jr.",
+          "history": [
+            {
+              "roles": [
+                {
+                  "role": "batting",
+                  "stats": {
+                    "2B": "0",
+                    "3B": "0",
+                    "AB": "16",
+                    "AVG": ".125",
+                    "BB": "1",
+                    "H": "2",
+                    "HR": "1",
+                    "OB%": ".176",
+                    "OPS": ".489",
+                    "R": "1",
+                    "RBI": "4",
+                    "SLG%": ".313",
+                    "SO": "2"
+                  }
+                }
+              ],
+              "season": 2025,
+              "source": "https://pepperdinewaves.com/sports/baseball/stats/2025",
+              "team": "pep"
+            }
+          ],
+          "id": "352c1d405c61b47b66fc66e7",
+          "jersey": "6",
+          "name": "Finley Buckner",
+          "position": "INF"
+        },
+        {
+          "class": "So.",
+          "history": [],
+          "id": "bc819de22dcead436d555783",
+          "jersey": "7",
+          "name": "Will Kraemer",
+          "position": "INF"
+        },
+        {
+          "class": "Gr.",
+          "history": [],
+          "id": "c54a628c668decfe51423ef7",
+          "jersey": "8",
+          "name": "Hunter Komine",
+          "position": "OF"
+        },
+        {
+          "class": "Fr.",
+          "history": [],
+          "id": "b45ed0495a372bddd9fb5a55",
+          "jersey": "9",
+          "name": "Zach Durben",
+          "position": "INF/C"
+        },
+        {
+          "class": "Fr.",
+          "history": [],
+          "id": "66cfabeb1ddcd0972fdcb763",
+          "jersey": "10",
+          "name": "Tanner Wall",
+          "position": "INF"
+        },
+        {
+          "class": "So.",
+          "history": [],
+          "id": "7dc6d84b4d2d6dca1504e2e7",
+          "jersey": "11",
+          "name": "James Dell'Amico",
+          "position": "1B/OF"
+        },
+        {
+          "class": "Sr.",
+          "history": [],
+          "id": "809614b6ae3eddd688309527",
+          "jersey": "12",
+          "name": "Aidan Camberg",
+          "position": "C/OF"
+        },
+        {
+          "class": "So.",
+          "history": [],
+          "id": "efdfe19c8e4db25dea08bf30",
+          "jersey": "13",
+          "name": "Nash Horton",
+          "position": "C/OF"
+        },
+        {
+          "class": "Fr.",
+          "history": [],
+          "id": "024a321784ab10e428b2b039",
+          "jersey": "14",
+          "name": "Jonah Sidel",
+          "position": "RHP"
+        },
+        {
+          "class": "Fr.",
+          "history": [],
+          "id": "fb7654383576d984d011081b",
+          "jersey": "15",
+          "name": "Eric Nelson",
+          "position": "RHP"
+        },
+        {
+          "class": "Fr.",
+          "history": [],
+          "id": "bef430d3dd373372523b7547",
+          "jersey": "16",
+          "name": "Ryan Wollschlager",
+          "position": "RHP"
+        },
+        {
+          "class": "Gr.",
+          "history": [],
+          "id": "ed8ea0e2792bf71d47acd988",
+          "jersey": "17",
+          "name": "Jude Abbadessa",
+          "position": "RHP"
+        },
+        {
+          "class": "So.",
+          "history": [],
+          "id": "3abffb108973f499f0ffa6f3",
+          "jersey": "18",
+          "name": "Drew Van Court",
+          "position": "RHP"
+        },
+        {
+          "class": "Sr.",
+          "history": [],
+          "id": "958d00f256c93846593807cf",
+          "jersey": "19",
+          "name": "Matt Queen",
+          "position": "RHP"
+        },
+        {
+          "class": "So.",
+          "history": [],
+          "id": "ce677301f38516288abb2833",
+          "jersey": "20",
+          "name": "Joshua Woodworth",
+          "position": "INF/RHP"
+        },
+        {
+          "class": "So.",
+          "history": [],
+          "id": "9eba45476550aaa9ea3f43e3",
+          "jersey": "21",
+          "name": "Jack Fowler",
+          "position": "OF/LHP"
+        },
+        {
+          "class": "Gr.",
+          "history": [],
+          "id": "66f5b8cf3f473dafb7f0a29f",
+          "jersey": "22",
+          "name": "Collin Valentine",
+          "position": "LHP"
+        },
+        {
+          "class": "So.",
+          "history": [],
+          "id": "1b259a3830765eb194f97f30",
+          "jersey": "23",
+          "name": "Arnold Wu",
+          "position": "RHP"
+        },
+        {
+          "class": "Fr.",
+          "history": [],
+          "id": "279d0abecb0edd80e198317c",
+          "jersey": "24",
+          "name": "Jameson Berigan",
+          "position": "RHP"
+        },
+        {
+          "class": "So.",
+          "history": [],
+          "id": "145cb627a5ecabe3a9d806ed",
+          "jersey": "25",
+          "name": "Luke Casarez",
+          "position": "RHP"
+        },
+        {
+          "class": "So.",
+          "history": [],
+          "id": "571c6351cd5c9ef14eb90e0c",
+          "jersey": "26",
+          "name": "Will Goodman",
+          "position": "INF"
+        },
+        {
+          "class": "Jr.",
+          "history": [
+            {
+              "roles": [
+                {
+                  "role": "batting",
+                  "stats": {
+                    "2B": "7",
+                    "3B": "0",
+                    "AB": "132",
+                    "AVG": ".288",
+                    "BB": "8",
+                    "H": "38",
+                    "HR": "1",
+                    "OB%": ".336",
+                    "OPS": ".700",
+                    "R": "11",
+                    "RBI": "21",
+                    "SLG%": ".364",
+                    "SO": "27"
+                  }
+                }
+              ],
+              "season": 2025,
+              "source": "https://pepperdinewaves.com/sports/baseball/stats/2025",
+              "team": "pep"
+            }
+          ],
+          "id": "f24ba627c025990841537cb8",
+          "jersey": "27",
+          "name": "Danny Cook",
+          "position": "OF"
+        },
+        {
+          "class": "Sr.",
+          "history": [],
+          "id": "ab0449c4c9ab51f55fad8b55",
+          "jersey": "28",
+          "name": "Jordan Cole",
+          "position": "RHP"
+        },
+        {
+          "class": "Gr.",
+          "history": [],
+          "id": "6a884167ede6dae544acd7c4",
+          "jersey": "30",
+          "name": "Trevor Stowe",
+          "position": "RHP"
+        },
+        {
+          "class": "Fr.",
+          "history": [],
+          "id": "7f614b25cb67cca3ee9cec6c",
+          "jersey": "31",
+          "name": "Braydon Boop",
+          "position": "C"
+        },
+        {
+          "class": "So.",
+          "history": [],
+          "id": "a1a87d9f4d075b13d296c2d2",
+          "jersey": "32",
+          "name": "Pierson Howe",
+          "position": "RHP"
+        },
+        {
+          "class": "Jr.",
+          "history": [],
+          "id": "ff281b940d2ec60fb5b7b25a",
+          "jersey": "33",
+          "name": "Casey Euper",
+          "position": "LHP"
+        },
+        {
+          "class": "Jr.",
+          "history": [],
+          "id": "bea57db0139d37ca038087d9",
+          "jersey": "34",
+          "name": "Winston Peterson",
+          "position": "RHP"
+        },
+        {
+          "class": "Fr.",
+          "history": [],
+          "id": "2b995ba3a6a0f2ee89ccaabb",
+          "jersey": "35",
+          "name": "Aidan Martinez",
+          "position": "OF"
+        },
+        {
+          "class": "Jr.",
+          "history": [
+            {
+              "roles": [
+                {
+                  "role": "batting",
+                  "stats": {
+                    "2B": "3",
+                    "3B": "1",
+                    "AB": "77",
+                    "AVG": ".221",
+                    "BB": "10",
+                    "H": "17",
+                    "HR": "1",
+                    "OB%": ".326",
+                    "OPS": ".651",
+                    "R": "7",
+                    "RBI": "6",
+                    "SLG%": ".325",
+                    "SO": "24"
+                  }
+                }
+              ],
+              "season": 2025,
+              "source": "https://pepperdinewaves.com/sports/baseball/stats/2025",
+              "team": "pep"
+            }
+          ],
+          "id": "fbeceece1d3e4717602835a8",
+          "jersey": "39",
+          "name": "Zach Woodson",
+          "position": "1B/OF"
+        },
+        {
+          "class": "Fr.",
+          "history": [],
+          "id": "b075cb5afd496c1bc234554d",
+          "jersey": "44",
+          "name": "Gabriel Felix",
+          "position": "LHP"
+        },
+        {
+          "class": "Sr.",
+          "history": [],
+          "id": "b18cbba6ad5a3944eb6da1ea",
+          "jersey": "55",
+          "name": "Kam Croghan",
+          "position": "RHP"
+        }
+      ],
+      "source": "https://pepperdinewaves.com/sports/baseball/roster/2027",
+      "team": "pep"
+    },
+    {
+      "coaches": [
+        {
+          "name": "Rob DiToma",
+          "role": "Head Baseball Coach"
+        },
+        {
+          "name": "Jon Garvey",
+          "role": "Assistant Coach"
+        },
+        {
+          "name": "Cameron Rowland",
+          "role": "Assistant Coach"
+        },
+        {
+          "name": "Eric Ma",
+          "role": "Assistant Coach"
+        }
+      ],
+      "head_coach_count": 1,
+      "players": [
+        {
+          "class": "Sr.",
+          "history": [],
+          "id": "0acf01d2eb86728a8e4f9d01",
+          "jersey": "1",
+          "name": "Isaiah Landry",
+          "position": "OF"
+        },
+        {
+          "class": "Sr.",
+          "history": [],
+          "id": "c6e55c8370e1af74e9e4c716",
+          "jersey": "2",
+          "name": "Myles Kallinger",
+          "position": "OF"
+        },
+        {
+          "class": "So.",
+          "history": [],
+          "id": "bed767c45b5b9615c4c9636b",
+          "jersey": "3",
+          "name": "Jayden Garrison",
+          "position": "OF"
+        },
+        {
+          "class": "Fr.",
+          "history": [],
+          "id": "7333b25fa754439af5edfbbe",
+          "jersey": "4",
+          "name": "Macen Collura",
+          "position": "INF"
+        },
+        {
+          "class": "Jr.",
+          "history": [],
+          "id": "506e75ae8d3b83d3bf991e1c",
+          "jersey": "5",
+          "name": "Eddison Esquivel",
+          "position": "OF"
+        },
+        {
+          "class": "R-Sr.",
+          "history": [],
+          "id": "a6a1d1ea574aeb982963f1bd",
+          "jersey": "6",
+          "name": "Jared Lewis",
+          "position": "INF"
+        },
+        {
+          "class": "Sr.",
+          "history": [],
+          "id": "2ad26c795788e655a8dedc64",
+          "jersey": "8",
+          "name": "Magnus Nelson",
+          "position": "RHP"
+        },
+        {
+          "class": "So.",
+          "history": [],
+          "id": "e977a9b70c800182cbd6b517",
+          "jersey": "9",
+          "name": "Zach Nagy",
+          "position": "INF"
+        },
+        {
+          "class": "Sr.",
+          "history": [],
+          "id": "34acb12f59b0bc281df1bc29",
+          "jersey": "11",
+          "name": "Alex Gomez",
+          "position": "RHP"
+        },
+        {
+          "class": "So.",
+          "history": [],
+          "id": "2b33f939c3eb4a18837a43fb",
+          "jersey": "12",
+          "name": "Alan Gonzalez",
+          "position": "RHP"
+        },
+        {
+          "class": "R-Sr.",
+          "history": [],
+          "id": "e2bc4951efda238e9a244d40",
+          "jersey": "13",
+          "name": "Jake Hiner",
+          "position": "LHP"
+        },
+        {
+          "class": "R-So.",
+          "history": [],
+          "id": "75603078f9ba72ba5fa2e72a",
+          "jersey": "14",
+          "name": "Nate Tichy",
+          "position": "RHP"
+        },
+        {
+          "class": "Sr.",
+          "history": [],
+          "id": "ebd01819976a8d5522ab5700",
+          "jersey": "15",
+          "name": "Nicolas O'Rourke",
+          "position": "LHP"
+        },
+        {
+          "class": "Sr.",
+          "history": [],
+          "id": "21f5d9622d2e0ae77d20582e",
+          "jersey": "16",
+          "name": "Adrian Valdez",
+          "position": "RHP"
+        },
+        {
+          "class": "Jr.",
+          "history": [],
+          "id": "d6a91d915695249889b002f6",
+          "jersey": "17",
+          "name": "Cole Rogers",
+          "position": "OF"
+        },
+        {
+          "class": "Sr.",
+          "history": [],
+          "id": "2806bbac0a1ef8d39a8f1cee",
+          "jersey": "18",
+          "name": "Gino Rossi",
+          "position": "RHP"
+        },
+        {
+          "class": "Jr.",
+          "history": [],
+          "id": "ad7008b56f5db53112a8b2db",
+          "jersey": "20",
+          "name": "Dylan Henson",
+          "position": "RHP"
+        },
+        {
+          "class": "So.",
+          "history": [],
+          "id": "2a02b944ae5210f4d0f91b1f",
+          "jersey": "21",
+          "name": "Tino Vasell",
+          "position": "INF"
+        },
+        {
+          "class": "R-Sr.",
+          "history": [],
+          "id": "4a233b386e1b05b850f27436",
+          "jersey": "22",
+          "name": "Lorent Hoti",
+          "position": "LHP"
+        },
+        {
+          "class": "Sr.",
+          "history": [],
+          "id": "e307e773fe3228b7662f0575",
+          "jersey": "23",
+          "name": "Jarren Sanderson",
+          "position": "UTL"
+        },
+        {
+          "class": "Sr.",
+          "history": [],
+          "id": "daed8fa370598388cb6728dc",
+          "jersey": "24",
+          "name": "Patrick Fernandez",
+          "position": "RHP"
+        },
+        {
+          "class": "Jr.",
+          "history": [],
+          "id": "0e1c4ff9f6588ba9ebf6df9c",
+          "jersey": "25",
+          "name": "Matt Carrano",
+          "position": "C/INF"
+        },
+        {
+          "class": "Rs.",
+          "history": [],
+          "id": "bd5460c3c286d58d7ba30ddd",
+          "jersey": "26",
+          "name": "Evan Noble",
+          "position": "INF"
+        },
+        {
+          "class": "Fr.",
+          "history": [],
+          "id": "f2afc733c7fe3b35f2a808c1",
+          "jersey": "27",
+          "name": "Devin Morganfield",
+          "position": "RHP"
+        },
+        {
+          "class": "So.",
+          "history": [],
+          "id": "291a8eabfa6ed8d567e7daba",
+          "jersey": "28",
+          "name": "Jake Andreas",
+          "position": "RHP"
+        },
+        {
+          "class": "Jr.",
+          "history": [],
+          "id": "ed2adce403546d85c8898672",
+          "jersey": "29",
+          "name": "Rowan Haynes",
+          "position": "LHP"
+        },
+        {
+          "class": "R-Jr.",
+          "history": [],
+          "id": "ad9bbe637cddb6ad19860f8f",
+          "jersey": "30",
+          "name": "Will Grizzle",
+          "position": "RHP"
+        },
+        {
+          "class": "R-Sr.",
+          "history": [],
+          "id": "0da957eb26777ab13c5c3516",
+          "jersey": "31",
+          "name": "Evan Bilter",
+          "position": "UTL"
+        },
+        {
+          "class": "So.",
+          "history": [],
+          "id": "951dbf069052278ad6c89cc1",
+          "jersey": "32",
+          "name": "Trevor Busby",
+          "position": "INF/RHP"
+        },
+        {
+          "class": "So.",
+          "history": [],
+          "id": "24e3a87cadaa5db303c45fff",
+          "jersey": "33",
+          "name": "Jake Hiromoto",
+          "position": "INF"
+        },
+        {
+          "class": "Fr.",
+          "history": [],
+          "id": "661c1a2076dd838b37ff9c64",
+          "jersey": "35",
+          "name": "Sebastian Alvarez",
+          "position": "RHP"
+        },
+        {
+          "class": "Fr.",
+          "history": [],
+          "id": "187a72de1dd455e15552a0f4",
+          "jersey": "39",
+          "name": "Gabriel Larocque",
+          "position": "RHP"
+        },
+        {
+          "class": "Fr.",
+          "history": [],
+          "id": "d6e4fc6b236365b4a6475617",
+          "jersey": "41",
+          "name": "Harrison Falk",
+          "position": "OF"
+        },
+        {
+          "class": "R-Jr.",
+          "history": [],
+          "id": "05c129fd11020de22ccd7f1f",
+          "jersey": "48",
+          "name": "Jackson Nystrom",
+          "position": "OF"
+        },
+        {
+          "class": "Sr.",
+          "history": [],
+          "id": "867dca751497abe05a9ccb02",
+          "jersey": "50",
+          "name": "Trevor Harmon",
+          "position": "C"
+        },
+        {
+          "class": "Jr.",
+          "history": [],
+          "id": "0bc734c0ed835d45f88a1073",
+          "jersey": "52",
+          "name": "Isaac Hallam",
+          "position": "RHP"
+        }
+      ],
+      "source": "https://usfdons.com/sports/baseball/roster/2027",
+      "team": "usf"
+    },
+    {
+      "coaches": [
+        {
+          "name": "Toby DeMello",
+          "role": "Head Coach"
+        },
+        {
+          "name": "CJ Whelan",
+          "role": "Associate Head Coach"
+        },
+        {
+          "name": "Cade Peters",
+          "role": "Assistant Coach"
+        },
+        {
+          "name": "Andrew Urbistondo",
+          "role": "Assistant Coach"
+        },
+        {
+          "name": "Andrew Parks",
+          "role": "Assistant Coach"
+        },
+        {
+          "name": "Bryan Babcock",
+          "role": "Strength & Conditioning Coach"
+        }
+      ],
+      "head_coach_count": 1,
+      "players": [
+        {
+          "class": "Jr.",
+          "history": [],
+          "id": "af86a51b27095d532c3313a8",
+          "jersey": "0",
+          "name": "Luke Haney",
+          "position": "UTL"
+        },
+        {
+          "class": "So.",
+          "history": [],
+          "id": "6ba15f27b7cc4160ae16fabf",
+          "jersey": "1",
+          "name": "Hank Hansen",
+          "position": "UTL"
+        },
+        {
+          "class": "R-Fr.",
+          "history": [],
+          "id": "7f9850bed8d83362c6458dcc",
+          "jersey": "2",
+          "name": "Nico Rodriguez",
+          "position": "INF"
+        },
+        {
+          "class": "Jr.",
+          "history": [],
+          "id": "b917ca944cb2776621979e97",
+          "jersey": "3",
+          "name": "Yariel Rodriguez",
+          "position": "INF"
+        },
+        {
+          "class": "Jr.",
+          "history": [],
+          "id": "745f444420f5178c1f21e838",
+          "jersey": "4",
+          "name": "Dylan Westbrook",
+          "position": "OF/RHP"
+        },
+        {
+          "class": "So.",
+          "history": [
+            {
+              "roles": [
+                {
+                  "role": "batting",
+                  "stats": {
+                    "2B": "1",
+                    "3B": "0",
+                    "AB": "37",
+                    "AVG": ".189",
+                    "BB": "3",
+                    "H": "7",
+                    "HR": "2",
+                    "OB%": ".238",
+                    "OPS": ".616",
+                    "R": "10",
+                    "RBI": "7",
+                    "SLG%": ".378",
+                    "SO": "14"
+                  }
+                },
+                {
+                  "role": "fielding",
+                  "stats": {
+                    "A": "1",
+                    "CSB": "0",
+                    "DP": "1",
+                    "E": "3",
+                    "FLD%": ".900",
+                    "PB": "0",
+                    "PO": "26",
+                    "SBA": "0"
+                  }
+                }
+              ],
+              "season": 2026,
+              "source": "https://pacifictigers.com/sports/baseball/stats/2026",
+              "team": "pac"
+            }
+          ],
+          "id": "fb2eaf5d94eac2d393e22a0f",
+          "jersey": "10",
+          "name": "Peyton Richards",
+          "position": "OF"
+        },
+        {
+          "class": "Jr.",
+          "history": [
+            {
+              "roles": [
+                {
+                  "role": "batting",
+                  "stats": {
+                    "2B": "3",
+                    "3B": "0",
+                    "AB": "143",
+                    "AVG": ".273",
+                    "BB": "15",
+                    "H": "39",
+                    "HR": "0",
+                    "OB%": ".346",
+                    "OPS": ".640",
+                    "R": "20",
+                    "RBI": "19",
+                    "SLG%": ".294",
+                    "SO": "25"
+                  }
+                },
+                {
+                  "role": "fielding",
+                  "stats": {
+                    "A": "68",
+                    "CSB": "4",
+                    "DP": "14",
+                    "E": "5",
+                    "FLD%": ".969",
+                    "PB": "0",
+                    "PO": "86",
+                    "SBA": "9"
+                  }
+                }
+              ],
+              "season": 2025,
+              "source": "https://pacifictigers.com/sports/baseball/stats/2025",
+              "team": "pac"
+            },
+            {
+              "roles": [
+                {
+                  "role": "batting",
+                  "stats": {
+                    "2B": "2",
+                    "3B": "0",
+                    "AB": "129",
+                    "AVG": ".240",
+                    "BB": "14",
+                    "H": "31",
+                    "HR": "0",
+                    "OB%": ".336",
+                    "OPS": ".592",
+                    "R": "14",
+                    "RBI": "13",
+                    "SLG%": ".256",
+                    "SO": "22"
+                  }
+                },
+                {
+                  "role": "fielding",
+                  "stats": {
+                    "A": "26",
+                    "CSB": "10",
+                    "DP": "2",
+                    "E": "5",
+                    "FLD%": ".987",
+                    "PB": "7",
+                    "PO": "365",
+                    "SBA": "37"
+                  }
+                }
+              ],
+              "season": 2026,
+              "source": "https://pacifictigers.com/sports/baseball/stats/2026",
+              "team": "pac"
+            }
+          ],
+          "id": "2d022bdcf5ffbc49d30830c9",
+          "jersey": "13",
+          "name": "Diego Davis",
+          "position": "C/UT"
+        },
+        {
+          "class": "R-Sr.",
+          "history": [
+            {
+              "roles": [
+                {
+                  "role": "pitching",
+                  "stats": {
+                    "B/AVG": ".417",
+                    "BB": "3",
+                    "ER": "2",
+                    "ERA": "5.40",
+                    "H": "5",
+                    "IP": "3.1",
+                    "R": "2",
+                    "SO": "3",
+                    "SV": "0",
+                    "WHIP": "2.40"
+                  }
+                },
+                {
+                  "role": "fielding",
+                  "stats": {
+                    "A": "1",
+                    "CSB": "2",
+                    "DP": "0",
+                    "E": "0",
+                    "FLD%": "1.000",
+                    "PB": "0",
+                    "PO": "0",
+                    "SBA": "0"
+                  }
+                }
+              ],
+              "season": 2026,
+              "source": "https://pacifictigers.com/sports/baseball/stats/2026",
+              "team": "pac"
+            }
+          ],
+          "id": "8dcba39bebd545b3d577ea18",
+          "jersey": "16",
+          "name": "Dylan McShane",
+          "position": "RHP"
+        },
+        {
+          "class": "So.",
+          "history": [
+            {
+              "roles": [
+                {
+                  "role": "pitching",
+                  "stats": {
+                    "B/AVG": ".275",
+                    "BB": "31",
+                    "ER": "28",
+                    "ERA": "6.69",
+                    "H": "41",
+                    "IP": "37.2",
+                    "R": "30",
+                    "SO": "52",
+                    "SV": "2",
+                    "WHIP": "1.91"
+                  }
+                },
+                {
+                  "role": "fielding",
+                  "stats": {
+                    "A": "5",
+                    "CSB": "0",
+                    "DP": "0",
+                    "E": "0",
+                    "FLD%": "1.000",
+                    "PB": "0",
+                    "PO": "1",
+                    "SBA": "4"
+                  }
+                }
+              ],
+              "season": 2026,
+              "source": "https://pacifictigers.com/sports/baseball/stats/2026",
+              "team": "pac"
+            }
+          ],
+          "id": "cff053077454023a50635bac",
+          "jersey": "21",
+          "name": "Connor Raridan",
+          "position": "RHP"
+        },
+        {
+          "class": "Sr.",
+          "history": [
+            {
+              "roles": [
+                {
+                  "role": "pitching",
+                  "stats": {
+                    "B/AVG": ".393",
+                    "BB": "2",
+                    "ER": "5",
+                    "ERA": "7.50",
+                    "H": "11",
+                    "IP": "6.0",
+                    "R": "5",
+                    "SO": "3",
+                    "SV": "0",
+                    "WHIP": "2.17"
+                  }
+                },
+                {
+                  "role": "fielding",
+                  "stats": {
+                    "A": "1",
+                    "CSB": "0",
+                    "DP": "0",
+                    "E": "0",
+                    "FLD%": "1.000",
+                    "PB": "0",
+                    "PO": "0",
+                    "SBA": "0"
+                  }
+                }
+              ],
+              "season": 2026,
+              "source": "https://pacifictigers.com/sports/baseball/stats/2026",
+              "team": "pac"
+            }
+          ],
+          "id": "9bbb99cc655fdfe251427648",
+          "jersey": "22",
+          "name": "Max Goldberg",
+          "position": "LHP"
+        },
+        {
+          "class": "R-Sr.",
+          "history": [
+            {
+              "roles": [
+                {
+                  "role": "batting",
+                  "stats": {
+                    "2B": "7",
+                    "3B": "0",
+                    "AB": "130",
+                    "AVG": ".254",
+                    "BB": "19",
+                    "H": "33",
+                    "HR": "4",
+                    "OB%": ".357",
+                    "OPS": ".757",
+                    "R": "19",
+                    "RBI": "18",
+                    "SLG%": ".400",
+                    "SO": "36"
+                  }
+                },
+                {
+                  "role": "fielding",
+                  "stats": {
+                    "A": "30",
+                    "CSB": "14",
+                    "DP": "1",
+                    "E": "4",
+                    "FLD%": ".982",
+                    "PB": "8",
+                    "PO": "187",
+                    "SBA": "36"
+                  }
+                }
+              ],
+              "season": 2025,
+              "source": "https://pacifictigers.com/sports/baseball/stats/2025",
+              "team": "pac"
+            },
+            {
+              "roles": [
+                {
+                  "role": "batting",
+                  "stats": {
+                    "2B": "2",
+                    "3B": "0",
+                    "AB": "41",
+                    "AVG": ".220",
+                    "BB": "5",
+                    "H": "9",
+                    "HR": "2",
+                    "OB%": ".292",
+                    "OPS": ".707",
+                    "R": "9",
+                    "RBI": "7",
+                    "SLG%": ".415",
+                    "SO": "17"
+                  }
+                },
+                {
+                  "role": "fielding",
+                  "stats": {
+                    "A": "1",
+                    "CSB": "0",
+                    "DP": "0",
+                    "E": "2",
+                    "FLD%": ".971",
+                    "PB": "1",
+                    "PO": "66",
+                    "SBA": "11"
+                  }
+                }
+              ],
+              "season": 2026,
+              "source": "https://pacifictigers.com/sports/baseball/stats/2026",
+              "team": "pac"
+            }
+          ],
+          "id": "65342b96b86c879ea0915762",
+          "jersey": "23",
+          "name": "Andrew Sloan",
+          "position": "C"
+        },
+        {
+          "class": "R-Jr.",
+          "history": [
+            {
+              "roles": [
+                {
+                  "role": "batting",
+                  "stats": {
+                    "2B": "12",
+                    "3B": "1",
+                    "AB": "170",
+                    "AVG": ".276",
+                    "BB": "27",
+                    "H": "47",
+                    "HR": "3",
+                    "OB%": ".375",
+                    "OPS": ".787",
+                    "R": "33",
+                    "RBI": "23",
+                    "SLG%": ".412",
+                    "SO": "38"
+                  }
+                },
+                {
+                  "role": "fielding",
+                  "stats": {
+                    "A": "3",
+                    "CSB": "0",
+                    "DP": "1",
+                    "E": "2",
+                    "FLD%": ".982",
+                    "PB": "0",
+                    "PO": "105",
+                    "SBA": "0"
+                  }
+                }
+              ],
+              "season": 2026,
+              "source": "https://pacifictigers.com/sports/baseball/stats/2026",
+              "team": "pac"
+            }
+          ],
+          "id": "6f5d8dd492792b1ca8b37757",
+          "jersey": "27",
+          "name": "JT Shank",
+          "position": "OF"
+        },
+        {
+          "class": "Sr.",
+          "history": [
+            {
+              "roles": [
+                {
+                  "role": "batting",
+                  "stats": {
+                    "2B": "2",
+                    "3B": "1",
+                    "AB": "71",
+                    "AVG": ".282",
+                    "BB": "4",
+                    "H": "20",
+                    "HR": "2",
+                    "OB%": ".333",
+                    "OPS": ".756",
+                    "R": "11",
+                    "RBI": "12",
+                    "SLG%": ".423",
+                    "SO": "20"
+                  }
+                },
+                {
+                  "role": "fielding",
+                  "stats": {
+                    "A": "3",
+                    "CSB": "0",
+                    "DP": "1",
+                    "E": "0",
+                    "FLD%": "1.000",
+                    "PB": "0",
+                    "PO": "32",
+                    "SBA": "0"
+                  }
+                }
+              ],
+              "season": 2026,
+              "source": "https://pacifictigers.com/sports/baseball/stats/2026",
+              "team": "pac"
+            }
+          ],
+          "id": "5f8f723df5cfbdba1403f7fd",
+          "jersey": "29",
+          "name": "Derek Bartram",
+          "position": "RF"
+        },
+        {
+          "class": "Sr.",
+          "history": [
+            {
+              "roles": [
+                {
+                  "role": "pitching",
+                  "stats": {
+                    "B/AVG": ".261",
+                    "BB": "23",
+                    "ER": "30",
+                    "ERA": "5.59",
+                    "H": "49",
+                    "IP": "48.1",
+                    "R": "39",
+                    "SO": "42",
+                    "SV": "1",
+                    "WHIP": "1.49"
+                  }
+                },
+                {
+                  "role": "fielding",
+                  "stats": {
+                    "A": "1",
+                    "CSB": "3",
+                    "DP": "0",
+                    "E": "2",
+                    "FLD%": ".667",
+                    "PB": "0",
+                    "PO": "3",
+                    "SBA": "6"
+                  }
+                }
+              ],
+              "season": 2025,
+              "source": "https://pacifictigers.com/sports/baseball/stats/2025",
+              "team": "pac"
+            },
+            {
+              "roles": [
+                {
+                  "role": "pitching",
+                  "stats": {
+                    "B/AVG": ".309",
+                    "BB": "21",
+                    "ER": "31",
+                    "ERA": "7.97",
+                    "H": "43",
+                    "IP": "35.0",
+                    "R": "32",
+                    "SO": "36",
+                    "SV": "2",
+                    "WHIP": "1.83"
+                  }
+                },
+                {
+                  "role": "fielding",
+                  "stats": {
+                    "A": "1",
+                    "CSB": "2",
+                    "DP": "0",
+                    "E": "0",
+                    "FLD%": "1.000",
+                    "PB": "0",
+                    "PO": "1",
+                    "SBA": "3"
+                  }
+                }
+              ],
+              "season": 2026,
+              "source": "https://pacifictigers.com/sports/baseball/stats/2026",
+              "team": "pac"
+            }
+          ],
+          "id": "df9f3ef2860d5e4593594ba6",
+          "jersey": "30",
+          "name": "Regan Carter",
+          "position": "RHP"
+        },
+        {
+          "class": "Jr.",
+          "history": [
+            {
+              "roles": [
+                {
+                  "role": "pitching",
+                  "stats": {
+                    "B/AVG": ".301",
+                    "BB": "15",
+                    "ER": "19",
+                    "ERA": "6.84",
+                    "H": "31",
+                    "IP": "25.0",
+                    "R": "20",
+                    "SO": "20",
+                    "SV": "0",
+                    "WHIP": "1.84"
+                  }
+                },
+                {
+                  "role": "fielding",
+                  "stats": {
+                    "A": "2",
+                    "CSB": "1",
+                    "DP": "0",
+                    "E": "0",
+                    "FLD%": "1.000",
+                    "PB": "0",
+                    "PO": "0",
+                    "SBA": "9"
+                  }
+                }
+              ],
+              "season": 2025,
+              "source": "https://pacifictigers.com/sports/baseball/stats/2025",
+              "team": "pac"
+            },
+            {
+              "roles": [
+                {
+                  "role": "pitching",
+                  "stats": {
+                    "B/AVG": ".316",
+                    "BB": "2",
+                    "ER": "3",
+                    "ERA": "6.23",
+                    "H": "6",
+                    "IP": "4.1",
+                    "R": "3",
+                    "SO": "3",
+                    "SV": "0",
+                    "WHIP": "1.85"
+                  }
+                },
+                {
+                  "role": "fielding",
+                  "stats": {
+                    "A": "0",
+                    "CSB": "0",
+                    "DP": "0",
+                    "E": "0",
+                    "FLD%": ".000",
+                    "PB": "0",
+                    "PO": "0",
+                    "SBA": "0"
+                  }
+                }
+              ],
+              "season": 2026,
+              "source": "https://pacifictigers.com/sports/baseball/stats/2026",
+              "team": "pac"
+            }
+          ],
+          "id": "4879cc475e7a70f6236843a3",
+          "jersey": "31",
+          "name": "Justin Iglesias",
+          "position": "RHP"
+        },
+        {
+          "class": "R-Sr.",
+          "history": [
+            {
+              "roles": [
+                {
+                  "role": "pitching",
+                  "stats": {
+                    "B/AVG": ".192",
+                    "BB": "12",
+                    "ER": "9",
+                    "ERA": "11.57",
+                    "H": "5",
+                    "IP": "7.0",
+                    "R": "10",
+                    "SO": "6",
+                    "SV": "0",
+                    "WHIP": "2.43"
+                  }
+                },
+                {
+                  "role": "fielding",
+                  "stats": {
+                    "A": "0",
+                    "CSB": "0",
+                    "DP": "0",
+                    "E": "0",
+                    "FLD%": ".000",
+                    "PB": "0",
+                    "PO": "0",
+                    "SBA": "1"
+                  }
+                }
+              ],
+              "season": 2026,
+              "source": "https://pacifictigers.com/sports/baseball/stats/2026",
+              "team": "pac"
+            }
+          ],
+          "id": "05f08f9ab9e21f5e304da34b",
+          "jersey": "32",
+          "name": "Elias Valdez",
+          "position": "RHP"
+        },
+        {
+          "class": "So.",
+          "history": [
+            {
+              "roles": [
+                {
+                  "role": "pitching",
+                  "stats": {
+                    "B/AVG": ".190",
+                    "BB": "12",
+                    "ER": "7",
+                    "ERA": "5.73",
+                    "H": "8",
+                    "IP": "11.0",
+                    "R": "9",
+                    "SO": "12",
+                    "SV": "0",
+                    "WHIP": "1.82"
+                  }
+                },
+                {
+                  "role": "fielding",
+                  "stats": {
+                    "A": "0",
+                    "CSB": "0",
+                    "DP": "0",
+                    "E": "1",
+                    "FLD%": ".500",
+                    "PB": "0",
+                    "PO": "1",
+                    "SBA": "1"
+                  }
+                }
+              ],
+              "season": 2026,
+              "source": "https://pacifictigers.com/sports/baseball/stats/2026",
+              "team": "pac"
+            }
+          ],
+          "id": "fb77091fd697cb151f1a057d",
+          "jersey": "33",
+          "name": "Matt Ludeman",
+          "position": "RHP"
+        },
+        {
+          "class": "R-Jr.",
+          "history": [
+            {
+              "roles": [
+                {
+                  "role": "batting",
+                  "stats": {
+                    "2B": "0",
+                    "3B": "0",
+                    "AB": "11",
+                    "AVG": ".182",
+                    "BB": "0",
+                    "H": "2",
+                    "HR": "0",
+                    "OB%": ".182",
+                    "OPS": ".364",
+                    "R": "0",
+                    "RBI": "0",
+                    "SLG%": ".182",
+                    "SO": "6"
+                  }
+                },
+                {
+                  "role": "fielding",
+                  "stats": {
+                    "A": "0",
+                    "CSB": "0",
+                    "DP": "0",
+                    "E": "0",
+                    "FLD%": "1.000",
+                    "PB": "0",
+                    "PO": "10",
+                    "SBA": "0"
+                  }
+                }
+              ],
+              "season": 2025,
+              "source": "https://pacifictigers.com/sports/baseball/stats/2025",
+              "team": "pac"
+            },
+            {
+              "roles": [
+                {
+                  "role": "batting",
+                  "stats": {
+                    "2B": "0",
+                    "3B": "0",
+                    "AB": "13",
+                    "AVG": ".154",
+                    "BB": "1",
+                    "H": "2",
+                    "HR": "0",
+                    "OB%": ".214",
+                    "OPS": ".368",
+                    "R": "0",
+                    "RBI": "0",
+                    "SLG%": ".154",
+                    "SO": "5"
+                  }
+                },
+                {
+                  "role": "fielding",
+                  "stats": {
+                    "A": "2",
+                    "CSB": "0",
+                    "DP": "0",
+                    "E": "1",
+                    "FLD%": ".967",
+                    "PB": "0",
+                    "PO": "27",
+                    "SBA": "10"
+                  }
+                }
+              ],
+              "season": 2026,
+              "source": "https://pacifictigers.com/sports/baseball/stats/2026",
+              "team": "pac"
+            }
+          ],
+          "id": "9bf1350ca672f2cb0b453058",
+          "jersey": "35",
+          "name": "Mike Santos-LaPlaca",
+          "position": "INF/C"
+        },
+        {
+          "class": "R-Sr.",
+          "history": [],
+          "id": "b612024a376892b37197c332",
+          "jersey": "36",
+          "name": "Jaren Ekkelboom",
+          "position": "RHP"
+        },
+        {
+          "class": "R-So.",
+          "history": [
+            {
+              "roles": [
+                {
+                  "role": "pitching",
+                  "stats": {
+                    "B/AVG": ".331",
+                    "BB": "32",
+                    "ER": "41",
+                    "ERA": "8.08",
+                    "H": "60",
+                    "IP": "45.2",
+                    "R": "50",
+                    "SO": "42",
+                    "SV": "0",
+                    "WHIP": "2.01"
+                  }
+                },
+                {
+                  "role": "fielding",
+                  "stats": {
+                    "A": "3",
+                    "CSB": "0",
+                    "DP": "0",
+                    "E": "0",
+                    "FLD%": "1.000",
+                    "PB": "0",
+                    "PO": "2",
+                    "SBA": "4"
+                  }
+                }
+              ],
+              "season": 2026,
+              "source": "https://pacifictigers.com/sports/baseball/stats/2026",
+              "team": "pac"
+            }
+          ],
+          "id": "ef85d8bc2ea348fb38e0dba7",
+          "jersey": "40",
+          "name": "Liam Smith",
+          "position": "RHP"
+        },
+        {
+          "class": "R-Sr.",
+          "history": [
+            {
+              "roles": [
+                {
+                  "role": "pitching",
+                  "stats": {
+                    "B/AVG": ".215",
+                    "BB": "42",
+                    "ER": "32",
+                    "ERA": "3.53",
+                    "H": "62",
+                    "IP": "81.2",
+                    "R": "33",
+                    "SO": "85",
+                    "SV": "0",
+                    "WHIP": "1.27"
+                  }
+                },
+                {
+                  "role": "fielding",
+                  "stats": {
+                    "A": "13",
+                    "CSB": "4",
+                    "DP": "0",
+                    "E": "1",
+                    "FLD%": ".947",
+                    "PB": "0",
+                    "PO": "5",
+                    "SBA": "5"
+                  }
+                }
+              ],
+              "season": 2026,
+              "source": "https://pacifictigers.com/sports/baseball/stats/2026",
+              "team": "pac"
+            }
+          ],
+          "id": "b92cf34e034f7fc8c9ed3d8c",
+          "jersey": "41",
+          "name": "Zach Todd",
+          "position": "RHP"
+        },
+        {
+          "class": "Gr.",
+          "history": [
+            {
+              "roles": [
+                {
+                  "role": "batting",
+                  "stats": {
+                    "2B": "0",
+                    "3B": "0",
+                    "AB": "1",
+                    "AVG": ".000",
+                    "BB": "0",
+                    "H": "0",
+                    "HR": "0",
+                    "OB%": ".000",
+                    "OPS": ".000",
+                    "R": "0",
+                    "RBI": "0",
+                    "SLG%": ".000",
+                    "SO": "0"
+                  }
+                },
+                {
+                  "role": "pitching",
+                  "stats": {
+                    "B/AVG": ".304",
+                    "BB": "8",
+                    "ER": "8",
+                    "ERA": "5.54",
+                    "H": "14",
+                    "IP": "13.0",
+                    "R": "8",
+                    "SO": "10",
+                    "SV": "0",
+                    "WHIP": "1.69"
+                  }
+                },
+                {
+                  "role": "fielding",
+                  "stats": {
+                    "A": "3",
+                    "CSB": "0",
+                    "DP": "0",
+                    "E": "0",
+                    "FLD%": "1.000",
+                    "PB": "0",
+                    "PO": "0",
+                    "SBA": "1"
+                  }
+                }
+              ],
+              "season": 2025,
+              "source": "https://pacifictigers.com/sports/baseball/stats/2025",
+              "team": "pac"
+            }
+          ],
+          "id": "99f20852dd5bf86743957810",
+          "jersey": "44",
+          "name": "Logan Drummond",
+          "position": "LHP"
+        },
+        {
+          "class": "Sr.",
+          "history": [
+            {
+              "roles": [
+                {
+                  "role": "pitching",
+                  "stats": {
+                    "B/AVG": ".345",
+                    "BB": "12",
+                    "ER": "18",
+                    "ERA": "8.38",
+                    "H": "29",
+                    "IP": "19.1",
+                    "R": "18",
+                    "SO": "17",
+                    "SV": "1",
+                    "WHIP": "2.12"
+                  }
+                },
+                {
+                  "role": "fielding",
+                  "stats": {
+                    "A": "1",
+                    "CSB": "0",
+                    "DP": "0",
+                    "E": "0",
+                    "FLD%": "1.000",
+                    "PB": "0",
+                    "PO": "2",
+                    "SBA": "7"
+                  }
+                }
+              ],
+              "season": 2025,
+              "source": "https://pacifictigers.com/sports/baseball/stats/2025",
+              "team": "pac"
+            },
+            {
+              "roles": [
+                {
+                  "role": "pitching",
+                  "stats": {
+                    "B/AVG": ".432",
+                    "BB": "1",
+                    "ER": "6",
+                    "ERA": "7.71",
+                    "H": "16",
+                    "IP": "7.0",
+                    "R": "10",
+                    "SO": "5",
+                    "SV": "0",
+                    "WHIP": "2.43"
+                  }
+                },
+                {
+                  "role": "fielding",
+                  "stats": {
+                    "A": "1",
+                    "CSB": "0",
+                    "DP": "0",
+                    "E": "0",
+                    "FLD%": "1.000",
+                    "PB": "0",
+                    "PO": "0",
+                    "SBA": "0"
+                  }
+                }
+              ],
+              "season": 2026,
+              "source": "https://pacifictigers.com/sports/baseball/stats/2026",
+              "team": "pac"
+            }
+          ],
+          "id": "b9acecdee9193a6b9ff658d9",
+          "jersey": "51",
+          "name": "Bryce Cruz",
+          "position": "RHP"
+        }
+      ],
+      "source": "https://pacifictigers.com/sports/baseball/roster/2027",
+      "team": "pac"
+    },
+    {
+      "coaches": [
+        {
+          "name": "Donny Harrel",
+          "role": "Head Coach"
+        },
+        {
+          "name": "Millard Dawson",
+          "role": "Associate Head Coach"
+        },
+        {
+          "name": "Danny Sales",
+          "role": "Assistant Coach / Pitching"
+        },
+        {
+          "name": "Leo Rivera",
+          "role": "Assistant Coach"
+        }
+      ],
+      "head_coach_count": 1,
+      "players": [
+        {
+          "class": "Sophomore",
+          "history": [],
+          "id": "654abeccab255de428de0d29",
+          "jersey": "1",
+          "name": "Will Cahill",
+          "position": "Outfielder"
+        },
+        {
+          "class": "Senior",
+          "history": [],
+          "id": "e3b596ea1b2956cd6063e331",
+          "jersey": "5",
+          "name": "Brandon Stinnett",
+          "position": "Infielder"
+        },
+        {
+          "class": "Junior",
+          "history": [],
+          "id": "2074080a1c9741973ae5cb42",
+          "jersey": "6",
+          "name": "Joaquin Stuart",
+          "position": "Infielder"
+        },
+        {
+          "class": "Junior",
+          "history": [],
+          "id": "d2b21eb996f340c91b21c5ea",
+          "jersey": "7",
+          "name": "Nicholas Cucchi",
+          "position": "Utility"
+        },
+        {
+          "class": "Senior",
+          "history": [],
+          "id": "6f7c8f20458dcadcea778253",
+          "jersey": "8",
+          "name": "Kenneth Rhein",
+          "position": "Infielder"
+        },
+        {
+          "class": "Junior",
+          "history": [],
+          "id": "a00a155cd1c04ab45ab34260",
+          "jersey": "9",
+          "name": "Jack Meissner",
+          "position": "Infielder"
+        },
+        {
+          "class": "Junior",
+          "history": [],
+          "id": "619daf39f3f814717b73a902",
+          "jersey": "10",
+          "name": "Brendan Comerford",
+          "position": "Infielder"
+        },
+        {
+          "class": "Junior",
+          "history": [],
+          "id": "8e4bf8b52547239e936b03de",
+          "jersey": "11",
+          "name": "CJ Snowden",
+          "position": "Outfielder"
+        },
+        {
+          "class": "Sophomore",
+          "history": [],
+          "id": "6a4fd4e8907eb7c4a37b4b61",
+          "jersey": "12",
+          "name": "Tyler Jackson",
+          "position": "Utility"
+        },
+        {
+          "class": "Sophomore",
+          "history": [],
+          "id": "c9202029758b498b3a86fe97",
+          "jersey": "13",
+          "name": "Joseph Perillo",
+          "position": "Left-Handed Pitcher"
+        },
+        {
+          "class": "Sophomore",
+          "history": [],
+          "id": "aff24895fc7e9bdd59db2fc7",
+          "jersey": "14",
+          "name": "Luke McGuire",
+          "position": "Left-Handed Pitcher"
+        },
+        {
+          "class": "Sophomore",
+          "history": [],
+          "id": "930a91b40b3530eab1a88700",
+          "jersey": "16",
+          "name": "Harrison Hoffarth",
+          "position": "Left-Handed Pitcher"
+        },
+        {
+          "class": "Sophomore",
+          "history": [],
+          "id": "801f18a026e679bc4e49ccee",
+          "jersey": "17",
+          "name": "Duncan Bos",
+          "position": "Left-Handed Pitcher"
+        },
+        {
+          "class": "Senior",
+          "history": [],
+          "id": "81d141d5440f6a2ab2d33e15",
+          "jersey": "18",
+          "name": "Harley Eschliman",
+          "position": "Right-Handed Pitcher"
+        },
+        {
+          "class": "Junior",
+          "history": [],
+          "id": "ea4126bd35964a6dd60d52c9",
+          "jersey": "19",
+          "name": "Cole Leschak",
+          "position": "Infielder"
+        },
+        {
+          "class": "Senior",
+          "history": [],
+          "id": "2e92571467798205513fff37",
+          "jersey": "20",
+          "name": "Austin Cupic",
+          "position": "Utility"
+        },
+        {
+          "class": "Freshman",
+          "history": [],
+          "id": "fe89b87529f314e42ac6f8e2",
+          "jersey": "22",
+          "name": "Noah Everly",
+          "position": "Utility"
+        },
+        {
+          "class": "Junior",
+          "history": [],
+          "id": "16e0cbfce8d82b5a6f98df7e",
+          "jersey": "23",
+          "name": "Lucas Coma",
+          "position": "Infielder"
+        },
+        {
+          "class": "Junior",
+          "history": [],
+          "id": "d99f66a1c65c197c493438e0",
+          "jersey": "24",
+          "name": "Josh Cunnigan",
+          "position": "Catcher"
+        },
+        {
+          "class": "Junior",
+          "history": [],
+          "id": "e19b7cc28f675fc55a7dc228",
+          "jersey": "25",
+          "name": "Bobby Trigg",
+          "position": "Utility"
+        },
+        {
+          "class": "Sophomore",
+          "history": [],
+          "id": "8c8595b6ddb483eca396e694",
+          "jersey": "26",
+          "name": "Cash Erdman",
+          "position": "Outfielder"
+        },
+        {
+          "class": "Freshman",
+          "history": [],
+          "id": "5854dc957632abe4a7a794e8",
+          "jersey": "27",
+          "name": "Jackson Rankin",
+          "position": "Catcher"
+        },
+        {
+          "class": "Junior",
+          "history": [],
+          "id": "85e6247d73ead7e702149119",
+          "jersey": "28",
+          "name": "Daichi Furuhata",
+          "position": "Infielder"
+        },
+        {
+          "class": "Freshman",
+          "history": [],
+          "id": "83c3a5f10c39d944c6358908",
+          "jersey": "29",
+          "name": "James Colella",
+          "position": "Utility"
+        },
+        {
+          "class": "Junior",
+          "history": [],
+          "id": "98b6be44101788d7fb9cf441",
+          "jersey": "30",
+          "name": "Luke Sterkel",
+          "position": "Right-Handed Pitcher"
+        },
+        {
+          "class": "Junior",
+          "history": [],
+          "id": "e03c00315f6bf0f19d8d7adf",
+          "jersey": "31",
+          "name": "Colin Fraser",
+          "position": "Left-Handed Pitcher"
+        },
+        {
+          "class": "Senior",
+          "history": [],
+          "id": "ea07f2a09da38dda0818442b",
+          "jersey": "32",
+          "name": "Micah Hagler",
+          "position": "Right Handed Pitcher"
+        },
+        {
+          "class": "Freshman",
+          "history": [],
+          "id": "686b4828cc408eaff7f590a0",
+          "jersey": "33",
+          "name": "Quade Gonzalez",
+          "position": "Right-Handed Pitcher"
+        },
+        {
+          "class": "Sophomore",
+          "history": [],
+          "id": "1b049a315d858d81599a19e8",
+          "jersey": "34",
+          "name": "Brock Silvers",
+          "position": "Utility"
+        },
+        {
+          "class": "Freshman",
+          "history": [],
+          "id": "9fb1ea85035b224331ca59b6",
+          "jersey": "35",
+          "name": "Baird Brewer",
+          "position": "Infielder"
+        },
+        {
+          "class": "Freshman",
+          "history": [],
+          "id": "df2ae4ec1474f89ef54c47f8",
+          "jersey": "36",
+          "name": "Caden Klouda",
+          "position": "Right-Handed Pitcher"
+        },
+        {
+          "class": "Fifth Year",
+          "history": [],
+          "id": "9287c09bc3a015fbcfd84737",
+          "jersey": "37",
+          "name": "Brandon Brust",
+          "position": "Right Handed Pitcher"
+        },
+        {
+          "class": "Junior",
+          "history": [],
+          "id": "fb100efe1b0d85d6260dbf9f",
+          "jersey": "38",
+          "name": "Patrick Galvin",
+          "position": "Right-Handed Pitcher"
+        },
+        {
+          "class": "Freshman",
+          "history": [],
+          "id": "6f1574536ea7e3f9c5e014e5",
+          "jersey": "41",
+          "name": "Jack Gripentrog",
+          "position": "Right-Handed Pitcher"
+        },
+        {
+          "class": "Sophomore",
+          "history": [],
+          "id": "568d2c139b29b2db86d77574",
+          "jersey": "44",
+          "name": "Preston Armstrong",
+          "position": "Catcher"
+        }
+      ],
+      "source": "https://goseattleu.com/sports/baseball/roster?view=table",
+      "team": "sea"
+    }
+  ]
+}
