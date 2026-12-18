@@ -26,7 +26,33 @@
       "players": [
         {
           "class": "Sr.",
-          "history": [],
+          "history": [
+            {
+              "roles": [
+                {
+                  "role": "batting",
+                  "stats": {
+                    "2B": "7",
+                    "3B": "1",
+                    "AB": "108",
+                    "AVG": ".287",
+                    "BB": "7",
+                    "H": "31",
+                    "HR": "3",
+                    "OB%": ".344",
+                    "OPS": ".798",
+                    "R": "21",
+                    "RBI": "24",
+                    "SLG%": ".454",
+                    "SO": "31"
+                  }
+                }
+              ],
+              "season": 2026,
+              "source": "https://smcgaels.com/sports/baseball/stats/2026",
+              "team": "smc"
+            }
+          ],
           "id": "11b74a8e056514c1f12bb8b1",
           "jersey": "2",
           "name": "Nick Allred",
@@ -42,7 +68,33 @@
         },
         {
           "class": "So.",
-          "history": [],
+          "history": [
+            {
+              "roles": [
+                {
+                  "role": "batting",
+                  "stats": {
+                    "2B": "13",
+                    "3B": "1",
+                    "AB": "134",
+                    "AVG": ".343",
+                    "BB": "21",
+                    "H": "46",
+                    "HR": "3",
+                    "OB%": ".428",
+                    "OPS": ".950",
+                    "R": "28",
+                    "RBI": "23",
+                    "SLG%": ".522",
+                    "SO": "24"
+                  }
+                }
+              ],
+              "season": 2026,
+              "source": "https://smcgaels.com/sports/baseball/stats/2026",
+              "team": "smc"
+            }
+          ],
           "id": "f70473bdb6a959dc231d8cf9",
           "jersey": "4",
           "name": "Ian Josephson",
@@ -66,7 +118,58 @@
         },
         {
           "class": "Jr.",
-          "history": [],
+          "history": [
+            {
+              "roles": [
+                {
+                  "role": "batting",
+                  "stats": {
+                    "2B": "1",
+                    "3B": "0",
+                    "AB": "7",
+                    "AVG": ".143",
+                    "BB": "0",
+                    "H": "1",
+                    "HR": "0",
+                    "OB%": ".125",
+                    "OPS": ".411",
+                    "R": "2",
+                    "RBI": "1",
+                    "SLG%": ".286",
+                    "SO": "3"
+                  }
+                }
+              ],
+              "season": 2025,
+              "source": "https://smcgaels.com/sports/baseball/stats/2025",
+              "team": "smc"
+            },
+            {
+              "roles": [
+                {
+                  "role": "batting",
+                  "stats": {
+                    "2B": "0",
+                    "3B": "0",
+                    "AB": "4",
+                    "AVG": ".000",
+                    "BB": "0",
+                    "H": "0",
+                    "HR": "0",
+                    "OB%": ".000",
+                    "OPS": ".000",
+                    "R": "5",
+                    "RBI": "0",
+                    "SLG%": ".000",
+                    "SO": "3"
+                  }
+                }
+              ],
+              "season": 2026,
+              "source": "https://smcgaels.com/sports/baseball/stats/2026",
+              "team": "smc"
+            }
+          ],
           "id": "e9f1260755aa4e9b17272be7",
           "jersey": "7",
           "name": "Colin Linteo",
@@ -74,7 +177,33 @@
         },
         {
           "class": "So.",
-          "history": [],
+          "history": [
+            {
+              "roles": [
+                {
+                  "role": "batting",
+                  "stats": {
+                    "2B": "4",
+                    "3B": "0",
+                    "AB": "50",
+                    "AVG": ".240",
+                    "BB": "8",
+                    "H": "12",
+                    "HR": "1",
+                    "OB%": ".381",
+                    "OPS": ".761",
+                    "R": "13",
+                    "RBI": "6",
+                    "SLG%": ".380",
+                    "SO": "10"
+                  }
+                }
+              ],
+              "season": 2026,
+              "source": "https://smcgaels.com/sports/baseball/stats/2026",
+              "team": "smc"
+            }
+          ],
           "id": "e9fbd4659bd283ff84ecc49a",
           "jersey": "8",
           "name": "Dario Freschi",
@@ -114,7 +243,33 @@
         },
         {
           "class": "So.",
-          "history": [],
+          "history": [
+            {
+              "roles": [
+                {
+                  "role": "batting",
+                  "stats": {
+                    "2B": "2",
+                    "3B": "0",
+                    "AB": "17",
+                    "AVG": ".294",
+                    "BB": "7",
+                    "H": "5",
+                    "HR": "2",
+                    "OB%": ".500",
+                    "OPS": "1.265",
+                    "R": "5",
+                    "RBI": "6",
+                    "SLG%": ".765",
+                    "SO": "5"
+                  }
+                }
+              ],
+              "season": 2026,
+              "source": "https://smcgaels.com/sports/baseball/stats/2026",
+              "team": "smc"
+            }
+          ],
           "id": "e5c338343658094f1df95c34",
           "jersey": "17",
           "name": "Brayden Gutierrez",
@@ -130,7 +285,58 @@
         },
         {
           "class": "R-Jr.",
-          "history": [],
+          "history": [
+            {
+              "roles": [
+                {
+                  "role": "batting",
+                  "stats": {
+                    "2B": "1",
+                    "3B": "0",
+                    "AB": "40",
+                    "AVG": ".350",
+                    "BB": "3",
+                    "H": "14",
+                    "HR": "0",
+                    "OB%": ".409",
+                    "OPS": ".784",
+                    "R": "7",
+                    "RBI": "9",
+                    "SLG%": ".375",
+                    "SO": "7"
+                  }
+                }
+              ],
+              "season": 2025,
+              "source": "https://smcgaels.com/sports/baseball/stats/2025",
+              "team": "smc"
+            },
+            {
+              "roles": [
+                {
+                  "role": "batting",
+                  "stats": {
+                    "2B": "6",
+                    "3B": "0",
+                    "AB": "79",
+                    "AVG": ".354",
+                    "BB": "3",
+                    "H": "28",
+                    "HR": "1",
+                    "OB%": ".388",
+                    "OPS": ".856",
+                    "R": "9",
+                    "RBI": "9",
+                    "SLG%": ".468",
+                    "SO": "19"
+                  }
+                }
+              ],
+              "season": 2026,
+              "source": "https://smcgaels.com/sports/baseball/stats/2026",
+              "team": "smc"
+            }
+          ],
           "id": "0a9fbe302fe9795428caab13",
           "jersey": "19",
           "name": "Brett Williams",
@@ -162,7 +368,58 @@
         },
         {
           "class": "Jr.",
-          "history": [],
+          "history": [
+            {
+              "roles": [
+                {
+                  "role": "batting",
+                  "stats": {
+                    "2B": "5",
+                    "3B": "0",
+                    "AB": "51",
+                    "AVG": ".235",
+                    "BB": "3",
+                    "H": "12",
+                    "HR": "0",
+                    "OB%": ".278",
+                    "OPS": ".611",
+                    "R": "6",
+                    "RBI": "4",
+                    "SLG%": ".333",
+                    "SO": "6"
+                  }
+                }
+              ],
+              "season": 2025,
+              "source": "https://smcgaels.com/sports/baseball/stats/2025",
+              "team": "smc"
+            },
+            {
+              "roles": [
+                {
+                  "role": "batting",
+                  "stats": {
+                    "2B": "19",
+                    "3B": "4",
+                    "AB": "274",
+                    "AVG": ".354",
+                    "BB": "13",
+                    "H": "97",
+                    "HR": "11",
+                    "OB%": ".405",
+                    "OPS": ".978",
+                    "R": "52",
+                    "RBI": "64",
+                    "SLG%": ".573",
+                    "SO": "33"
+                  }
+                }
+              ],
+              "season": 2026,
+              "source": "https://smcgaels.com/sports/baseball/stats/2026",
+              "team": "smc"
+            }
+          ],
           "id": "3f695cc10b5b048540b3f997",
           "jersey": "23",
           "name": "Makoa Sniffen",
@@ -242,7 +499,33 @@
         },
         {
           "class": "So.",
-          "history": [],
+          "history": [
+            {
+              "roles": [
+                {
+                  "role": "batting",
+                  "stats": {
+                    "2B": "0",
+                    "3B": "0",
+                    "AB": "1",
+                    "AVG": ".000",
+                    "BB": "0",
+                    "H": "0",
+                    "HR": "0",
+                    "OB%": ".000",
+                    "OPS": ".000",
+                    "R": "0",
+                    "RBI": "0",
+                    "SLG%": ".000",
+                    "SO": "1"
+                  }
+                }
+              ],
+              "season": 2026,
+              "source": "https://smcgaels.com/sports/baseball/stats/2026",
+              "team": "smc"
+            }
+          ],
           "id": "a08ef1bdbad11793e5dda8db",
           "jersey": "33",
           "name": "Theodore Anderson",
@@ -306,7 +589,58 @@
         },
         {
           "class": "Jr.",
-          "history": [],
+          "history": [
+            {
+              "roles": [
+                {
+                  "role": "batting",
+                  "stats": {
+                    "2B": "3",
+                    "3B": "0",
+                    "AB": "30",
+                    "AVG": ".333",
+                    "BB": "5",
+                    "H": "10",
+                    "HR": "0",
+                    "OB%": ".439",
+                    "OPS": ".872",
+                    "R": "6",
+                    "RBI": "8",
+                    "SLG%": ".433",
+                    "SO": "2"
+                  }
+                }
+              ],
+              "season": 2025,
+              "source": "https://smcgaels.com/sports/baseball/stats/2025",
+              "team": "smc"
+            },
+            {
+              "roles": [
+                {
+                  "role": "batting",
+                  "stats": {
+                    "2B": "1",
+                    "3B": "0",
+                    "AB": "37",
+                    "AVG": ".324",
+                    "BB": "4",
+                    "H": "12",
+                    "HR": "1",
+                    "OB%": ".390",
+                    "OPS": ".822",
+                    "R": "5",
+                    "RBI": "8",
+                    "SLG%": ".432",
+                    "SO": "7"
+                  }
+                }
+              ],
+              "season": 2026,
+              "source": "https://smcgaels.com/sports/baseball/stats/2026",
+              "team": "smc"
+            }
+          ],
           "id": "5c44e489975f505403e9cd23",
           "jersey": "42",
           "name": "Micah Nicholson",
@@ -459,7 +793,33 @@
         },
         {
           "class": "Jr.",
-          "history": [],
+          "history": [
+            {
+              "roles": [
+                {
+                  "role": "batting",
+                  "stats": {
+                    "2B": "14",
+                    "3B": "3",
+                    "AB": "209",
+                    "AVG": ".330",
+                    "BB": "28",
+                    "H": "69",
+                    "HR": "6",
+                    "OB%": ".416",
+                    "OPS": ".928",
+                    "R": "48",
+                    "RBI": "36",
+                    "SLG%": ".512",
+                    "SO": "55"
+                  }
+                }
+              ],
+              "season": 2026,
+              "source": "https://usdtoreros.com/sports/baseball/stats/2026",
+              "team": "usd"
+            }
+          ],
           "id": "052b4339460cec7af8b92872",
           "jersey": "7",
           "name": "CJ Moran",
@@ -467,7 +827,33 @@
         },
         {
           "class": "So.",
-          "history": [],
+          "history": [
+            {
+              "roles": [
+                {
+                  "role": "batting",
+                  "stats": {
+                    "2B": "3",
+                    "3B": "3",
+                    "AB": "127",
+                    "AVG": ".276",
+                    "BB": "13",
+                    "H": "35",
+                    "HR": "7",
+                    "OB%": ".361",
+                    "OPS": ".873",
+                    "R": "27",
+                    "RBI": "20",
+                    "SLG%": ".512",
+                    "SO": "37"
+                  }
+                }
+              ],
+              "season": 2026,
+              "source": "https://usdtoreros.com/sports/baseball/stats/2026",
+              "team": "usd"
+            }
+          ],
           "id": "b4207fd2d9f23b8121dbaaf8",
           "jersey": "8",
           "name": "Diego Gonzalez",
@@ -499,7 +885,33 @@
         },
         {
           "class": "So.",
-          "history": [],
+          "history": [
+            {
+              "roles": [
+                {
+                  "role": "batting",
+                  "stats": {
+                    "2B": "8",
+                    "3B": "0",
+                    "AB": "93",
+                    "AVG": ".290",
+                    "BB": "13",
+                    "H": "27",
+                    "HR": "1",
+                    "OB%": ".389",
+                    "OPS": ".798",
+                    "R": "13",
+                    "RBI": "7",
+                    "SLG%": ".409",
+                    "SO": "35"
+                  }
+                }
+              ],
+              "season": 2026,
+              "source": "https://usdtoreros.com/sports/baseball/stats/2026",
+              "team": "usd"
+            }
+          ],
           "id": "37f01a51d59496908c753e2f",
           "jersey": "13",
           "name": "Phoenix Brant",
@@ -603,7 +1015,58 @@
         },
         {
           "class": "Jr.",
-          "history": [],
+          "history": [
+            {
+              "roles": [
+                {
+                  "role": "batting",
+                  "stats": {
+                    "2B": "4",
+                    "3B": "1",
+                    "AB": "144",
+                    "AVG": ".257",
+                    "BB": "13",
+                    "H": "37",
+                    "HR": "4",
+                    "OB%": ".376",
+                    "OPS": ".758",
+                    "R": "30",
+                    "RBI": "28",
+                    "SLG%": ".382",
+                    "SO": "20"
+                  }
+                }
+              ],
+              "season": 2025,
+              "source": "https://usdtoreros.com/sports/baseball/stats/2025",
+              "team": "usd"
+            },
+            {
+              "roles": [
+                {
+                  "role": "batting",
+                  "stats": {
+                    "2B": "0",
+                    "3B": "0",
+                    "AB": "11",
+                    "AVG": ".455",
+                    "BB": "3",
+                    "H": "5",
+                    "HR": "0",
+                    "OB%": ".600",
+                    "OPS": "1.055",
+                    "R": "3",
+                    "RBI": "4",
+                    "SLG%": ".455",
+                    "SO": "1"
+                  }
+                }
+              ],
+              "season": 2026,
+              "source": "https://usdtoreros.com/sports/baseball/stats/2026",
+              "team": "usd"
+            }
+          ],
           "id": "04d072e3a2c789ba7426d134",
           "jersey": "29",
           "name": "Adrian Beltre Jr.",
@@ -2309,7 +2772,33 @@
       "players": [
         {
           "class": "Sr.",
-          "history": [],
+          "history": [
+            {
+              "roles": [
+                {
+                  "role": "batting",
+                  "stats": {
+                    "2B": "13",
+                    "3B": "2",
+                    "AB": "136",
+                    "AVG": ".272",
+                    "BB": "15",
+                    "H": "37",
+                    "HR": "2",
+                    "OB%": ".369",
+                    "OPS": ".810",
+                    "R": "17",
+                    "RBI": "21",
+                    "SLG%": ".441",
+                    "SO": "35"
+                  }
+                }
+              ],
+              "season": 2026,
+              "source": "https://usfdons.com/sports/baseball/stats/2026",
+              "team": "usf"
+            }
+          ],
           "id": "0acf01d2eb86728a8e4f9d01",
           "jersey": "1",
           "name": "Isaiah Landry",
@@ -2317,7 +2806,58 @@
         },
         {
           "class": "Sr.",
-          "history": [],
+          "history": [
+            {
+              "roles": [
+                {
+                  "role": "batting",
+                  "stats": {
+                    "2B": "0",
+                    "3B": "0",
+                    "AB": "44",
+                    "AVG": ".182",
+                    "BB": "4",
+                    "H": "8",
+                    "HR": "1",
+                    "OB%": ".280",
+                    "OPS": ".530",
+                    "R": "4",
+                    "RBI": "6",
+                    "SLG%": ".250",
+                    "SO": "16"
+                  }
+                }
+              ],
+              "season": 2025,
+              "source": "https://usfdons.com/sports/baseball/stats/2025",
+              "team": "usf"
+            },
+            {
+              "roles": [
+                {
+                  "role": "batting",
+                  "stats": {
+                    "2B": "4",
+                    "3B": "2",
+                    "AB": "69",
+                    "AVG": ".261",
+                    "BB": "7",
+                    "H": "18",
+                    "HR": "2",
+                    "OB%": ".325",
+                    "OPS": ".789",
+                    "R": "14",
+                    "RBI": "11",
+                    "SLG%": ".464",
+                    "SO": "17"
+                  }
+                }
+              ],
+              "season": 2026,
+              "source": "https://usfdons.com/sports/baseball/stats/2026",
+              "team": "usf"
+            }
+          ],
           "id": "c6e55c8370e1af74e9e4c716",
           "jersey": "2",
           "name": "Myles Kallinger",
@@ -2341,7 +2881,58 @@
         },
         {
           "class": "Jr.",
-          "history": [],
+          "history": [
+            {
+              "roles": [
+                {
+                  "role": "batting",
+                  "stats": {
+                    "2B": "13",
+                    "3B": "1",
+                    "AB": "163",
+                    "AVG": ".313",
+                    "BB": "13",
+                    "H": "51",
+                    "HR": "12",
+                    "OB%": ".379",
+                    "OPS": "1.005",
+                    "R": "33",
+                    "RBI": "48",
+                    "SLG%": ".626",
+                    "SO": "45"
+                  }
+                }
+              ],
+              "season": 2025,
+              "source": "https://usfdons.com/sports/baseball/stats/2025",
+              "team": "usf"
+            },
+            {
+              "roles": [
+                {
+                  "role": "batting",
+                  "stats": {
+                    "2B": "13",
+                    "3B": "0",
+                    "AB": "219",
+                    "AVG": ".256",
+                    "BB": "32",
+                    "H": "56",
+                    "HR": "3",
+                    "OB%": ".379",
+                    "OPS": ".735",
+                    "R": "30",
+                    "RBI": "26",
+                    "SLG%": ".356",
+                    "SO": "55"
+                  }
+                }
+              ],
+              "season": 2026,
+              "source": "https://usfdons.com/sports/baseball/stats/2026",
+              "team": "usf"
+            }
+          ],
           "id": "506e75ae8d3b83d3bf991e1c",
           "jersey": "5",
           "name": "Eddison Esquivel",
@@ -2349,7 +2940,33 @@
         },
         {
           "class": "R-Sr.",
-          "history": [],
+          "history": [
+            {
+              "roles": [
+                {
+                  "role": "batting",
+                  "stats": {
+                    "2B": "6",
+                    "3B": "0",
+                    "AB": "153",
+                    "AVG": ".268",
+                    "BB": "24",
+                    "H": "41",
+                    "HR": "1",
+                    "OB%": ".374",
+                    "OPS": ".701",
+                    "R": "24",
+                    "RBI": "18",
+                    "SLG%": ".327",
+                    "SO": "54"
+                  }
+                }
+              ],
+              "season": 2026,
+              "source": "https://usfdons.com/sports/baseball/stats/2026",
+              "team": "usf"
+            }
+          ],
           "id": "a6a1d1ea574aeb982963f1bd",
           "jersey": "6",
           "name": "Jared Lewis",
@@ -2445,7 +3062,33 @@
         },
         {
           "class": "So.",
-          "history": [],
+          "history": [
+            {
+              "roles": [
+                {
+                  "role": "batting",
+                  "stats": {
+                    "2B": "1",
+                    "3B": "0",
+                    "AB": "63",
+                    "AVG": ".254",
+                    "BB": "16",
+                    "H": "16",
+                    "HR": "0",
+                    "OB%": ".427",
+                    "OPS": ".697",
+                    "R": "8",
+                    "RBI": "3",
+                    "SLG%": ".270",
+                    "SO": "25"
+                  }
+                }
+              ],
+              "season": 2026,
+              "source": "https://usfdons.com/sports/baseball/stats/2026",
+              "team": "usf"
+            }
+          ],
           "id": "2a02b944ae5210f4d0f91b1f",
           "jersey": "21",
           "name": "Tino Vasell",
@@ -2533,7 +3176,33 @@
         },
         {
           "class": "So.",
-          "history": [],
+          "history": [
+            {
+              "roles": [
+                {
+                  "role": "batting",
+                  "stats": {
+                    "2B": "2",
+                    "3B": "0",
+                    "AB": "13",
+                    "AVG": ".308",
+                    "BB": "0",
+                    "H": "4",
+                    "HR": "0",
+                    "OB%": ".308",
+                    "OPS": ".770",
+                    "R": "1",
+                    "RBI": "2",
+                    "SLG%": ".462",
+                    "SO": "5"
+                  }
+                }
+              ],
+              "season": 2026,
+              "source": "https://usfdons.com/sports/baseball/stats/2026",
+              "team": "usf"
+            }
+          ],
           "id": "951dbf069052278ad6c89cc1",
           "jersey": "32",
           "name": "Trevor Busby",
@@ -2541,7 +3210,33 @@
         },
         {
           "class": "So.",
-          "history": [],
+          "history": [
+            {
+              "roles": [
+                {
+                  "role": "batting",
+                  "stats": {
+                    "2B": "0",
+                    "3B": "0",
+                    "AB": "7",
+                    "AVG": ".000",
+                    "BB": "0",
+                    "H": "0",
+                    "HR": "0",
+                    "OB%": ".125",
+                    "OPS": ".125",
+                    "R": "0",
+                    "RBI": "0",
+                    "SLG%": ".000",
+                    "SO": "6"
+                  }
+                }
+              ],
+              "season": 2026,
+              "source": "https://usfdons.com/sports/baseball/stats/2026",
+              "team": "usf"
+            }
+          ],
           "id": "24e3a87cadaa5db303c45fff",
           "jersey": "33",
           "name": "Jake Hiromoto",
@@ -2573,7 +3268,33 @@
         },
         {
           "class": "R-Jr.",
-          "history": [],
+          "history": [
+            {
+              "roles": [
+                {
+                  "role": "batting",
+                  "stats": {
+                    "2B": "6",
+                    "3B": "0",
+                    "AB": "132",
+                    "AVG": ".326",
+                    "BB": "9",
+                    "H": "43",
+                    "HR": "6",
+                    "OB%": ".414",
+                    "OPS": ".922",
+                    "R": "28",
+                    "RBI": "33",
+                    "SLG%": ".508",
+                    "SO": "29"
+                  }
+                }
+              ],
+              "season": 2026,
+              "source": "https://usfdons.com/sports/baseball/stats/2026",
+              "team": "usf"
+            }
+          ],
           "id": "05c129fd11020de22ccd7f1f",
           "jersey": "48",
           "name": "Jackson Nystrom",
@@ -2581,7 +3302,58 @@
         },
         {
           "class": "Sr.",
-          "history": [],
+          "history": [
+            {
+              "roles": [
+                {
+                  "role": "batting",
+                  "stats": {
+                    "2B": "6",
+                    "3B": "0",
+                    "AB": "117",
+                    "AVG": ".231",
+                    "BB": "10",
+                    "H": "27",
+                    "HR": "5",
+                    "OB%": ".331",
+                    "OPS": ".741",
+                    "R": "22",
+                    "RBI": "15",
+                    "SLG%": ".410",
+                    "SO": "25"
+                  }
+                }
+              ],
+              "season": 2025,
+              "source": "https://usfdons.com/sports/baseball/stats/2025",
+              "team": "usf"
+            },
+            {
+              "roles": [
+                {
+                  "role": "batting",
+                  "stats": {
+                    "2B": "8",
+                    "3B": "0",
+                    "AB": "163",
+                    "AVG": ".282",
+                    "BB": "20",
+                    "H": "46",
+                    "HR": "6",
+                    "OB%": ".403",
+                    "OPS": ".845",
+                    "R": "29",
+                    "RBI": "20",
+                    "SLG%": ".442",
+                    "SO": "43"
+                  }
+                }
+              ],
+              "season": 2026,
+              "source": "https://usfdons.com/sports/baseball/stats/2026",
+              "team": "usf"
+            }
+          ],
           "id": "867dca751497abe05a9ccb02",
           "jersey": "50",
           "name": "Trevor Harmon",
