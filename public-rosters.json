@@ -37,6 +37,8 @@
                     "AB": "108",
                     "AVG": ".287",
                     "BB": "7",
+                    "GP": "45",
+                    "GS": "28",
                     "H": "31",
                     "HR": "3",
                     "OB%": ".344",
@@ -45,6 +47,20 @@
                     "RBI": "24",
                     "SLG%": ".454",
                     "SO": "31"
+                  }
+                },
+                {
+                  "role": "fielding",
+                  "stats": {
+                    "A": "1",
+                    "CSB": "0",
+                    "DP": "0",
+                    "E": "1",
+                    "FLD%": ".981",
+                    "PB": "0",
+                    "PO": "51",
+                    "SBA": "0",
+                    "TC": "53"
                   }
                 }
               ],
@@ -79,6 +95,8 @@
                     "AB": "134",
                     "AVG": ".343",
                     "BB": "21",
+                    "GP": "48",
+                    "GS": "32",
                     "H": "46",
                     "HR": "3",
                     "OB%": ".428",
@@ -87,6 +105,20 @@
                     "RBI": "23",
                     "SLG%": ".522",
                     "SO": "24"
+                  }
+                },
+                {
+                  "role": "fielding",
+                  "stats": {
+                    "A": "74",
+                    "CSB": "0",
+                    "DP": "8",
+                    "E": "5",
+                    "FLD%": ".951",
+                    "PB": "0",
+                    "PO": "24",
+                    "SBA": "0",
+                    "TC": "103"
                   }
                 }
               ],
@@ -154,6 +186,8 @@
                     "AB": "4",
                     "AVG": ".000",
                     "BB": "0",
+                    "GP": "19",
+                    "GS": "1",
                     "H": "0",
                     "HR": "0",
                     "OB%": ".000",
@@ -162,6 +196,20 @@
                     "RBI": "0",
                     "SLG%": ".000",
                     "SO": "3"
+                  }
+                },
+                {
+                  "role": "fielding",
+                  "stats": {
+                    "A": "1",
+                    "CSB": "0",
+                    "DP": "0",
+                    "E": "0",
+                    "FLD%": "1.000",
+                    "PB": "0",
+                    "PO": "1",
+                    "SBA": "0",
+                    "TC": "2"
                   }
                 }
               ],
@@ -188,6 +236,8 @@
                     "AB": "50",
                     "AVG": ".240",
                     "BB": "8",
+                    "GP": "32",
+                    "GS": "11",
                     "H": "12",
                     "HR": "1",
                     "OB%": ".381",
@@ -196,6 +246,20 @@
                     "RBI": "6",
                     "SLG%": ".380",
                     "SO": "10"
+                  }
+                },
+                {
+                  "role": "fielding",
+                  "stats": {
+                    "A": "10",
+                    "CSB": "0",
+                    "DP": "2",
+                    "E": "1",
+                    "FLD%": ".957",
+                    "PB": "0",
+                    "PO": "12",
+                    "SBA": "0",
+                    "TC": "23"
                   }
                 }
               ],
@@ -227,7 +291,48 @@
         },
         {
           "class": "So.",
-          "history": [],
+          "history": [
+            {
+              "roles": [
+                {
+                  "role": "pitching",
+                  "stats": {
+                    "APP": "18",
+                    "B/AVG": ".271",
+                    "BB": "11",
+                    "ER": "22",
+                    "ERA": "5.71",
+                    "GS": "4",
+                    "H": "36",
+                    "IP": "34.2",
+                    "L": "1",
+                    "R": "22",
+                    "SO": "37",
+                    "SV": "0",
+                    "W": "1",
+                    "WHIP": "1.36"
+                  }
+                },
+                {
+                  "role": "fielding",
+                  "stats": {
+                    "A": "5",
+                    "CSB": "4",
+                    "DP": "0",
+                    "E": "0",
+                    "FLD%": "1.000",
+                    "PB": "0",
+                    "PO": "2",
+                    "SBA": "3",
+                    "TC": "7"
+                  }
+                }
+              ],
+              "season": 2026,
+              "source": "https://smcgaels.com/sports/baseball/stats/2026",
+              "team": "smc"
+            }
+          ],
           "id": "7d48226656d224786578f6cf",
           "jersey": "13",
           "name": "Jake Nobles",
@@ -235,7 +340,48 @@
         },
         {
           "class": "Jr.",
-          "history": [],
+          "history": [
+            {
+              "roles": [
+                {
+                  "role": "pitching",
+                  "stats": {
+                    "APP": "22",
+                    "B/AVG": ".288",
+                    "BB": "23",
+                    "ER": "46",
+                    "ERA": "6.82",
+                    "GS": "7",
+                    "H": "69",
+                    "IP": "60.2",
+                    "L": "2",
+                    "R": "46",
+                    "SO": "71",
+                    "SV": "3",
+                    "W": "5",
+                    "WHIP": "1.52"
+                  }
+                },
+                {
+                  "role": "fielding",
+                  "stats": {
+                    "A": "7",
+                    "CSB": "0",
+                    "DP": "0",
+                    "E": "1",
+                    "FLD%": ".889",
+                    "PB": "0",
+                    "PO": "1",
+                    "SBA": "6",
+                    "TC": "9"
+                  }
+                }
+              ],
+              "season": 2026,
+              "source": "https://smcgaels.com/sports/baseball/stats/2026",
+              "team": "smc"
+            }
+          ],
           "id": "1065c65498f13f153defa1c2",
           "jersey": "14",
           "name": "Sam Kretsch",
@@ -254,6 +400,8 @@
                     "AB": "17",
                     "AVG": ".294",
                     "BB": "7",
+                    "GP": "13",
+                    "GS": "4",
                     "H": "5",
                     "HR": "2",
                     "OB%": ".500",
@@ -262,6 +410,20 @@
                     "RBI": "6",
                     "SLG%": ".765",
                     "SO": "5"
+                  }
+                },
+                {
+                  "role": "fielding",
+                  "stats": {
+                    "A": "2",
+                    "CSB": "1",
+                    "DP": "0",
+                    "E": "1",
+                    "FLD%": ".974",
+                    "PB": "0",
+                    "PO": "36",
+                    "SBA": "6",
+                    "TC": "39"
                   }
                 }
               ],
@@ -321,6 +483,8 @@
                     "AB": "79",
                     "AVG": ".354",
                     "BB": "3",
+                    "GP": "29",
+                    "GS": "20",
                     "H": "28",
                     "HR": "1",
                     "OB%": ".388",
@@ -329,6 +493,20 @@
                     "RBI": "9",
                     "SLG%": ".468",
                     "SO": "19"
+                  }
+                },
+                {
+                  "role": "fielding",
+                  "stats": {
+                    "A": "16",
+                    "CSB": "4",
+                    "DP": "1",
+                    "E": "0",
+                    "FLD%": "1.000",
+                    "PB": "0",
+                    "PO": "122",
+                    "SBA": "14",
+                    "TC": "138"
                   }
                 }
               ],
@@ -404,6 +582,8 @@
                     "AB": "274",
                     "AVG": ".354",
                     "BB": "13",
+                    "GP": "62",
+                    "GS": "62",
                     "H": "97",
                     "HR": "11",
                     "OB%": ".405",
@@ -412,6 +592,20 @@
                     "RBI": "64",
                     "SLG%": ".573",
                     "SO": "33"
+                  }
+                },
+                {
+                  "role": "fielding",
+                  "stats": {
+                    "A": "33",
+                    "CSB": "0",
+                    "DP": "37",
+                    "E": "4",
+                    "FLD%": ".992",
+                    "PB": "0",
+                    "PO": "447",
+                    "SBA": "0",
+                    "TC": "484"
                   }
                 }
               ],
@@ -427,7 +621,48 @@
         },
         {
           "class": "So.",
-          "history": [],
+          "history": [
+            {
+              "roles": [
+                {
+                  "role": "pitching",
+                  "stats": {
+                    "APP": "7",
+                    "B/AVG": ".325",
+                    "BB": "3",
+                    "ER": "6",
+                    "ERA": "5.59",
+                    "GS": "1",
+                    "H": "13",
+                    "IP": "9.2",
+                    "L": "0",
+                    "R": "6",
+                    "SO": "4",
+                    "SV": "0",
+                    "W": "0",
+                    "WHIP": "1.66"
+                  }
+                },
+                {
+                  "role": "fielding",
+                  "stats": {
+                    "A": "1",
+                    "CSB": "0",
+                    "DP": "0",
+                    "E": "0",
+                    "FLD%": "1.000",
+                    "PB": "0",
+                    "PO": "1",
+                    "SBA": "1",
+                    "TC": "2"
+                  }
+                }
+              ],
+              "season": 2026,
+              "source": "https://smcgaels.com/sports/baseball/stats/2026",
+              "team": "smc"
+            }
+          ],
           "id": "8aa39c26d2f9ec990fa56459",
           "jersey": "24",
           "name": "Cooper Berger",
@@ -443,7 +678,48 @@
         },
         {
           "class": "R-So.",
-          "history": [],
+          "history": [
+            {
+              "roles": [
+                {
+                  "role": "pitching",
+                  "stats": {
+                    "APP": "14",
+                    "B/AVG": ".277",
+                    "BB": "13",
+                    "ER": "16",
+                    "ERA": "8.64",
+                    "GS": "1",
+                    "H": "18",
+                    "IP": "16.2",
+                    "L": "0",
+                    "R": "16",
+                    "SO": "18",
+                    "SV": "0",
+                    "W": "2",
+                    "WHIP": "1.86"
+                  }
+                },
+                {
+                  "role": "fielding",
+                  "stats": {
+                    "A": "4",
+                    "CSB": "0",
+                    "DP": "0",
+                    "E": "0",
+                    "FLD%": "1.000",
+                    "PB": "0",
+                    "PO": "2",
+                    "SBA": "1",
+                    "TC": "6"
+                  }
+                }
+              ],
+              "season": 2026,
+              "source": "https://smcgaels.com/sports/baseball/stats/2026",
+              "team": "smc"
+            }
+          ],
           "id": "a074f2e5d18b188bcf506d25",
           "jersey": "26",
           "name": "Max Johnson",
@@ -510,6 +786,8 @@
                     "AB": "1",
                     "AVG": ".000",
                     "BB": "0",
+                    "GP": "2",
+                    "GS": "0",
                     "H": "0",
                     "HR": "0",
                     "OB%": ".000",
@@ -518,6 +796,20 @@
                     "RBI": "0",
                     "SLG%": ".000",
                     "SO": "1"
+                  }
+                },
+                {
+                  "role": "fielding",
+                  "stats": {
+                    "A": "0",
+                    "CSB": "0",
+                    "DP": "0",
+                    "E": "0",
+                    "FLD%": "1.000",
+                    "PB": "0",
+                    "PO": "1",
+                    "SBA": "0",
+                    "TC": "1"
                   }
                 }
               ],
@@ -625,6 +917,8 @@
                     "AB": "37",
                     "AVG": ".324",
                     "BB": "4",
+                    "GP": "20",
+                    "GS": "9",
                     "H": "12",
                     "HR": "1",
                     "OB%": ".390",
@@ -633,6 +927,20 @@
                     "RBI": "8",
                     "SLG%": ".432",
                     "SO": "7"
+                  }
+                },
+                {
+                  "role": "fielding",
+                  "stats": {
+                    "A": "2",
+                    "CSB": "0",
+                    "DP": "0",
+                    "E": "0",
+                    "FLD%": "1.000",
+                    "PB": "0",
+                    "PO": "5",
+                    "SBA": "0",
+                    "TC": "7"
                   }
                 }
               ],
@@ -804,6 +1112,8 @@
                     "AB": "209",
                     "AVG": ".330",
                     "BB": "28",
+                    "GP": "51",
+                    "GS": "51",
                     "H": "69",
                     "HR": "6",
                     "OB%": ".416",
@@ -812,6 +1122,20 @@
                     "RBI": "36",
                     "SLG%": ".512",
                     "SO": "55"
+                  }
+                },
+                {
+                  "role": "fielding",
+                  "stats": {
+                    "A": "18",
+                    "CSB": "0",
+                    "DP": "25",
+                    "E": "0",
+                    "FLD%": "1.000",
+                    "PB": "0",
+                    "PO": "286",
+                    "SBA": "0",
+                    "TC": "304"
                   }
                 }
               ],
@@ -838,6 +1162,8 @@
                     "AB": "127",
                     "AVG": ".276",
                     "BB": "13",
+                    "GP": "42",
+                    "GS": "33",
                     "H": "35",
                     "HR": "7",
                     "OB%": ".361",
@@ -846,6 +1172,20 @@
                     "RBI": "20",
                     "SLG%": ".512",
                     "SO": "37"
+                  }
+                },
+                {
+                  "role": "fielding",
+                  "stats": {
+                    "A": "73",
+                    "CSB": "0",
+                    "DP": "22",
+                    "E": "11",
+                    "FLD%": ".911",
+                    "PB": "0",
+                    "PO": "39",
+                    "SBA": "0",
+                    "TC": "123"
                   }
                 }
               ],
@@ -896,6 +1236,8 @@
                     "AB": "93",
                     "AVG": ".290",
                     "BB": "13",
+                    "GP": "29",
+                    "GS": "23",
                     "H": "27",
                     "HR": "1",
                     "OB%": ".389",
@@ -904,6 +1246,39 @@
                     "RBI": "7",
                     "SLG%": ".409",
                     "SO": "35"
+                  }
+                },
+                {
+                  "role": "pitching",
+                  "stats": {
+                    "APP": "1",
+                    "B/AVG": ".500",
+                    "BB": "0",
+                    "ER": "1",
+                    "ERA": "13.50",
+                    "GS": "0",
+                    "H": "2",
+                    "IP": "0.2",
+                    "L": "0",
+                    "R": "1",
+                    "SO": "0",
+                    "SV": "0",
+                    "W": "0",
+                    "WHIP": "3.00"
+                  }
+                },
+                {
+                  "role": "fielding",
+                  "stats": {
+                    "A": "0",
+                    "CSB": "0",
+                    "DP": "0",
+                    "E": "0",
+                    "FLD%": "1.000",
+                    "PB": "0",
+                    "PO": "21",
+                    "SBA": "0",
+                    "TC": "21"
                   }
                 }
               ],
@@ -959,7 +1334,48 @@
         },
         {
           "class": "So.",
-          "history": [],
+          "history": [
+            {
+              "roles": [
+                {
+                  "role": "pitching",
+                  "stats": {
+                    "APP": "20",
+                    "B/AVG": ".325",
+                    "BB": "16",
+                    "ER": "33",
+                    "ERA": "9.28",
+                    "GS": "3",
+                    "H": "41",
+                    "IP": "32.0",
+                    "L": "3",
+                    "R": "34",
+                    "SO": "30",
+                    "SV": "2",
+                    "W": "1",
+                    "WHIP": "1.78"
+                  }
+                },
+                {
+                  "role": "fielding",
+                  "stats": {
+                    "A": "1",
+                    "CSB": "0",
+                    "DP": "0",
+                    "E": "1",
+                    "FLD%": ".500",
+                    "PB": "0",
+                    "PO": "0",
+                    "SBA": "0",
+                    "TC": "2"
+                  }
+                }
+              ],
+              "season": 2026,
+              "source": "https://usdtoreros.com/sports/baseball/stats/2026",
+              "team": "usd"
+            }
+          ],
           "id": "9e21681f58787e0a136888de",
           "jersey": "21",
           "name": "Caleb Sebek",
@@ -999,7 +1415,34 @@
         },
         {
           "class": "So.",
-          "history": [],
+          "history": [
+            {
+              "roles": [
+                {
+                  "role": "pitching",
+                  "stats": {
+                    "APP": "10",
+                    "B/AVG": ".400",
+                    "BB": "10",
+                    "ER": "13",
+                    "ERA": "14.04",
+                    "GS": "0",
+                    "H": "14",
+                    "IP": "8.1",
+                    "L": "1",
+                    "R": "13",
+                    "SO": "10",
+                    "SV": "0",
+                    "W": "0",
+                    "WHIP": "2.88"
+                  }
+                }
+              ],
+              "season": 2026,
+              "source": "https://usdtoreros.com/sports/baseball/stats/2026",
+              "team": "usd"
+            }
+          ],
           "id": "cdf5d597fb6a70477ceeb4da",
           "jersey": "27",
           "name": "Lucas Shannon",
@@ -1051,6 +1494,8 @@
                     "AB": "11",
                     "AVG": ".455",
                     "BB": "3",
+                    "GP": "3",
+                    "GS": "3",
                     "H": "5",
                     "HR": "0",
                     "OB%": ".600",
@@ -1059,6 +1504,20 @@
                     "RBI": "4",
                     "SLG%": ".455",
                     "SO": "1"
+                  }
+                },
+                {
+                  "role": "fielding",
+                  "stats": {
+                    "A": "5",
+                    "CSB": "0",
+                    "DP": "1",
+                    "E": "0",
+                    "FLD%": "1.000",
+                    "PB": "0",
+                    "PO": "4",
+                    "SBA": "0",
+                    "TC": "9"
                   }
                 }
               ],
@@ -1114,7 +1573,48 @@
         },
         {
           "class": "Jr.",
-          "history": [],
+          "history": [
+            {
+              "roles": [
+                {
+                  "role": "pitching",
+                  "stats": {
+                    "APP": "13",
+                    "B/AVG": ".294",
+                    "BB": "10",
+                    "ER": "14",
+                    "ERA": "4.97",
+                    "GS": "3",
+                    "H": "30",
+                    "IP": "25.1",
+                    "L": "0",
+                    "R": "17",
+                    "SO": "25",
+                    "SV": "0",
+                    "W": "0",
+                    "WHIP": "1.58"
+                  }
+                },
+                {
+                  "role": "fielding",
+                  "stats": {
+                    "A": "3",
+                    "CSB": "1",
+                    "DP": "0",
+                    "E": "1",
+                    "FLD%": ".750",
+                    "PB": "0",
+                    "PO": "0",
+                    "SBA": "0",
+                    "TC": "4"
+                  }
+                }
+              ],
+              "season": 2026,
+              "source": "https://usdtoreros.com/sports/baseball/stats/2026",
+              "team": "usd"
+            }
+          ],
           "id": "10742d2dd2aae270c3338b6d",
           "jersey": "39",
           "name": "Porter Rovin",
@@ -1146,7 +1646,48 @@
         },
         {
           "class": "Jr.",
-          "history": [],
+          "history": [
+            {
+              "roles": [
+                {
+                  "role": "pitching",
+                  "stats": {
+                    "APP": "18",
+                    "B/AVG": ".316",
+                    "BB": "3",
+                    "ER": "19",
+                    "ERA": "7.54",
+                    "GS": "0",
+                    "H": "31",
+                    "IP": "22.2",
+                    "L": "1",
+                    "R": "20",
+                    "SO": "22",
+                    "SV": "0",
+                    "W": "1",
+                    "WHIP": "1.50"
+                  }
+                },
+                {
+                  "role": "fielding",
+                  "stats": {
+                    "A": "4",
+                    "CSB": "0",
+                    "DP": "0",
+                    "E": "2",
+                    "FLD%": ".750",
+                    "PB": "0",
+                    "PO": "2",
+                    "SBA": "1",
+                    "TC": "8"
+                  }
+                }
+              ],
+              "season": 2026,
+              "source": "https://usdtoreros.com/sports/baseball/stats/2026",
+              "team": "usd"
+            }
+          ],
           "id": "ea0626c14a8318210935c56b",
           "jersey": "48",
           "name": "Chaz McRoberts",
@@ -1162,7 +1703,48 @@
         },
         {
           "class": "Sr.",
-          "history": [],
+          "history": [
+            {
+              "roles": [
+                {
+                  "role": "pitching",
+                  "stats": {
+                    "APP": "18",
+                    "B/AVG": ".335",
+                    "BB": "20",
+                    "ER": "41",
+                    "ERA": "9.97",
+                    "GS": "7",
+                    "H": "53",
+                    "IP": "37.0",
+                    "L": "3",
+                    "R": "47",
+                    "SO": "33",
+                    "SV": "0",
+                    "W": "1",
+                    "WHIP": "1.97"
+                  }
+                },
+                {
+                  "role": "fielding",
+                  "stats": {
+                    "A": "5",
+                    "CSB": "0",
+                    "DP": "1",
+                    "E": "1",
+                    "FLD%": ".889",
+                    "PB": "0",
+                    "PO": "3",
+                    "SBA": "2",
+                    "TC": "9"
+                  }
+                }
+              ],
+              "season": 2026,
+              "source": "https://usdtoreros.com/sports/baseball/stats/2026",
+              "team": "usd"
+            }
+          ],
           "id": "e2bbfd567a8bc2cdea5b64a6",
           "jersey": "56",
           "name": "Kyle Bade",
@@ -1203,7 +1785,84 @@
       "players": [
         {
           "class": "Sr.",
-          "history": [],
+          "history": [
+            {
+              "roles": [
+                {
+                  "role": "batting",
+                  "stats": {
+                    "2B": "1",
+                    "3B": "0",
+                    "AB": "33",
+                    "AVG": ".212",
+                    "BB": "6",
+                    "H": "7",
+                    "HR": "0",
+                    "OB%": ".350",
+                    "OPS": ".592",
+                    "R": "3",
+                    "RBI": "2",
+                    "SLG%": ".242",
+                    "SO": "7"
+                  }
+                },
+                {
+                  "role": "fielding",
+                  "stats": {
+                    "A": "0",
+                    "CSB": "0",
+                    "DP": "0",
+                    "E": "1",
+                    "FLD%": ".923",
+                    "PB": "0",
+                    "PO": "12",
+                    "SBA": "0"
+                  }
+                }
+              ],
+              "season": 2025,
+              "source": "https://santaclarabroncos.com/sports/baseball/stats/2025",
+              "team": "scu"
+            },
+            {
+              "roles": [
+                {
+                  "role": "batting",
+                  "stats": {
+                    "2B": "6",
+                    "3B": "4",
+                    "AB": "86",
+                    "AVG": ".256",
+                    "BB": "8",
+                    "H": "22",
+                    "HR": "0",
+                    "OB%": ".333",
+                    "OPS": ".752",
+                    "R": "17",
+                    "RBI": "9",
+                    "SLG%": ".419",
+                    "SO": "21"
+                  }
+                },
+                {
+                  "role": "fielding",
+                  "stats": {
+                    "A": "2",
+                    "CSB": "0",
+                    "DP": "0",
+                    "E": "0",
+                    "FLD%": "1.000",
+                    "PB": "0",
+                    "PO": "39",
+                    "SBA": "0"
+                  }
+                }
+              ],
+              "season": 2026,
+              "source": "https://santaclarabroncos.com/sports/baseball/stats/2026",
+              "team": "scu"
+            }
+          ],
           "id": "55cb37f8aaeb9202e0303250",
           "jersey": "1",
           "name": "Payton Lambert",
@@ -1211,7 +1870,84 @@
         },
         {
           "class": "R-Jr.",
-          "history": [],
+          "history": [
+            {
+              "roles": [
+                {
+                  "role": "batting",
+                  "stats": {
+                    "2B": "0",
+                    "3B": "0",
+                    "AB": "9",
+                    "AVG": ".000",
+                    "BB": "2",
+                    "H": "0",
+                    "HR": "0",
+                    "OB%": ".182",
+                    "OPS": ".182",
+                    "R": "1",
+                    "RBI": "0",
+                    "SLG%": ".000",
+                    "SO": "1"
+                  }
+                },
+                {
+                  "role": "fielding",
+                  "stats": {
+                    "A": "8",
+                    "CSB": "0",
+                    "DP": "1",
+                    "E": "0",
+                    "FLD%": "1.000",
+                    "PB": "0",
+                    "PO": "4",
+                    "SBA": "0"
+                  }
+                }
+              ],
+              "season": 2025,
+              "source": "https://santaclarabroncos.com/sports/baseball/stats/2025",
+              "team": "scu"
+            },
+            {
+              "roles": [
+                {
+                  "role": "batting",
+                  "stats": {
+                    "2B": "0",
+                    "3B": "0",
+                    "AB": "19",
+                    "AVG": ".053",
+                    "BB": "1",
+                    "H": "1",
+                    "HR": "0",
+                    "OB%": ".100",
+                    "OPS": ".153",
+                    "R": "3",
+                    "RBI": "0",
+                    "SLG%": ".053",
+                    "SO": "8"
+                  }
+                },
+                {
+                  "role": "fielding",
+                  "stats": {
+                    "A": "11",
+                    "CSB": "0",
+                    "DP": "2",
+                    "E": "2",
+                    "FLD%": ".929",
+                    "PB": "0",
+                    "PO": "15",
+                    "SBA": "1"
+                  }
+                }
+              ],
+              "season": 2026,
+              "source": "https://santaclarabroncos.com/sports/baseball/stats/2026",
+              "team": "scu"
+            }
+          ],
           "id": "c4a4052651921cb842ee0c65",
           "jersey": "2",
           "name": "Russ Filter",
@@ -1259,7 +1995,46 @@
         },
         {
           "class": "So.",
-          "history": [],
+          "history": [
+            {
+              "roles": [
+                {
+                  "role": "batting",
+                  "stats": {
+                    "2B": "1",
+                    "3B": "0",
+                    "AB": "23",
+                    "AVG": ".217",
+                    "BB": "2",
+                    "H": "5",
+                    "HR": "0",
+                    "OB%": ".308",
+                    "OPS": ".569",
+                    "R": "3",
+                    "RBI": "4",
+                    "SLG%": ".261",
+                    "SO": "6"
+                  }
+                },
+                {
+                  "role": "fielding",
+                  "stats": {
+                    "A": "0",
+                    "CSB": "0",
+                    "DP": "0",
+                    "E": "0",
+                    "FLD%": "1.000",
+                    "PB": "0",
+                    "PO": "11",
+                    "SBA": "0"
+                  }
+                }
+              ],
+              "season": 2026,
+              "source": "https://santaclarabroncos.com/sports/baseball/stats/2026",
+              "team": "scu"
+            }
+          ],
           "id": "e0930395c3f10a4795d60dec",
           "jersey": "10",
           "name": "Hunter Fujimoto",
@@ -1267,7 +2042,43 @@
         },
         {
           "class": "So.",
-          "history": [],
+          "history": [
+            {
+              "roles": [
+                {
+                  "role": "pitching",
+                  "stats": {
+                    "B/AVG": ".250",
+                    "BB": "9",
+                    "ER": "5",
+                    "ERA": "7.50",
+                    "H": "5",
+                    "IP": "6.0",
+                    "R": "5",
+                    "SO": "8",
+                    "SV": "0",
+                    "WHIP": "2.33"
+                  }
+                },
+                {
+                  "role": "fielding",
+                  "stats": {
+                    "A": "0",
+                    "CSB": "0",
+                    "DP": "0",
+                    "E": "0",
+                    "FLD%": ".000",
+                    "PB": "0",
+                    "PO": "0",
+                    "SBA": "1"
+                  }
+                }
+              ],
+              "season": 2026,
+              "source": "https://santaclarabroncos.com/sports/baseball/stats/2026",
+              "team": "scu"
+            }
+          ],
           "id": "a8b2f11879094b6b096cce32",
           "jersey": "11",
           "name": "Max Reimers",
@@ -1275,7 +2086,84 @@
         },
         {
           "class": "Jr.",
-          "history": [],
+          "history": [
+            {
+              "roles": [
+                {
+                  "role": "batting",
+                  "stats": {
+                    "2B": "5",
+                    "3B": "0",
+                    "AB": "100",
+                    "AVG": ".280",
+                    "BB": "13",
+                    "H": "28",
+                    "HR": "4",
+                    "OB%": ".405",
+                    "OPS": ".855",
+                    "R": "9",
+                    "RBI": "14",
+                    "SLG%": ".450",
+                    "SO": "35"
+                  }
+                },
+                {
+                  "role": "fielding",
+                  "stats": {
+                    "A": "0",
+                    "CSB": "0",
+                    "DP": "0",
+                    "E": "0",
+                    "FLD%": "1.000",
+                    "PB": "0",
+                    "PO": "1",
+                    "SBA": "0"
+                  }
+                }
+              ],
+              "season": 2025,
+              "source": "https://santaclarabroncos.com/sports/baseball/stats/2025",
+              "team": "scu"
+            },
+            {
+              "roles": [
+                {
+                  "role": "batting",
+                  "stats": {
+                    "2B": "8",
+                    "3B": "1",
+                    "AB": "76",
+                    "AVG": ".303",
+                    "BB": "8",
+                    "H": "23",
+                    "HR": "6",
+                    "OB%": ".393",
+                    "OPS": "1.064",
+                    "R": "12",
+                    "RBI": "23",
+                    "SLG%": ".671",
+                    "SO": "33"
+                  }
+                },
+                {
+                  "role": "fielding",
+                  "stats": {
+                    "A": "0",
+                    "CSB": "0",
+                    "DP": "0",
+                    "E": "1",
+                    "FLD%": ".929",
+                    "PB": "0",
+                    "PO": "13",
+                    "SBA": "0"
+                  }
+                }
+              ],
+              "season": 2026,
+              "source": "https://santaclarabroncos.com/sports/baseball/stats/2026",
+              "team": "scu"
+            }
+          ],
           "id": "eb9a1987cc8e1acad9defbfe",
           "jersey": "12",
           "name": "Tate Medicoff",
@@ -1283,7 +2171,43 @@
         },
         {
           "class": "So.",
-          "history": [],
+          "history": [
+            {
+              "roles": [
+                {
+                  "role": "pitching",
+                  "stats": {
+                    "B/AVG": ".300",
+                    "BB": "20",
+                    "ER": "23",
+                    "ERA": "7.22",
+                    "H": "33",
+                    "IP": "28.2",
+                    "R": "25",
+                    "SO": "23",
+                    "SV": "0",
+                    "WHIP": "1.85"
+                  }
+                },
+                {
+                  "role": "fielding",
+                  "stats": {
+                    "A": "5",
+                    "CSB": "3",
+                    "DP": "0",
+                    "E": "1",
+                    "FLD%": ".833",
+                    "PB": "0",
+                    "PO": "0",
+                    "SBA": "3"
+                  }
+                }
+              ],
+              "season": 2026,
+              "source": "https://santaclarabroncos.com/sports/baseball/stats/2026",
+              "team": "scu"
+            }
+          ],
           "id": "04c6093d69c2f5355f8e2d90",
           "jersey": "13",
           "name": "Jackson Cook",
@@ -1291,7 +2215,84 @@
         },
         {
           "class": "R-Sr.",
-          "history": [],
+          "history": [
+            {
+              "roles": [
+                {
+                  "role": "batting",
+                  "stats": {
+                    "2B": "7",
+                    "3B": "2",
+                    "AB": "139",
+                    "AVG": ".223",
+                    "BB": "17",
+                    "H": "31",
+                    "HR": "2",
+                    "OB%": ".345",
+                    "OPS": ".690",
+                    "R": "24",
+                    "RBI": "17",
+                    "SLG%": ".345",
+                    "SO": "39"
+                  }
+                },
+                {
+                  "role": "fielding",
+                  "stats": {
+                    "A": "1",
+                    "CSB": "0",
+                    "DP": "0",
+                    "E": "0",
+                    "FLD%": "1.000",
+                    "PB": "0",
+                    "PO": "70",
+                    "SBA": "0"
+                  }
+                }
+              ],
+              "season": 2025,
+              "source": "https://santaclarabroncos.com/sports/baseball/stats/2025",
+              "team": "scu"
+            },
+            {
+              "roles": [
+                {
+                  "role": "batting",
+                  "stats": {
+                    "2B": "14",
+                    "3B": "2",
+                    "AB": "167",
+                    "AVG": ".287",
+                    "BB": "19",
+                    "H": "48",
+                    "HR": "4",
+                    "OB%": ".392",
+                    "OPS": ".859",
+                    "R": "22",
+                    "RBI": "35",
+                    "SLG%": ".467",
+                    "SO": "35"
+                  }
+                },
+                {
+                  "role": "fielding",
+                  "stats": {
+                    "A": "1",
+                    "CSB": "0",
+                    "DP": "0",
+                    "E": "1",
+                    "FLD%": ".977",
+                    "PB": "0",
+                    "PO": "42",
+                    "SBA": "0"
+                  }
+                }
+              ],
+              "season": 2026,
+              "source": "https://santaclarabroncos.com/sports/baseball/stats/2026",
+              "team": "scu"
+            }
+          ],
           "id": "1aa9d400db7e1fae9fdc1c33",
           "jersey": "14",
           "name": "Max Ross",
@@ -1299,7 +2300,84 @@
         },
         {
           "class": "Sr.",
-          "history": [],
+          "history": [
+            {
+              "roles": [
+                {
+                  "role": "batting",
+                  "stats": {
+                    "2B": "3",
+                    "3B": "0",
+                    "AB": "48",
+                    "AVG": ".271",
+                    "BB": "4",
+                    "H": "13",
+                    "HR": "0",
+                    "OB%": ".379",
+                    "OPS": ".712",
+                    "R": "8",
+                    "RBI": "9",
+                    "SLG%": ".333",
+                    "SO": "10"
+                  }
+                },
+                {
+                  "role": "fielding",
+                  "stats": {
+                    "A": "4",
+                    "CSB": "1",
+                    "DP": "0",
+                    "E": "1",
+                    "FLD%": ".986",
+                    "PB": "0",
+                    "PO": "69",
+                    "SBA": "7"
+                  }
+                }
+              ],
+              "season": 2025,
+              "source": "https://santaclarabroncos.com/sports/baseball/stats/2025",
+              "team": "scu"
+            },
+            {
+              "roles": [
+                {
+                  "role": "batting",
+                  "stats": {
+                    "2B": "0",
+                    "3B": "0",
+                    "AB": "22",
+                    "AVG": ".136",
+                    "BB": "2",
+                    "H": "3",
+                    "HR": "0",
+                    "OB%": ".240",
+                    "OPS": ".376",
+                    "R": "1",
+                    "RBI": "1",
+                    "SLG%": ".136",
+                    "SO": "4"
+                  }
+                },
+                {
+                  "role": "fielding",
+                  "stats": {
+                    "A": "4",
+                    "CSB": "1",
+                    "DP": "3",
+                    "E": "1",
+                    "FLD%": ".986",
+                    "PB": "3",
+                    "PO": "69",
+                    "SBA": "8"
+                  }
+                }
+              ],
+              "season": 2026,
+              "source": "https://santaclarabroncos.com/sports/baseball/stats/2026",
+              "team": "scu"
+            }
+          ],
           "id": "f80b054dec00cda3f93d3b8b",
           "jersey": "15",
           "name": "Koen Carston",
@@ -1307,7 +2385,43 @@
         },
         {
           "class": "R-So.",
-          "history": [],
+          "history": [
+            {
+              "roles": [
+                {
+                  "role": "pitching",
+                  "stats": {
+                    "B/AVG": ".400",
+                    "BB": "1",
+                    "ER": "2",
+                    "ERA": "13.50",
+                    "H": "2",
+                    "IP": "1.1",
+                    "R": "2",
+                    "SO": "0",
+                    "SV": "0",
+                    "WHIP": "2.25"
+                  }
+                },
+                {
+                  "role": "fielding",
+                  "stats": {
+                    "A": "1",
+                    "CSB": "0",
+                    "DP": "0",
+                    "E": "0",
+                    "FLD%": "1.000",
+                    "PB": "0",
+                    "PO": "0",
+                    "SBA": "0"
+                  }
+                }
+              ],
+              "season": 2026,
+              "source": "https://santaclarabroncos.com/sports/baseball/stats/2026",
+              "team": "scu"
+            }
+          ],
           "id": "213bffe0df00583821726c26",
           "jersey": "16",
           "name": "Tate Gargasz",
@@ -1315,7 +2429,46 @@
         },
         {
           "class": "Sr.",
-          "history": [],
+          "history": [
+            {
+              "roles": [
+                {
+                  "role": "batting",
+                  "stats": {
+                    "2B": "16",
+                    "3B": "1",
+                    "AB": "195",
+                    "AVG": ".303",
+                    "BB": "12",
+                    "H": "59",
+                    "HR": "1",
+                    "OB%": ".350",
+                    "OPS": ".760",
+                    "R": "19",
+                    "RBI": "33",
+                    "SLG%": ".410",
+                    "SO": "41"
+                  }
+                },
+                {
+                  "role": "fielding",
+                  "stats": {
+                    "A": "18",
+                    "CSB": "0",
+                    "DP": "33",
+                    "E": "5",
+                    "FLD%": ".988",
+                    "PB": "0",
+                    "PO": "394",
+                    "SBA": "0"
+                  }
+                }
+              ],
+              "season": 2026,
+              "source": "https://santaclarabroncos.com/sports/baseball/stats/2026",
+              "team": "scu"
+            }
+          ],
           "id": "969d547bc0940d8f5497f362",
           "jersey": "17",
           "name": "Will Anderson",
@@ -1323,7 +2476,46 @@
         },
         {
           "class": "R-Jr.",
-          "history": [],
+          "history": [
+            {
+              "roles": [
+                {
+                  "role": "batting",
+                  "stats": {
+                    "2B": "0",
+                    "3B": "0",
+                    "AB": "24",
+                    "AVG": ".333",
+                    "BB": "3",
+                    "H": "8",
+                    "HR": "1",
+                    "OB%": ".407",
+                    "OPS": ".865",
+                    "R": "1",
+                    "RBI": "6",
+                    "SLG%": ".458",
+                    "SO": "9"
+                  }
+                },
+                {
+                  "role": "fielding",
+                  "stats": {
+                    "A": "0",
+                    "CSB": "0",
+                    "DP": "0",
+                    "E": "0",
+                    "FLD%": "1.000",
+                    "PB": "0",
+                    "PO": "4",
+                    "SBA": "0"
+                  }
+                }
+              ],
+              "season": 2026,
+              "source": "https://santaclarabroncos.com/sports/baseball/stats/2026",
+              "team": "scu"
+            }
+          ],
           "id": "2fbbb70ddbc3e20fbffd7a2e",
           "jersey": "18",
           "name": "Bryant Viskovich",
@@ -1355,7 +2547,46 @@
         },
         {
           "class": "So.",
-          "history": [],
+          "history": [
+            {
+              "roles": [
+                {
+                  "role": "batting",
+                  "stats": {
+                    "2B": "0",
+                    "3B": "0",
+                    "AB": "35",
+                    "AVG": ".171",
+                    "BB": "5",
+                    "H": "6",
+                    "HR": "0",
+                    "OB%": ".268",
+                    "OPS": ".439",
+                    "R": "3",
+                    "RBI": "2",
+                    "SLG%": ".171",
+                    "SO": "11"
+                  }
+                },
+                {
+                  "role": "fielding",
+                  "stats": {
+                    "A": "11",
+                    "CSB": "1",
+                    "DP": "0",
+                    "E": "1",
+                    "FLD%": ".992",
+                    "PB": "1",
+                    "PO": "107",
+                    "SBA": "10"
+                  }
+                }
+              ],
+              "season": 2026,
+              "source": "https://santaclarabroncos.com/sports/baseball/stats/2026",
+              "team": "scu"
+            }
+          ],
           "id": "98a1e404d8086d9d229dacd5",
           "jersey": "22",
           "name": "Mace Wheeler",
@@ -1363,7 +2594,43 @@
         },
         {
           "class": "So.",
-          "history": [],
+          "history": [
+            {
+              "roles": [
+                {
+                  "role": "pitching",
+                  "stats": {
+                    "B/AVG": ".067",
+                    "BB": "4",
+                    "ER": "4",
+                    "ERA": "3.86",
+                    "H": "2",
+                    "IP": "9.1",
+                    "R": "4",
+                    "SO": "9",
+                    "SV": "0",
+                    "WHIP": ".64"
+                  }
+                },
+                {
+                  "role": "fielding",
+                  "stats": {
+                    "A": "0",
+                    "CSB": "0",
+                    "DP": "0",
+                    "E": "0",
+                    "FLD%": ".000",
+                    "PB": "0",
+                    "PO": "0",
+                    "SBA": "2"
+                  }
+                }
+              ],
+              "season": 2026,
+              "source": "https://santaclarabroncos.com/sports/baseball/stats/2026",
+              "team": "scu"
+            }
+          ],
           "id": "cb90b2bd31a8d810ca7e8a3a",
           "jersey": "23",
           "name": "Chase Ruden",
@@ -1371,7 +2638,84 @@
         },
         {
           "class": "Jr.",
-          "history": [],
+          "history": [
+            {
+              "roles": [
+                {
+                  "role": "batting",
+                  "stats": {
+                    "2B": "10",
+                    "3B": "0",
+                    "AB": "110",
+                    "AVG": ".255",
+                    "BB": "13",
+                    "H": "28",
+                    "HR": "7",
+                    "OB%": ".366",
+                    "OPS": ".902",
+                    "R": "27",
+                    "RBI": "24",
+                    "SLG%": ".536",
+                    "SO": "38"
+                  }
+                },
+                {
+                  "role": "fielding",
+                  "stats": {
+                    "A": "0",
+                    "CSB": "0",
+                    "DP": "0",
+                    "E": "2",
+                    "FLD%": ".971",
+                    "PB": "0",
+                    "PO": "67",
+                    "SBA": "0"
+                  }
+                }
+              ],
+              "season": 2025,
+              "source": "https://santaclarabroncos.com/sports/baseball/stats/2025",
+              "team": "scu"
+            },
+            {
+              "roles": [
+                {
+                  "role": "batting",
+                  "stats": {
+                    "2B": "9",
+                    "3B": "1",
+                    "AB": "156",
+                    "AVG": ".295",
+                    "BB": "10",
+                    "H": "46",
+                    "HR": "3",
+                    "OB%": ".370",
+                    "OPS": ".793",
+                    "R": "24",
+                    "RBI": "27",
+                    "SLG%": ".423",
+                    "SO": "39"
+                  }
+                },
+                {
+                  "role": "fielding",
+                  "stats": {
+                    "A": "3",
+                    "CSB": "0",
+                    "DP": "0",
+                    "E": "0",
+                    "FLD%": "1.000",
+                    "PB": "0",
+                    "PO": "83",
+                    "SBA": "0"
+                  }
+                }
+              ],
+              "season": 2026,
+              "source": "https://santaclarabroncos.com/sports/baseball/stats/2026",
+              "team": "scu"
+            }
+          ],
           "id": "5d877d4dcc5d55f99d7b0772",
           "jersey": "24",
           "name": "Luke DeVine",
@@ -1395,7 +2739,84 @@
         },
         {
           "class": "Jr.",
-          "history": [],
+          "history": [
+            {
+              "roles": [
+                {
+                  "role": "batting",
+                  "stats": {
+                    "2B": "2",
+                    "3B": "0",
+                    "AB": "81",
+                    "AVG": ".198",
+                    "BB": "9",
+                    "H": "16",
+                    "HR": "2",
+                    "OB%": ".283",
+                    "OPS": ".579",
+                    "R": "17",
+                    "RBI": "8",
+                    "SLG%": ".296",
+                    "SO": "33"
+                  }
+                },
+                {
+                  "role": "fielding",
+                  "stats": {
+                    "A": "0",
+                    "CSB": "0",
+                    "DP": "0",
+                    "E": "1",
+                    "FLD%": ".984",
+                    "PB": "0",
+                    "PO": "61",
+                    "SBA": "0"
+                  }
+                }
+              ],
+              "season": 2025,
+              "source": "https://santaclarabroncos.com/sports/baseball/stats/2025",
+              "team": "scu"
+            },
+            {
+              "roles": [
+                {
+                  "role": "batting",
+                  "stats": {
+                    "2B": "6",
+                    "3B": "4",
+                    "AB": "132",
+                    "AVG": ".250",
+                    "BB": "11",
+                    "H": "33",
+                    "HR": "1",
+                    "OB%": ".320",
+                    "OPS": ".699",
+                    "R": "18",
+                    "RBI": "8",
+                    "SLG%": ".379",
+                    "SO": "44"
+                  }
+                },
+                {
+                  "role": "fielding",
+                  "stats": {
+                    "A": "1",
+                    "CSB": "0",
+                    "DP": "0",
+                    "E": "0",
+                    "FLD%": "1.000",
+                    "PB": "0",
+                    "PO": "81",
+                    "SBA": "0"
+                  }
+                }
+              ],
+              "season": 2026,
+              "source": "https://santaclarabroncos.com/sports/baseball/stats/2026",
+              "team": "scu"
+            }
+          ],
           "id": "d21e577768f75c4820f5c50a",
           "jersey": "27",
           "name": "Andrew Rayment",
@@ -1411,7 +2832,78 @@
         },
         {
           "class": "R-Jr.",
-          "history": [],
+          "history": [
+            {
+              "roles": [
+                {
+                  "role": "pitching",
+                  "stats": {
+                    "B/AVG": ".365",
+                    "BB": "17",
+                    "ER": "25",
+                    "ERA": "11.84",
+                    "H": "31",
+                    "IP": "19.0",
+                    "R": "28",
+                    "SO": "11",
+                    "SV": "0",
+                    "WHIP": "2.53"
+                  }
+                },
+                {
+                  "role": "fielding",
+                  "stats": {
+                    "A": "5",
+                    "CSB": "2",
+                    "DP": "0",
+                    "E": "0",
+                    "FLD%": "1.000",
+                    "PB": "0",
+                    "PO": "0",
+                    "SBA": "1"
+                  }
+                }
+              ],
+              "season": 2025,
+              "source": "https://santaclarabroncos.com/sports/baseball/stats/2025",
+              "team": "scu"
+            },
+            {
+              "roles": [
+                {
+                  "role": "pitching",
+                  "stats": {
+                    "B/AVG": ".248",
+                    "BB": "18",
+                    "ER": "15",
+                    "ERA": "3.86",
+                    "H": "34",
+                    "IP": "35.0",
+                    "R": "15",
+                    "SO": "27",
+                    "SV": "1",
+                    "WHIP": "1.49"
+                  }
+                },
+                {
+                  "role": "fielding",
+                  "stats": {
+                    "A": "6",
+                    "CSB": "0",
+                    "DP": "1",
+                    "E": "0",
+                    "FLD%": "1.000",
+                    "PB": "0",
+                    "PO": "0",
+                    "SBA": "2"
+                  }
+                }
+              ],
+              "season": 2026,
+              "source": "https://santaclarabroncos.com/sports/baseball/stats/2026",
+              "team": "scu"
+            }
+          ],
           "id": "a994a00f4e959bea8a2a25c5",
           "jersey": "29",
           "name": "Tyler Alleman",
@@ -1419,7 +2911,78 @@
         },
         {
           "class": "Jr.",
-          "history": [],
+          "history": [
+            {
+              "roles": [
+                {
+                  "role": "pitching",
+                  "stats": {
+                    "B/AVG": ".262",
+                    "BB": "13",
+                    "ER": "14",
+                    "ERA": "4.85",
+                    "H": "27",
+                    "IP": "26.0",
+                    "R": "15",
+                    "SO": "15",
+                    "SV": "1",
+                    "WHIP": "1.54"
+                  }
+                },
+                {
+                  "role": "fielding",
+                  "stats": {
+                    "A": "1",
+                    "CSB": "0",
+                    "DP": "0",
+                    "E": "0",
+                    "FLD%": "1.000",
+                    "PB": "0",
+                    "PO": "0",
+                    "SBA": "1"
+                  }
+                }
+              ],
+              "season": 2025,
+              "source": "https://santaclarabroncos.com/sports/baseball/stats/2025",
+              "team": "scu"
+            },
+            {
+              "roles": [
+                {
+                  "role": "pitching",
+                  "stats": {
+                    "B/AVG": ".419",
+                    "BB": "8",
+                    "ER": "23",
+                    "ERA": "12.67",
+                    "H": "31",
+                    "IP": "16.1",
+                    "R": "25",
+                    "SO": "11",
+                    "SV": "0",
+                    "WHIP": "2.39"
+                  }
+                },
+                {
+                  "role": "fielding",
+                  "stats": {
+                    "A": "1",
+                    "CSB": "0",
+                    "DP": "0",
+                    "E": "0",
+                    "FLD%": "1.000",
+                    "PB": "0",
+                    "PO": "1",
+                    "SBA": "2"
+                  }
+                }
+              ],
+              "season": 2026,
+              "source": "https://santaclarabroncos.com/sports/baseball/stats/2026",
+              "team": "scu"
+            }
+          ],
           "id": "4f9d66d56fa559a59e0560f7",
           "jersey": "31",
           "name": "Andrew Habermann",
@@ -1435,7 +2998,43 @@
         },
         {
           "class": "R-Sr.",
-          "history": [],
+          "history": [
+            {
+              "roles": [
+                {
+                  "role": "pitching",
+                  "stats": {
+                    "B/AVG": ".158",
+                    "BB": "11",
+                    "ER": "6",
+                    "ERA": "10.80",
+                    "H": "3",
+                    "IP": "5.0",
+                    "R": "8",
+                    "SO": "5",
+                    "SV": "0",
+                    "WHIP": "2.80"
+                  }
+                },
+                {
+                  "role": "fielding",
+                  "stats": {
+                    "A": "0",
+                    "CSB": "0",
+                    "DP": "0",
+                    "E": "0",
+                    "FLD%": ".000",
+                    "PB": "0",
+                    "PO": "0",
+                    "SBA": "2"
+                  }
+                }
+              ],
+              "season": 2026,
+              "source": "https://santaclarabroncos.com/sports/baseball/stats/2026",
+              "team": "scu"
+            }
+          ],
           "id": "4e23bbe403b3c90cf32844d7",
           "jersey": "33",
           "name": "Robert Aivazian",
@@ -1443,7 +3042,78 @@
         },
         {
           "class": "Jr.",
-          "history": [],
+          "history": [
+            {
+              "roles": [
+                {
+                  "role": "pitching",
+                  "stats": {
+                    "B/AVG": ".365",
+                    "BB": "3",
+                    "ER": "5",
+                    "ERA": "3.75",
+                    "H": "19",
+                    "IP": "12.0",
+                    "R": "6",
+                    "SO": "5",
+                    "SV": "0",
+                    "WHIP": "1.83"
+                  }
+                },
+                {
+                  "role": "fielding",
+                  "stats": {
+                    "A": "3",
+                    "CSB": "0",
+                    "DP": "0",
+                    "E": "0",
+                    "FLD%": "1.000",
+                    "PB": "0",
+                    "PO": "0",
+                    "SBA": "1"
+                  }
+                }
+              ],
+              "season": 2025,
+              "source": "https://santaclarabroncos.com/sports/baseball/stats/2025",
+              "team": "scu"
+            },
+            {
+              "roles": [
+                {
+                  "role": "pitching",
+                  "stats": {
+                    "B/AVG": ".253",
+                    "BB": "6",
+                    "ER": "10",
+                    "ERA": "4.66",
+                    "H": "19",
+                    "IP": "19.1",
+                    "R": "13",
+                    "SO": "13",
+                    "SV": "0",
+                    "WHIP": "1.29"
+                  }
+                },
+                {
+                  "role": "fielding",
+                  "stats": {
+                    "A": "4",
+                    "CSB": "0",
+                    "DP": "1",
+                    "E": "0",
+                    "FLD%": "1.000",
+                    "PB": "0",
+                    "PO": "1",
+                    "SBA": "1"
+                  }
+                }
+              ],
+              "season": 2026,
+              "source": "https://santaclarabroncos.com/sports/baseball/stats/2026",
+              "team": "scu"
+            }
+          ],
           "id": "9b91f0de28d8ba666071e845",
           "jersey": "34",
           "name": "Vincent Braga",
@@ -1451,7 +3121,78 @@
         },
         {
           "class": "Sr.",
-          "history": [],
+          "history": [
+            {
+              "roles": [
+                {
+                  "role": "pitching",
+                  "stats": {
+                    "B/AVG": ".316",
+                    "BB": "10",
+                    "ER": "18",
+                    "ERA": "7.25",
+                    "H": "30",
+                    "IP": "22.1",
+                    "R": "20",
+                    "SO": "18",
+                    "SV": "1",
+                    "WHIP": "1.79"
+                  }
+                },
+                {
+                  "role": "fielding",
+                  "stats": {
+                    "A": "1",
+                    "CSB": "2",
+                    "DP": "0",
+                    "E": "0",
+                    "FLD%": "1.000",
+                    "PB": "0",
+                    "PO": "0",
+                    "SBA": "0"
+                  }
+                }
+              ],
+              "season": 2025,
+              "source": "https://santaclarabroncos.com/sports/baseball/stats/2025",
+              "team": "scu"
+            },
+            {
+              "roles": [
+                {
+                  "role": "pitching",
+                  "stats": {
+                    "B/AVG": ".223",
+                    "BB": "22",
+                    "ER": "28",
+                    "ERA": "3.84",
+                    "H": "55",
+                    "IP": "65.2",
+                    "R": "33",
+                    "SO": "59",
+                    "SV": "0",
+                    "WHIP": "1.17"
+                  }
+                },
+                {
+                  "role": "fielding",
+                  "stats": {
+                    "A": "6",
+                    "CSB": "0",
+                    "DP": "0",
+                    "E": "1",
+                    "FLD%": ".923",
+                    "PB": "0",
+                    "PO": "6",
+                    "SBA": "4"
+                  }
+                }
+              ],
+              "season": 2026,
+              "source": "https://santaclarabroncos.com/sports/baseball/stats/2026",
+              "team": "scu"
+            }
+          ],
           "id": "ed74c28ea3a3894004a18173",
           "jersey": "36",
           "name": "Jace Gillmore",
@@ -1459,7 +3200,43 @@
         },
         {
           "class": "Gr.",
-          "history": [],
+          "history": [
+            {
+              "roles": [
+                {
+                  "role": "pitching",
+                  "stats": {
+                    "B/AVG": ".217",
+                    "BB": "44",
+                    "ER": "23",
+                    "ERA": "2.72",
+                    "H": "60",
+                    "IP": "76.0",
+                    "R": "24",
+                    "SO": "72",
+                    "SV": "0",
+                    "WHIP": "1.37"
+                  }
+                },
+                {
+                  "role": "fielding",
+                  "stats": {
+                    "A": "18",
+                    "CSB": "2",
+                    "DP": "0",
+                    "E": "1",
+                    "FLD%": ".955",
+                    "PB": "0",
+                    "PO": "3",
+                    "SBA": "8"
+                  }
+                }
+              ],
+              "season": 2026,
+              "source": "https://pacifictigers.com/sports/baseball/stats/2026",
+              "team": "pac"
+            }
+          ],
           "id": "a114164669907a4e56717679",
           "jersey": "37",
           "name": "Garret Plata",
@@ -1467,7 +3244,43 @@
         },
         {
           "class": "So.",
-          "history": [],
+          "history": [
+            {
+              "roles": [
+                {
+                  "role": "pitching",
+                  "stats": {
+                    "B/AVG": ".231",
+                    "BB": "15",
+                    "ER": "12",
+                    "ERA": "4.56",
+                    "H": "21",
+                    "IP": "23.2",
+                    "R": "13",
+                    "SO": "24",
+                    "SV": "0",
+                    "WHIP": "1.52"
+                  }
+                },
+                {
+                  "role": "fielding",
+                  "stats": {
+                    "A": "0",
+                    "CSB": "1",
+                    "DP": "0",
+                    "E": "0",
+                    "FLD%": ".000",
+                    "PB": "0",
+                    "PO": "0",
+                    "SBA": "2"
+                  }
+                }
+              ],
+              "season": 2026,
+              "source": "https://santaclarabroncos.com/sports/baseball/stats/2026",
+              "team": "scu"
+            }
+          ],
           "id": "f1da64375076454dfcc18e06",
           "jersey": "38",
           "name": "Nick Chow",
@@ -1491,7 +3304,61 @@
         },
         {
           "class": "So.",
-          "history": [],
+          "history": [
+            {
+              "roles": [
+                {
+                  "role": "batting",
+                  "stats": {
+                    "2B": "0",
+                    "3B": "0",
+                    "AB": "4",
+                    "AVG": ".000",
+                    "BB": "0",
+                    "H": "0",
+                    "HR": "0",
+                    "OB%": ".000",
+                    "OPS": ".000",
+                    "R": "0",
+                    "RBI": "0",
+                    "SLG%": ".000",
+                    "SO": "3"
+                  }
+                },
+                {
+                  "role": "pitching",
+                  "stats": {
+                    "B/AVG": ".196",
+                    "BB": "13",
+                    "ER": "1",
+                    "ERA": "0.57",
+                    "H": "11",
+                    "IP": "15.2",
+                    "R": "6",
+                    "SO": "11",
+                    "SV": "0",
+                    "WHIP": "1.53"
+                  }
+                },
+                {
+                  "role": "fielding",
+                  "stats": {
+                    "A": "0",
+                    "CSB": "0",
+                    "DP": "0",
+                    "E": "2",
+                    "FLD%": ".333",
+                    "PB": "0",
+                    "PO": "1",
+                    "SBA": "2"
+                  }
+                }
+              ],
+              "season": 2026,
+              "source": "https://santaclarabroncos.com/sports/baseball/stats/2026",
+              "team": "scu"
+            }
+          ],
           "id": "47925ea75f99c7a4bfadfa2f",
           "jersey": "41",
           "name": "Trevor Banning",
@@ -1499,7 +3366,78 @@
         },
         {
           "class": "Jr.",
-          "history": [],
+          "history": [
+            {
+              "roles": [
+                {
+                  "role": "pitching",
+                  "stats": {
+                    "B/AVG": ".343",
+                    "BB": "9",
+                    "ER": "18",
+                    "ERA": "6.07",
+                    "H": "37",
+                    "IP": "26.2",
+                    "R": "18",
+                    "SO": "26",
+                    "SV": "0",
+                    "WHIP": "1.73"
+                  }
+                },
+                {
+                  "role": "fielding",
+                  "stats": {
+                    "A": "7",
+                    "CSB": "2",
+                    "DP": "0",
+                    "E": "0",
+                    "FLD%": "1.000",
+                    "PB": "0",
+                    "PO": "0",
+                    "SBA": "1"
+                  }
+                }
+              ],
+              "season": 2025,
+              "source": "https://santaclarabroncos.com/sports/baseball/stats/2025",
+              "team": "scu"
+            },
+            {
+              "roles": [
+                {
+                  "role": "pitching",
+                  "stats": {
+                    "B/AVG": ".265",
+                    "BB": "20",
+                    "ER": "21",
+                    "ERA": "4.36",
+                    "H": "43",
+                    "IP": "43.1",
+                    "R": "22",
+                    "SO": "43",
+                    "SV": "4",
+                    "WHIP": "1.45"
+                  }
+                },
+                {
+                  "role": "fielding",
+                  "stats": {
+                    "A": "8",
+                    "CSB": "0",
+                    "DP": "0",
+                    "E": "0",
+                    "FLD%": "1.000",
+                    "PB": "0",
+                    "PO": "2",
+                    "SBA": "1"
+                  }
+                }
+              ],
+              "season": 2026,
+              "source": "https://santaclarabroncos.com/sports/baseball/stats/2026",
+              "team": "scu"
+            }
+          ],
           "id": "218488796314b1f87685696d",
           "jersey": "43",
           "name": "RJ Meyn",
@@ -1507,7 +3445,78 @@
         },
         {
           "class": "Sr.",
-          "history": [],
+          "history": [
+            {
+              "roles": [
+                {
+                  "role": "pitching",
+                  "stats": {
+                    "B/AVG": ".392",
+                    "BB": "6",
+                    "ER": "13",
+                    "ERA": "10.32",
+                    "H": "20",
+                    "IP": "11.1",
+                    "R": "13",
+                    "SO": "7",
+                    "SV": "1",
+                    "WHIP": "2.29"
+                  }
+                },
+                {
+                  "role": "fielding",
+                  "stats": {
+                    "A": "2",
+                    "CSB": "1",
+                    "DP": "0",
+                    "E": "0",
+                    "FLD%": "1.000",
+                    "PB": "0",
+                    "PO": "0",
+                    "SBA": "2"
+                  }
+                }
+              ],
+              "season": 2025,
+              "source": "https://santaclarabroncos.com/sports/baseball/stats/2025",
+              "team": "scu"
+            },
+            {
+              "roles": [
+                {
+                  "role": "pitching",
+                  "stats": {
+                    "B/AVG": ".273",
+                    "BB": "6",
+                    "ER": "11",
+                    "ERA": "6.75",
+                    "H": "15",
+                    "IP": "14.2",
+                    "R": "11",
+                    "SO": "10",
+                    "SV": "0",
+                    "WHIP": "1.43"
+                  }
+                },
+                {
+                  "role": "fielding",
+                  "stats": {
+                    "A": "2",
+                    "CSB": "1",
+                    "DP": "0",
+                    "E": "0",
+                    "FLD%": "1.000",
+                    "PB": "0",
+                    "PO": "1",
+                    "SBA": "3"
+                  }
+                }
+              ],
+              "season": 2026,
+              "source": "https://santaclarabroncos.com/sports/baseball/stats/2026",
+              "team": "scu"
+            }
+          ],
           "id": "22b5b960a0d0f8df4d85c403",
           "jersey": "44",
           "name": "Jack Lazark",
@@ -1555,7 +3564,46 @@
         },
         {
           "class": "So.",
-          "history": [],
+          "history": [
+            {
+              "roles": [
+                {
+                  "role": "batting",
+                  "stats": {
+                    "2B": "1",
+                    "3B": "1",
+                    "AB": "106",
+                    "AVG": ".217",
+                    "BB": "12",
+                    "H": "23",
+                    "HR": "4",
+                    "OB%": ".306",
+                    "OPS": ".664",
+                    "R": "16",
+                    "RBI": "14",
+                    "SLG%": ".358",
+                    "SO": "40"
+                  }
+                },
+                {
+                  "role": "fielding",
+                  "stats": {
+                    "A": "49",
+                    "CSB": "0",
+                    "DP": "4",
+                    "E": "2",
+                    "FLD%": ".971",
+                    "PB": "0",
+                    "PO": "17",
+                    "SBA": "0"
+                  }
+                }
+              ],
+              "season": 2026,
+              "source": "https://santaclarabroncos.com/sports/baseball/stats/2026",
+              "team": "scu"
+            }
+          ],
           "id": "4d13a5815fcd29e612b7fb52",
           "jersey": "52",
           "name": "Waylon Walsh",
@@ -1563,7 +3611,46 @@
         },
         {
           "class": "Sr.",
-          "history": [],
+          "history": [
+            {
+              "roles": [
+                {
+                  "role": "batting",
+                  "stats": {
+                    "2B": "4",
+                    "3B": "1",
+                    "AB": "96",
+                    "AVG": ".146",
+                    "BB": "6",
+                    "H": "14",
+                    "HR": "2",
+                    "OB%": ".226",
+                    "OPS": ".497",
+                    "R": "13",
+                    "RBI": "8",
+                    "SLG%": ".271",
+                    "SO": "40"
+                  }
+                },
+                {
+                  "role": "fielding",
+                  "stats": {
+                    "A": "47",
+                    "CSB": "0",
+                    "DP": "7",
+                    "E": "1",
+                    "FLD%": ".985",
+                    "PB": "0",
+                    "PO": "19",
+                    "SBA": "0"
+                  }
+                }
+              ],
+              "season": 2026,
+              "source": "https://santaclarabroncos.com/sports/baseball/stats/2026",
+              "team": "scu"
+            }
+          ],
           "id": "9c2b75a0a8271fe149d0f49e",
           "jersey": "54",
           "name": "Camden Sos",
@@ -2020,6 +4107,8 @@
                     "AB": "13",
                     "AVG": ".308",
                     "BB": "0",
+                    "GP": "8",
+                    "GS": "2",
                     "H": "4",
                     "HR": "0",
                     "OB%": ".308",
@@ -2028,6 +4117,39 @@
                     "RBI": "2",
                     "SLG%": ".308",
                     "SO": "5"
+                  }
+                },
+                {
+                  "role": "pitching",
+                  "stats": {
+                    "APP": "1",
+                    "B/AVG": ".500",
+                    "BB": "2",
+                    "ER": "2",
+                    "ERA": "27.00",
+                    "GS": "0",
+                    "H": "2",
+                    "IP": "0.2",
+                    "L": "0",
+                    "R": "2",
+                    "SO": "0",
+                    "SV": "0",
+                    "W": "0",
+                    "WHIP": "6.00"
+                  }
+                },
+                {
+                  "role": "fielding",
+                  "stats": {
+                    "A": "0",
+                    "CSB": "0",
+                    "DP": "0",
+                    "E": "0",
+                    "FLD%": "1.000",
+                    "PB": "0",
+                    "PO": "1",
+                    "SBA": "0",
+                    "TC": "1"
                   }
                 }
               ],
@@ -2054,6 +4176,8 @@
                     "AB": "183",
                     "AVG": ".301",
                     "BB": "14",
+                    "GP": "51",
+                    "GS": "49",
                     "H": "55",
                     "HR": "2",
                     "OB%": ".360",
@@ -2062,6 +4186,20 @@
                     "RBI": "13",
                     "SLG%": ".393",
                     "SO": "19"
+                  }
+                },
+                {
+                  "role": "fielding",
+                  "stats": {
+                    "A": "130",
+                    "CSB": "0",
+                    "DP": "38",
+                    "E": "0",
+                    "FLD%": "1.000",
+                    "PB": "0",
+                    "PO": "103",
+                    "SBA": "0",
+                    "TC": "233"
                   }
                 }
               ],
@@ -2088,6 +4226,8 @@
                     "AB": "24",
                     "AVG": ".208",
                     "BB": "2",
+                    "GP": "19",
+                    "GS": "7",
                     "H": "5",
                     "HR": "0",
                     "OB%": ".269",
@@ -2096,6 +4236,20 @@
                     "RBI": "2",
                     "SLG%": ".208",
                     "SO": "8"
+                  }
+                },
+                {
+                  "role": "fielding",
+                  "stats": {
+                    "A": "19",
+                    "CSB": "0",
+                    "DP": "8",
+                    "E": "2",
+                    "FLD%": ".944",
+                    "PB": "0",
+                    "PO": "15",
+                    "SBA": "0",
+                    "TC": "36"
                   }
                 }
               ],
@@ -2147,6 +4301,8 @@
                     "AB": "88",
                     "AVG": ".205",
                     "BB": "7",
+                    "GP": "43",
+                    "GS": "29",
                     "H": "18",
                     "HR": "0",
                     "OB%": ".273",
@@ -2155,6 +4311,20 @@
                     "RBI": "10",
                     "SLG%": ".239",
                     "SO": "20"
+                  }
+                },
+                {
+                  "role": "fielding",
+                  "stats": {
+                    "A": "1",
+                    "CSB": "0",
+                    "DP": "0",
+                    "E": "0",
+                    "FLD%": "1.000",
+                    "PB": "0",
+                    "PO": "75",
+                    "SBA": "0",
+                    "TC": "76"
                   }
                 }
               ],
@@ -2214,6 +4384,8 @@
                     "AB": "97",
                     "AVG": ".196",
                     "BB": "14",
+                    "GP": "38",
+                    "GS": "25",
                     "H": "19",
                     "HR": "4",
                     "OB%": ".322",
@@ -2222,6 +4394,20 @@
                     "RBI": "12",
                     "SLG%": ".330",
                     "SO": "15"
+                  }
+                },
+                {
+                  "role": "fielding",
+                  "stats": {
+                    "A": "28",
+                    "CSB": "0",
+                    "DP": "18",
+                    "E": "3",
+                    "FLD%": ".982",
+                    "PB": "0",
+                    "PO": "137",
+                    "SBA": "0",
+                    "TC": "168"
                   }
                 }
               ],
@@ -2248,6 +4434,8 @@
                     "AB": "9",
                     "AVG": ".111",
                     "BB": "1",
+                    "GP": "7",
+                    "GS": "1",
                     "H": "1",
                     "HR": "0",
                     "OB%": ".200",
@@ -2256,6 +4444,20 @@
                     "RBI": "0",
                     "SLG%": ".111",
                     "SO": "5"
+                  }
+                },
+                {
+                  "role": "fielding",
+                  "stats": {
+                    "A": "6",
+                    "CSB": "0",
+                    "DP": "1",
+                    "E": "0",
+                    "FLD%": "1.000",
+                    "PB": "0",
+                    "PO": "3",
+                    "SBA": "0",
+                    "TC": "9"
                   }
                 }
               ],
@@ -2306,6 +4508,8 @@
                     "AB": "187",
                     "AVG": ".283",
                     "BB": "7",
+                    "GP": "50",
+                    "GS": "47",
                     "H": "53",
                     "HR": "2",
                     "OB%": ".328",
@@ -2314,6 +4518,20 @@
                     "RBI": "26",
                     "SLG%": ".353",
                     "SO": "37"
+                  }
+                },
+                {
+                  "role": "fielding",
+                  "stats": {
+                    "A": "20",
+                    "CSB": "0",
+                    "DP": "37",
+                    "E": "5",
+                    "FLD%": ".985",
+                    "PB": "0",
+                    "PO": "299",
+                    "SBA": "0",
+                    "TC": "324"
                   }
                 }
               ],
@@ -2340,6 +4558,8 @@
                     "AB": "43",
                     "AVG": ".186",
                     "BB": "9",
+                    "GP": "20",
+                    "GS": "15",
                     "H": "8",
                     "HR": "0",
                     "OB%": ".327",
@@ -2348,6 +4568,20 @@
                     "RBI": "2",
                     "SLG%": ".256",
                     "SO": "15"
+                  }
+                },
+                {
+                  "role": "fielding",
+                  "stats": {
+                    "A": "5",
+                    "CSB": "1",
+                    "DP": "0",
+                    "E": "5",
+                    "FLD%": ".931",
+                    "PB": "1",
+                    "PO": "62",
+                    "SBA": "9",
+                    "TC": "72"
                   }
                 }
               ],
@@ -2374,6 +4608,8 @@
                     "AB": "87",
                     "AVG": ".241",
                     "BB": "8",
+                    "GP": "35",
+                    "GS": "23",
                     "H": "21",
                     "HR": "0",
                     "OB%": ".309",
@@ -2382,6 +4618,20 @@
                     "RBI": "9",
                     "SLG%": ".310",
                     "SO": "22"
+                  }
+                },
+                {
+                  "role": "fielding",
+                  "stats": {
+                    "A": "4",
+                    "CSB": "2",
+                    "DP": "0",
+                    "E": "2",
+                    "FLD%": ".969",
+                    "PB": "0",
+                    "PO": "59",
+                    "SBA": "1",
+                    "TC": "65"
                   }
                 }
               ],
@@ -2437,7 +4687,34 @@
         },
         {
           "class": "Sr.",
-          "history": [],
+          "history": [
+            {
+              "roles": [
+                {
+                  "role": "pitching",
+                  "stats": {
+                    "APP": "2",
+                    "B/AVG": ".500",
+                    "BB": "0",
+                    "ER": "1",
+                    "ERA": "13.50",
+                    "GS": "0",
+                    "H": "2",
+                    "IP": "0.2",
+                    "L": "1",
+                    "R": "1",
+                    "SO": "0",
+                    "SV": "0",
+                    "W": "0",
+                    "WHIP": "3.00"
+                  }
+                }
+              ],
+              "season": 2026,
+              "source": "https://pepperdinewaves.com/sports/baseball/stats/2026",
+              "team": "pep"
+            }
+          ],
           "id": "958d00f256c93846593807cf",
           "jersey": "19",
           "name": "Matt Queen",
@@ -2456,6 +4733,8 @@
                     "AB": "178",
                     "AVG": ".281",
                     "BB": "13",
+                    "GP": "50",
+                    "GS": "45",
                     "H": "50",
                     "HR": "10",
                     "OB%": ".342",
@@ -2464,6 +4743,39 @@
                     "RBI": "33",
                     "SLG%": ".494",
                     "SO": "54"
+                  }
+                },
+                {
+                  "role": "pitching",
+                  "stats": {
+                    "APP": "4",
+                    "B/AVG": ".429",
+                    "BB": "2",
+                    "ER": "9",
+                    "ERA": "14.29",
+                    "GS": "1",
+                    "H": "12",
+                    "IP": "5.2",
+                    "L": "1",
+                    "R": "9",
+                    "SO": "8",
+                    "SV": "0",
+                    "W": "0",
+                    "WHIP": "2.47"
+                  }
+                },
+                {
+                  "role": "fielding",
+                  "stats": {
+                    "A": "9",
+                    "CSB": "0",
+                    "DP": "0",
+                    "E": "3",
+                    "FLD%": ".800",
+                    "PB": "0",
+                    "PO": "3",
+                    "SBA": "0",
+                    "TC": "15"
                   }
                 }
               ],
@@ -2490,6 +4802,8 @@
                     "AB": "1",
                     "AVG": ".000",
                     "BB": "1",
+                    "GP": "16",
+                    "GS": "2",
                     "H": "0",
                     "HR": "0",
                     "OB%": ".500",
@@ -2498,6 +4812,39 @@
                     "RBI": "0",
                     "SLG%": ".000",
                     "SO": "0"
+                  }
+                },
+                {
+                  "role": "pitching",
+                  "stats": {
+                    "APP": "20",
+                    "B/AVG": ".293",
+                    "BB": "21",
+                    "ER": "25",
+                    "ERA": "5.92",
+                    "GS": "4",
+                    "H": "46",
+                    "IP": "38.0",
+                    "L": "6",
+                    "R": "36",
+                    "SO": "33",
+                    "SV": "1",
+                    "W": "2",
+                    "WHIP": "1.76"
+                  }
+                },
+                {
+                  "role": "fielding",
+                  "stats": {
+                    "A": "8",
+                    "CSB": "1",
+                    "DP": "0",
+                    "E": "0",
+                    "FLD%": "1.000",
+                    "PB": "0",
+                    "PO": "4",
+                    "SBA": "1",
+                    "TC": "12"
                   }
                 }
               ],
@@ -2513,7 +4860,48 @@
         },
         {
           "class": "Gr.",
-          "history": [],
+          "history": [
+            {
+              "roles": [
+                {
+                  "role": "pitching",
+                  "stats": {
+                    "APP": "15",
+                    "B/AVG": ".292",
+                    "BB": "25",
+                    "ER": "29",
+                    "ERA": "3.86",
+                    "GS": "14",
+                    "H": "76",
+                    "IP": "67.2",
+                    "L": "6",
+                    "R": "35",
+                    "SO": "30",
+                    "SV": "0",
+                    "W": "3",
+                    "WHIP": "1.49"
+                  }
+                },
+                {
+                  "role": "fielding",
+                  "stats": {
+                    "A": "15",
+                    "CSB": "1",
+                    "DP": "1",
+                    "E": "2",
+                    "FLD%": ".889",
+                    "PB": "0",
+                    "PO": "1",
+                    "SBA": "4",
+                    "TC": "18"
+                  }
+                }
+              ],
+              "season": 2026,
+              "source": "https://pepperdinewaves.com/sports/baseball/stats/2026",
+              "team": "pep"
+            }
+          ],
           "id": "66f5b8cf3f473dafb7f0a29f",
           "jersey": "22",
           "name": "Collin Valentine",
@@ -2521,7 +4909,48 @@
         },
         {
           "class": "So.",
-          "history": [],
+          "history": [
+            {
+              "roles": [
+                {
+                  "role": "pitching",
+                  "stats": {
+                    "APP": "18",
+                    "B/AVG": ".321",
+                    "BB": "9",
+                    "ER": "19",
+                    "ERA": "8.41",
+                    "GS": "1",
+                    "H": "26",
+                    "IP": "20.1",
+                    "L": "0",
+                    "R": "20",
+                    "SO": "13",
+                    "SV": "0",
+                    "W": "0",
+                    "WHIP": "1.72"
+                  }
+                },
+                {
+                  "role": "fielding",
+                  "stats": {
+                    "A": "4",
+                    "CSB": "0",
+                    "DP": "0",
+                    "E": "0",
+                    "FLD%": "1.000",
+                    "PB": "0",
+                    "PO": "1",
+                    "SBA": "1",
+                    "TC": "5"
+                  }
+                }
+              ],
+              "season": 2026,
+              "source": "https://pepperdinewaves.com/sports/baseball/stats/2026",
+              "team": "pep"
+            }
+          ],
           "id": "1b259a3830765eb194f97f30",
           "jersey": "23",
           "name": "Arnold Wu",
@@ -2589,6 +5018,8 @@
                     "AB": "128",
                     "AVG": ".258",
                     "BB": "8",
+                    "GP": "42",
+                    "GS": "34",
                     "H": "33",
                     "HR": "2",
                     "OB%": ".322",
@@ -2597,6 +5028,20 @@
                     "RBI": "18",
                     "SLG%": ".359",
                     "SO": "34"
+                  }
+                },
+                {
+                  "role": "fielding",
+                  "stats": {
+                    "A": "2",
+                    "CSB": "0",
+                    "DP": "0",
+                    "E": "2",
+                    "FLD%": ".957",
+                    "PB": "0",
+                    "PO": "43",
+                    "SBA": "0",
+                    "TC": "47"
                   }
                 }
               ],
@@ -2636,7 +5081,48 @@
         },
         {
           "class": "So.",
-          "history": [],
+          "history": [
+            {
+              "roles": [
+                {
+                  "role": "pitching",
+                  "stats": {
+                    "APP": "15",
+                    "B/AVG": ".348",
+                    "BB": "18",
+                    "ER": "16",
+                    "ERA": "9.00",
+                    "GS": "4",
+                    "H": "23",
+                    "IP": "16.0",
+                    "L": "1",
+                    "R": "16",
+                    "SO": "10",
+                    "SV": "0",
+                    "W": "0",
+                    "WHIP": "2.56"
+                  }
+                },
+                {
+                  "role": "fielding",
+                  "stats": {
+                    "A": "0",
+                    "CSB": "0",
+                    "DP": "0",
+                    "E": "1",
+                    "FLD%": ".500",
+                    "PB": "0",
+                    "PO": "1",
+                    "SBA": "3",
+                    "TC": "2"
+                  }
+                }
+              ],
+              "season": 2026,
+              "source": "https://pepperdinewaves.com/sports/baseball/stats/2026",
+              "team": "pep"
+            }
+          ],
           "id": "a1a87d9f4d075b13d296c2d2",
           "jersey": "32",
           "name": "Pierson Howe",
@@ -2644,7 +5130,48 @@
         },
         {
           "class": "Jr.",
-          "history": [],
+          "history": [
+            {
+              "roles": [
+                {
+                  "role": "pitching",
+                  "stats": {
+                    "APP": "15",
+                    "B/AVG": ".236",
+                    "BB": "29",
+                    "ER": "26",
+                    "ERA": "3.11",
+                    "GS": "12",
+                    "H": "67",
+                    "IP": "75.1",
+                    "L": "4",
+                    "R": "32",
+                    "SO": "67",
+                    "SV": "0",
+                    "W": "5",
+                    "WHIP": "1.27"
+                  }
+                },
+                {
+                  "role": "fielding",
+                  "stats": {
+                    "A": "11",
+                    "CSB": "2",
+                    "DP": "0",
+                    "E": "2",
+                    "FLD%": ".875",
+                    "PB": "0",
+                    "PO": "3",
+                    "SBA": "5",
+                    "TC": "16"
+                  }
+                }
+              ],
+              "season": 2026,
+              "source": "https://pepperdinewaves.com/sports/baseball/stats/2026",
+              "team": "pep"
+            }
+          ],
           "id": "ff281b940d2ec60fb5b7b25a",
           "jersey": "33",
           "name": "Casey Euper",
@@ -2652,7 +5179,48 @@
         },
         {
           "class": "Jr.",
-          "history": [],
+          "history": [
+            {
+              "roles": [
+                {
+                  "role": "pitching",
+                  "stats": {
+                    "APP": "12",
+                    "B/AVG": ".310",
+                    "BB": "11",
+                    "ER": "16",
+                    "ERA": "15.43",
+                    "GS": "0",
+                    "H": "13",
+                    "IP": "9.1",
+                    "L": "2",
+                    "R": "18",
+                    "SO": "4",
+                    "SV": "0",
+                    "W": "0",
+                    "WHIP": "2.57"
+                  }
+                },
+                {
+                  "role": "fielding",
+                  "stats": {
+                    "A": "0",
+                    "CSB": "0",
+                    "DP": "0",
+                    "E": "0",
+                    "FLD%": "1.000",
+                    "PB": "0",
+                    "PO": "2",
+                    "SBA": "2",
+                    "TC": "2"
+                  }
+                }
+              ],
+              "season": 2026,
+              "source": "https://pepperdinewaves.com/sports/baseball/stats/2026",
+              "team": "pep"
+            }
+          ],
           "id": "bea57db0139d37ca038087d9",
           "jersey": "34",
           "name": "Winston Peterson",
@@ -2704,6 +5272,8 @@
                     "AB": "47",
                     "AVG": ".128",
                     "BB": "7",
+                    "GP": "25",
+                    "GS": "12",
                     "H": "6",
                     "HR": "1",
                     "OB%": ".305",
@@ -2712,6 +5282,20 @@
                     "RBI": "5",
                     "SLG%": ".213",
                     "SO": "18"
+                  }
+                },
+                {
+                  "role": "fielding",
+                  "stats": {
+                    "A": "1",
+                    "CSB": "0",
+                    "DP": "0",
+                    "E": "1",
+                    "FLD%": ".957",
+                    "PB": "0",
+                    "PO": "21",
+                    "SBA": "0",
+                    "TC": "23"
                   }
                 }
               ],
@@ -2735,7 +5319,48 @@
         },
         {
           "class": "Sr.",
-          "history": [],
+          "history": [
+            {
+              "roles": [
+                {
+                  "role": "pitching",
+                  "stats": {
+                    "APP": "23",
+                    "B/AVG": ".282",
+                    "BB": "5",
+                    "ER": "15",
+                    "ERA": "6.98",
+                    "GS": "0",
+                    "H": "22",
+                    "IP": "19.1",
+                    "L": "0",
+                    "R": "16",
+                    "SO": "16",
+                    "SV": "0",
+                    "W": "2",
+                    "WHIP": "1.40"
+                  }
+                },
+                {
+                  "role": "fielding",
+                  "stats": {
+                    "A": "1",
+                    "CSB": "0",
+                    "DP": "0",
+                    "E": "1",
+                    "FLD%": ".750",
+                    "PB": "0",
+                    "PO": "2",
+                    "SBA": "1",
+                    "TC": "4"
+                  }
+                }
+              ],
+              "season": 2026,
+              "source": "https://pepperdinewaves.com/sports/baseball/stats/2026",
+              "team": "pep"
+            }
+          ],
           "id": "b18cbba6ad5a3944eb6da1ea",
           "jersey": "55",
           "name": "Kam Croghan",
