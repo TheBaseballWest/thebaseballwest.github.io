@@ -53,6 +53,7 @@ jobs:
           mkdir -p _site
           cp index.html all-games.html public-feed.json public-games.json public-all-games.json public-player-facts.json favicon.ico _site/
           if [ -f public-rosters.json ]; then cp public-rosters.json _site/; fi
+          if [ -f public-college-history.json ]; then cp public-college-history.json _site/; fi
           if [ -f CNAME ]; then cp CNAME _site/; fi
           touch _site/.nojekyll
       - uses: actions/upload-pages-artifact@v3
@@ -73,3 +74,4 @@ jobs:
       - name: Deploy website
         id: deployment
         uses: actions/deploy-pages@v4
+
