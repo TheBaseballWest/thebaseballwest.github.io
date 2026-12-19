@@ -38,7 +38,7 @@ jobs:
       - name: Build allowlisted website artifact
         run: |
           mkdir -p _site
-          cp index.html public-feed.json public-games.json favicon.ico _site/
+          cp index.html all-games.html public-feed.json public-games.json favicon.ico _site/
           if [ -f public-rosters.json ]; then cp public-rosters.json _site/; fi
           if [ -f CNAME ]; then cp CNAME _site/; fi
           touch _site/.nojekyll
