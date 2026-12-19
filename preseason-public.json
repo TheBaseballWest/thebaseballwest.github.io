@@ -1,34 +1,11 @@
 {
   "season": 2027,
-  "as_of": "2026-12-18",
+  "as_of": "2026-12-19",
   "model": "historical-editorial-preseason-v1",
   "teams": [
     {
       "id": "smc",
       "name": "Saint Mary's",
-      "baseline": 55.87,
-      "score": 55.87,
-      "method": "historical",
-      "history": [
-        {
-          "year": 2025,
-          "games": 62,
-          "wins": 36,
-          "losses": 26,
-          "ties": 0,
-          "score": 56.34,
-          "source": "https://wccsports.com/stats.aspx?path=baseball&year=2025"
-        },
-        {
-          "year": 2026,
-          "games": 62,
-          "wins": 35,
-          "losses": 27,
-          "ties": 0,
-          "score": 55.61,
-          "source": "https://wccsports.com/stats.aspx?path=baseball&year=2026"
-        }
-      ],
       "roster_available": true,
       "players": [
         {
@@ -43,9 +20,9 @@
             {
               "year": 2026,
               "score": 63.04,
+              "source": "https://smcgaels.com/sports/baseball/stats/2026",
               "sample": 134,
-              "unit": "AB",
-              "source": "https://smcgaels.com/sports/baseball/stats/2026"
+              "unit": "AB"
             }
           ]
         },
@@ -61,16 +38,16 @@
             {
               "year": 2025,
               "score": 48.75,
+              "source": "https://smcgaels.com/sports/baseball/stats/2025",
               "sample": 51,
-              "unit": "AB",
-              "source": "https://smcgaels.com/sports/baseball/stats/2025"
+              "unit": "AB"
             },
             {
               "year": 2026,
               "score": 60.38,
+              "source": "https://smcgaels.com/sports/baseball/stats/2026",
               "sample": 274,
-              "unit": "AB",
-              "source": "https://smcgaels.com/sports/baseball/stats/2026"
+              "unit": "AB"
             }
           ]
         },
@@ -86,16 +63,16 @@
             {
               "year": 2025,
               "score": 58.7,
+              "source": "https://smcgaels.com/sports/baseball/stats/2025",
               "sample": 30,
-              "unit": "AB",
-              "source": "https://smcgaels.com/sports/baseball/stats/2025"
+              "unit": "AB"
             },
             {
               "year": 2026,
               "score": 54.8,
+              "source": "https://smcgaels.com/sports/baseball/stats/2026",
               "sample": 37,
-              "unit": "AB",
-              "source": "https://smcgaels.com/sports/baseball/stats/2026"
+              "unit": "AB"
             }
           ]
         },
@@ -111,16 +88,34 @@
             {
               "year": 2025,
               "score": 55.42,
+              "source": "https://smcgaels.com/sports/baseball/stats/2025",
               "sample": 40,
-              "unit": "AB",
-              "source": "https://smcgaels.com/sports/baseball/stats/2025"
+              "unit": "AB"
             },
             {
               "year": 2026,
               "score": 53.85,
+              "source": "https://smcgaels.com/sports/baseball/stats/2026",
               "sample": 79,
-              "unit": "AB",
-              "source": "https://smcgaels.com/sports/baseball/stats/2026"
+              "unit": "AB"
+            }
+          ]
+        },
+        {
+          "id": "c2f40dc28fac368f858aaf66",
+          "name": "Alex Dolan",
+          "position": "OF",
+          "role": "batting",
+          "baseline": 53.61,
+          "score": 53.61,
+          "method": "historical",
+          "history": [
+            {
+              "year": 2026,
+              "score": 53.61,
+              "source": "https://wccsports.com/stats.aspx?path=baseball&year=2026",
+              "sample": 56,
+              "unit": "AB"
             }
           ]
         },
@@ -136,9 +131,9 @@
             {
               "year": 2026,
               "score": 52.26,
+              "source": "https://smcgaels.com/sports/baseball/stats/2026",
               "sample": 50,
-              "unit": "AB",
-              "source": "https://smcgaels.com/sports/baseball/stats/2026"
+              "unit": "AB"
             }
           ]
         },
@@ -154,9 +149,9 @@
             {
               "year": 2026,
               "score": 48.49,
+              "source": "https://smcgaels.com/sports/baseball/stats/2026",
               "sample": 108,
-              "unit": "AB",
-              "source": "https://smcgaels.com/sports/baseball/stats/2026"
+              "unit": "AB"
             }
           ]
         },
@@ -164,16 +159,6 @@
           "id": "f5fe1cd98c81c56874c1a0ad",
           "name": "Aiden Simpson",
           "position": "UTL",
-          "role": "batting",
-          "baseline": null,
-          "score": null,
-          "method": "unranked",
-          "history": []
-        },
-        {
-          "id": "c2f40dc28fac368f858aaf66",
-          "name": "Alex Dolan",
-          "position": "OF",
           "role": "batting",
           "baseline": null,
           "score": null,
@@ -332,9 +317,9 @@
             {
               "year": 2026,
               "score": 50.03,
+              "source": "https://smcgaels.com/sports/baseball/stats/2026",
               "sample": 104,
-              "unit": "outs",
-              "source": "https://smcgaels.com/sports/baseball/stats/2026"
+              "unit": "outs"
             }
           ]
         },
@@ -350,16 +335,16 @@
             {
               "year": 2025,
               "score": 44.78,
+              "source": "https://smcgaels.com/sports/baseball/stats/2025",
               "sample": 110,
-              "unit": "outs",
-              "source": "https://smcgaels.com/sports/baseball/stats/2025"
+              "unit": "outs"
             },
             {
               "year": 2026,
               "score": 45.48,
+              "source": "https://smcgaels.com/sports/baseball/stats/2026",
               "sample": 182,
-              "unit": "outs",
-              "source": "https://smcgaels.com/sports/baseball/stats/2026"
+              "unit": "outs"
             }
           ]
         },
@@ -375,9 +360,9 @@
             {
               "year": 2025,
               "score": 44.19,
+              "source": "https://smcgaels.com/sports/baseball/stats/2025",
               "sample": 161,
-              "unit": "outs",
-              "source": "https://smcgaels.com/sports/baseball/stats/2025"
+              "unit": "outs"
             }
           ]
         },
@@ -393,9 +378,9 @@
             {
               "year": 2026,
               "score": 41.16,
+              "source": "https://smcgaels.com/sports/baseball/stats/2026",
               "sample": 50,
-              "unit": "outs",
-              "source": "https://smcgaels.com/sports/baseball/stats/2026"
+              "unit": "outs"
             }
           ]
         },
@@ -569,63 +554,63 @@
           "method": "unranked",
           "history": []
         }
+      ],
+      "baseline": 55.87,
+      "score": 55.87,
+      "method": "historical",
+      "history": [
+        {
+          "year": 2025,
+          "score": 56.34,
+          "source": "https://wccsports.com/stats.aspx?path=baseball&year=2025",
+          "games": 62,
+          "wins": 36,
+          "losses": 26,
+          "ties": 0
+        },
+        {
+          "year": 2026,
+          "score": 55.61,
+          "source": "https://wccsports.com/stats.aspx?path=baseball&year=2026",
+          "games": 62,
+          "wins": 35,
+          "losses": 27,
+          "ties": 0
+        }
       ]
     },
     {
       "id": "por",
       "name": "Portland",
+      "roster_available": false,
+      "players": [],
       "baseline": 49.24,
       "score": 49.24,
       "method": "historical",
       "history": [
         {
           "year": 2025,
+          "score": 44.55,
+          "source": "https://wccsports.com/stats.aspx?path=baseball&year=2025",
           "games": 52,
           "wins": 22,
           "losses": 30,
-          "ties": 0,
-          "score": 44.55,
-          "source": "https://wccsports.com/stats.aspx?path=baseball&year=2025"
+          "ties": 0
         },
         {
           "year": 2026,
+          "score": 51.76,
+          "source": "https://wccsports.com/stats.aspx?path=baseball&year=2026",
           "games": 52,
           "wins": 27,
           "losses": 25,
-          "ties": 0,
-          "score": 51.76,
-          "source": "https://wccsports.com/stats.aspx?path=baseball&year=2026"
+          "ties": 0
         }
-      ],
-      "roster_available": false,
-      "players": []
+      ]
     },
     {
       "id": "usf",
       "name": "San Francisco",
-      "baseline": 47.09,
-      "score": 47.09,
-      "method": "historical",
-      "history": [
-        {
-          "year": 2025,
-          "games": 56,
-          "wins": 26,
-          "losses": 30,
-          "ties": 0,
-          "score": 47.02,
-          "source": "https://wccsports.com/stats.aspx?path=baseball&year=2025"
-        },
-        {
-          "year": 2026,
-          "games": 58,
-          "wins": 28,
-          "losses": 30,
-          "ties": 0,
-          "score": 47.12,
-          "source": "https://wccsports.com/stats.aspx?path=baseball&year=2026"
-        }
-      ],
       "roster_available": true,
       "players": [
         {
@@ -640,9 +625,9 @@
             {
               "year": 2026,
               "score": 54.49,
+              "source": "https://usfdons.com/sports/baseball/stats/2026",
               "sample": 132,
-              "unit": "AB",
-              "source": "https://usfdons.com/sports/baseball/stats/2026"
+              "unit": "AB"
             }
           ]
         },
@@ -658,9 +643,9 @@
             {
               "year": 2026,
               "score": 53.78,
+              "source": "https://usfdons.com/sports/baseball/stats/2026",
               "sample": 63,
-              "unit": "AB",
-              "source": "https://usfdons.com/sports/baseball/stats/2026"
+              "unit": "AB"
             }
           ]
         },
@@ -676,16 +661,16 @@
             {
               "year": 2025,
               "score": 52.42,
+              "source": "https://usfdons.com/sports/baseball/stats/2025",
               "sample": 163,
-              "unit": "AB",
-              "source": "https://usfdons.com/sports/baseball/stats/2025"
+              "unit": "AB"
             },
             {
               "year": 2026,
               "score": 52.44,
+              "source": "https://usfdons.com/sports/baseball/stats/2026",
               "sample": 219,
-              "unit": "AB",
-              "source": "https://usfdons.com/sports/baseball/stats/2026"
+              "unit": "AB"
             }
           ]
         },
@@ -701,9 +686,9 @@
             {
               "year": 2026,
               "score": 51.11,
+              "source": "https://usfdons.com/sports/baseball/stats/2026",
               "sample": 136,
-              "unit": "AB",
-              "source": "https://usfdons.com/sports/baseball/stats/2026"
+              "unit": "AB"
             }
           ]
         },
@@ -719,9 +704,9 @@
             {
               "year": 2026,
               "score": 51.08,
+              "source": "https://usfdons.com/sports/baseball/stats/2026",
               "sample": 153,
-              "unit": "AB",
-              "source": "https://usfdons.com/sports/baseball/stats/2026"
+              "unit": "AB"
             }
           ]
         },
@@ -737,16 +722,16 @@
             {
               "year": 2025,
               "score": 46.86,
+              "source": "https://usfdons.com/sports/baseball/stats/2025",
               "sample": 117,
-              "unit": "AB",
-              "source": "https://usfdons.com/sports/baseball/stats/2025"
+              "unit": "AB"
             },
             {
               "year": 2026,
               "score": 52.84,
+              "source": "https://usfdons.com/sports/baseball/stats/2026",
               "sample": 163,
-              "unit": "AB",
-              "source": "https://usfdons.com/sports/baseball/stats/2026"
+              "unit": "AB"
             }
           ]
         },
@@ -762,16 +747,16 @@
             {
               "year": 2025,
               "score": 42.02,
+              "source": "https://usfdons.com/sports/baseball/stats/2025",
               "sample": 44,
-              "unit": "AB",
-              "source": "https://usfdons.com/sports/baseball/stats/2025"
+              "unit": "AB"
             },
             {
               "year": 2026,
               "score": 49.81,
+              "source": "https://usfdons.com/sports/baseball/stats/2026",
               "sample": 69,
-              "unit": "AB",
-              "source": "https://usfdons.com/sports/baseball/stats/2026"
+              "unit": "AB"
             }
           ]
         },
@@ -890,10 +875,18 @@
           "name": "Adrian Valdez",
           "position": "RHP",
           "role": "pitching",
-          "baseline": null,
-          "score": null,
-          "method": "unranked",
-          "history": []
+          "baseline": 43.62,
+          "score": 43.62,
+          "method": "historical",
+          "history": [
+            {
+              "year": 2026,
+              "score": 43.62,
+              "source": "https://wccsports.com/stats.aspx?path=baseball&year=2026",
+              "sample": 175,
+              "unit": "outs"
+            }
+          ]
         },
         {
           "id": "2b33f939c3eb4a18837a43fb",
@@ -1075,34 +1068,34 @@
           "method": "unranked",
           "history": []
         }
+      ],
+      "baseline": 47.09,
+      "score": 47.09,
+      "method": "historical",
+      "history": [
+        {
+          "year": 2025,
+          "score": 47.02,
+          "source": "https://wccsports.com/stats.aspx?path=baseball&year=2025",
+          "games": 56,
+          "wins": 26,
+          "losses": 30,
+          "ties": 0
+        },
+        {
+          "year": 2026,
+          "score": 47.12,
+          "source": "https://wccsports.com/stats.aspx?path=baseball&year=2026",
+          "games": 58,
+          "wins": 28,
+          "losses": 30,
+          "ties": 0
+        }
       ]
     },
     {
       "id": "scu",
       "name": "Santa Clara",
-      "baseline": 46.1,
-      "score": 46.1,
-      "method": "historical",
-      "history": [
-        {
-          "year": 2025,
-          "games": 50,
-          "wins": 20,
-          "losses": 30,
-          "ties": 0,
-          "score": 43.0,
-          "source": "https://wccsports.com/stats.aspx?path=baseball&year=2025"
-        },
-        {
-          "year": 2026,
-          "games": 54,
-          "wins": 25,
-          "losses": 29,
-          "ties": 0,
-          "score": 47.77,
-          "source": "https://wccsports.com/stats.aspx?path=baseball&year=2026"
-        }
-      ],
       "roster_available": true,
       "players": [
         {
@@ -1117,9 +1110,9 @@
             {
               "year": 2026,
               "score": 52.26,
+              "source": "https://santaclarabroncos.com/sports/baseball/stats/2026",
               "sample": 195,
-              "unit": "AB",
-              "source": "https://santaclarabroncos.com/sports/baseball/stats/2026"
+              "unit": "AB"
             }
           ]
         },
@@ -1135,16 +1128,16 @@
             {
               "year": 2025,
               "score": 46.61,
+              "source": "https://santaclarabroncos.com/sports/baseball/stats/2025",
               "sample": 139,
-              "unit": "AB",
-              "source": "https://santaclarabroncos.com/sports/baseball/stats/2025"
+              "unit": "AB"
             },
             {
               "year": 2026,
               "score": 54.46,
+              "source": "https://santaclarabroncos.com/sports/baseball/stats/2026",
               "sample": 167,
-              "unit": "AB",
-              "source": "https://santaclarabroncos.com/sports/baseball/stats/2026"
+              "unit": "AB"
             }
           ]
         },
@@ -1160,9 +1153,9 @@
             {
               "year": 2025,
               "score": 50.42,
+              "source": "https://santaclarabroncos.com/sports/baseball/stats/2025",
               "sample": 48,
-              "unit": "AB",
-              "source": "https://santaclarabroncos.com/sports/baseball/stats/2025"
+              "unit": "AB"
             }
           ]
         },
@@ -1178,16 +1171,16 @@
             {
               "year": 2025,
               "score": 51.0,
+              "source": "https://santaclarabroncos.com/sports/baseball/stats/2025",
               "sample": 33,
-              "unit": "AB",
-              "source": "https://santaclarabroncos.com/sports/baseball/stats/2025"
+              "unit": "AB"
             },
             {
               "year": 2026,
               "score": 48.91,
+              "source": "https://santaclarabroncos.com/sports/baseball/stats/2026",
               "sample": 86,
-              "unit": "AB",
-              "source": "https://santaclarabroncos.com/sports/baseball/stats/2026"
+              "unit": "AB"
             }
           ]
         },
@@ -1203,16 +1196,16 @@
             {
               "year": 2025,
               "score": 47.49,
+              "source": "https://santaclarabroncos.com/sports/baseball/stats/2025",
               "sample": 110,
-              "unit": "AB",
-              "source": "https://santaclarabroncos.com/sports/baseball/stats/2025"
+              "unit": "AB"
             },
             {
               "year": 2026,
               "score": 50.27,
+              "source": "https://santaclarabroncos.com/sports/baseball/stats/2026",
               "sample": 156,
-              "unit": "AB",
-              "source": "https://santaclarabroncos.com/sports/baseball/stats/2026"
+              "unit": "AB"
             }
           ]
         },
@@ -1228,16 +1221,16 @@
             {
               "year": 2025,
               "score": 50.39,
+              "source": "https://santaclarabroncos.com/sports/baseball/stats/2025",
               "sample": 100,
-              "unit": "AB",
-              "source": "https://santaclarabroncos.com/sports/baseball/stats/2025"
+              "unit": "AB"
             },
             {
               "year": 2026,
               "score": 48.55,
+              "source": "https://santaclarabroncos.com/sports/baseball/stats/2026",
               "sample": 76,
-              "unit": "AB",
-              "source": "https://santaclarabroncos.com/sports/baseball/stats/2026"
+              "unit": "AB"
             }
           ]
         },
@@ -1253,9 +1246,9 @@
             {
               "year": 2026,
               "score": 45.48,
+              "source": "https://santaclarabroncos.com/sports/baseball/stats/2026",
               "sample": 35,
-              "unit": "AB",
-              "source": "https://santaclarabroncos.com/sports/baseball/stats/2026"
+              "unit": "AB"
             }
           ]
         },
@@ -1271,16 +1264,16 @@
             {
               "year": 2025,
               "score": 41.06,
+              "source": "https://santaclarabroncos.com/sports/baseball/stats/2025",
               "sample": 81,
-              "unit": "AB",
-              "source": "https://santaclarabroncos.com/sports/baseball/stats/2025"
+              "unit": "AB"
             },
             {
               "year": 2026,
               "score": 44.76,
+              "source": "https://santaclarabroncos.com/sports/baseball/stats/2026",
               "sample": 132,
-              "unit": "AB",
-              "source": "https://santaclarabroncos.com/sports/baseball/stats/2026"
+              "unit": "AB"
             }
           ]
         },
@@ -1296,9 +1289,9 @@
             {
               "year": 2026,
               "score": 42.96,
+              "source": "https://santaclarabroncos.com/sports/baseball/stats/2026",
               "sample": 106,
-              "unit": "AB",
-              "source": "https://santaclarabroncos.com/sports/baseball/stats/2026"
+              "unit": "AB"
             }
           ]
         },
@@ -1314,9 +1307,9 @@
             {
               "year": 2025,
               "score": 37.13,
+              "source": "https://lmulions.com/sports/baseball/stats/season/2025",
               "sample": 70,
-              "unit": "AB",
-              "source": "https://lmulions.com/sports/baseball/stats/season/2025"
+              "unit": "AB"
             }
           ]
         },
@@ -1332,9 +1325,9 @@
             {
               "year": 2026,
               "score": 32.22,
+              "source": "https://santaclarabroncos.com/sports/baseball/stats/2026",
               "sample": 96,
-              "unit": "AB",
-              "source": "https://santaclarabroncos.com/sports/baseball/stats/2026"
+              "unit": "AB"
             }
           ]
         },
@@ -1470,9 +1463,9 @@
             {
               "year": 2026,
               "score": 54.94,
+              "source": "https://santaclarabroncos.com/sports/baseball/stats/2026",
               "sample": 47,
-              "unit": "outs",
-              "source": "https://santaclarabroncos.com/sports/baseball/stats/2026"
+              "unit": "outs"
             }
           ]
         },
@@ -1488,16 +1481,16 @@
             {
               "year": 2025,
               "score": 48.29,
+              "source": "https://smcgaels.com/sports/baseball/stats/2025",
               "sample": 114,
-              "unit": "outs",
-              "source": "https://smcgaels.com/sports/baseball/stats/2025"
+              "unit": "outs"
             },
             {
               "year": 2026,
               "score": 57.7,
+              "source": "https://pacifictigers.com/sports/baseball/stats/2026",
               "sample": 228,
-              "unit": "outs",
-              "source": "https://pacifictigers.com/sports/baseball/stats/2026"
+              "unit": "outs"
             }
           ]
         },
@@ -1513,16 +1506,16 @@
             {
               "year": 2025,
               "score": 42.98,
+              "source": "https://santaclarabroncos.com/sports/baseball/stats/2025",
               "sample": 67,
-              "unit": "outs",
-              "source": "https://santaclarabroncos.com/sports/baseball/stats/2025"
+              "unit": "outs"
             },
             {
               "year": 2026,
               "score": 56.41,
+              "source": "https://santaclarabroncos.com/sports/baseball/stats/2026",
               "sample": 197,
-              "unit": "outs",
-              "source": "https://santaclarabroncos.com/sports/baseball/stats/2026"
+              "unit": "outs"
             }
           ]
         },
@@ -1538,9 +1531,9 @@
             {
               "year": 2026,
               "score": 50.71,
+              "source": "https://santaclarabroncos.com/sports/baseball/stats/2026",
               "sample": 58,
-              "unit": "outs",
-              "source": "https://santaclarabroncos.com/sports/baseball/stats/2026"
+              "unit": "outs"
             }
           ]
         },
@@ -1556,16 +1549,16 @@
             {
               "year": 2025,
               "score": 46.78,
+              "source": "https://santaclarabroncos.com/sports/baseball/stats/2025",
               "sample": 80,
-              "unit": "outs",
-              "source": "https://santaclarabroncos.com/sports/baseball/stats/2025"
+              "unit": "outs"
             },
             {
               "year": 2026,
               "score": 52.01,
+              "source": "https://santaclarabroncos.com/sports/baseball/stats/2026",
               "sample": 130,
-              "unit": "outs",
-              "source": "https://santaclarabroncos.com/sports/baseball/stats/2026"
+              "unit": "outs"
             }
           ]
         },
@@ -1581,9 +1574,9 @@
             {
               "year": 2026,
               "score": 50.03,
+              "source": "https://santaclarabroncos.com/sports/baseball/stats/2026",
               "sample": 71,
-              "unit": "outs",
-              "source": "https://santaclarabroncos.com/sports/baseball/stats/2026"
+              "unit": "outs"
             }
           ]
         },
@@ -1599,16 +1592,16 @@
             {
               "year": 2025,
               "score": 32.48,
+              "source": "https://santaclarabroncos.com/sports/baseball/stats/2025",
               "sample": 57,
-              "unit": "outs",
-              "source": "https://santaclarabroncos.com/sports/baseball/stats/2025"
+              "unit": "outs"
             },
             {
               "year": 2026,
               "score": 51.42,
+              "source": "https://santaclarabroncos.com/sports/baseball/stats/2026",
               "sample": 105,
-              "unit": "outs",
-              "source": "https://santaclarabroncos.com/sports/baseball/stats/2026"
+              "unit": "outs"
             }
           ]
         },
@@ -1624,16 +1617,16 @@
             {
               "year": 2025,
               "score": 47.77,
+              "source": "https://santaclarabroncos.com/sports/baseball/stats/2025",
               "sample": 78,
-              "unit": "outs",
-              "source": "https://santaclarabroncos.com/sports/baseball/stats/2025"
+              "unit": "outs"
             },
             {
               "year": 2026,
               "score": 36.49,
+              "source": "https://santaclarabroncos.com/sports/baseball/stats/2026",
               "sample": 49,
-              "unit": "outs",
-              "source": "https://santaclarabroncos.com/sports/baseball/stats/2026"
+              "unit": "outs"
             }
           ]
         },
@@ -1649,9 +1642,9 @@
             {
               "year": 2026,
               "score": 40.4,
+              "source": "https://santaclarabroncos.com/sports/baseball/stats/2026",
               "sample": 86,
-              "unit": "outs",
-              "source": "https://santaclarabroncos.com/sports/baseball/stats/2026"
+              "unit": "outs"
             }
           ]
         },
@@ -1805,36 +1798,54 @@
           "method": "unranked",
           "history": []
         }
+      ],
+      "baseline": 46.1,
+      "score": 46.1,
+      "method": "historical",
+      "history": [
+        {
+          "year": 2025,
+          "score": 43.0,
+          "source": "https://wccsports.com/stats.aspx?path=baseball&year=2025",
+          "games": 50,
+          "wins": 20,
+          "losses": 30,
+          "ties": 0
+        },
+        {
+          "year": 2026,
+          "score": 47.77,
+          "source": "https://wccsports.com/stats.aspx?path=baseball&year=2026",
+          "games": 54,
+          "wins": 25,
+          "losses": 29,
+          "ties": 0
+        }
       ]
     },
     {
       "id": "usd",
       "name": "San Diego",
-      "baseline": 44.37,
-      "score": 44.37,
-      "method": "historical",
-      "history": [
-        {
-          "year": 2025,
-          "games": 58,
-          "wins": 28,
-          "losses": 30,
-          "ties": 0,
-          "score": 48.54,
-          "source": "https://wccsports.com/stats.aspx?path=baseball&year=2025"
-        },
-        {
-          "year": 2026,
-          "games": 51,
-          "wins": 20,
-          "losses": 30,
-          "ties": 1,
-          "score": 42.13,
-          "source": "https://wccsports.com/stats.aspx?path=baseball&year=2026"
-        }
-      ],
       "roster_available": true,
       "players": [
+        {
+          "id": "a0133de8b2c0ad35d9f505ab",
+          "name": "Kyle Becker",
+          "position": "OF",
+          "role": "batting",
+          "baseline": 66.05,
+          "score": 66.05,
+          "method": "historical",
+          "history": [
+            {
+              "year": 2026,
+              "score": 66.05,
+              "source": "https://nnusports.com/sports/baseball/stats/2026",
+              "sample": 192,
+              "unit": "AB"
+            }
+          ]
+        },
         {
           "id": "052b4339460cec7af8b92872",
           "name": "CJ Moran",
@@ -1847,9 +1858,9 @@
             {
               "year": 2026,
               "score": 58.72,
+              "source": "https://usdtoreros.com/sports/baseball/stats/2026",
               "sample": 209,
-              "unit": "AB",
-              "source": "https://usdtoreros.com/sports/baseball/stats/2026"
+              "unit": "AB"
             }
           ]
         },
@@ -1865,9 +1876,9 @@
             {
               "year": 2025,
               "score": 51.94,
+              "source": "https://usdtoreros.com/sports/baseball/stats/2025",
               "sample": 144,
-              "unit": "AB",
-              "source": "https://usdtoreros.com/sports/baseball/stats/2025"
+              "unit": "AB"
             }
           ]
         },
@@ -1883,9 +1894,9 @@
             {
               "year": 2026,
               "score": 51.14,
+              "source": "https://usdtoreros.com/sports/baseball/stats/2026",
               "sample": 93,
-              "unit": "AB",
-              "source": "https://usdtoreros.com/sports/baseball/stats/2026"
+              "unit": "AB"
             }
           ]
         },
@@ -1901,9 +1912,45 @@
             {
               "year": 2026,
               "score": 49.86,
+              "source": "https://usdtoreros.com/sports/baseball/stats/2026",
               "sample": 127,
-              "unit": "AB",
-              "source": "https://usdtoreros.com/sports/baseball/stats/2026"
+              "unit": "AB"
+            }
+          ]
+        },
+        {
+          "id": "6220c48e563232aeb29793f3",
+          "name": "Gabe Miranda",
+          "position": "OF",
+          "role": "batting",
+          "baseline": 46.25,
+          "score": 46.25,
+          "method": "historical",
+          "history": [
+            {
+              "year": 2026,
+              "score": 46.25,
+              "source": "https://goducks.com/sports/baseball/stats/2026",
+              "sample": 128,
+              "unit": "AB"
+            }
+          ]
+        },
+        {
+          "id": "9880cd8d90696450a131f685",
+          "name": "Jackson Forbes",
+          "position": "INF",
+          "role": "batting",
+          "baseline": 45.23,
+          "score": 45.23,
+          "method": "historical",
+          "history": [
+            {
+              "year": 2026,
+              "score": 45.23,
+              "source": "https://arizonawildcats.com/sports/baseball/stats/2026/",
+              "sample": 101,
+              "unit": "AB"
             }
           ]
         },
@@ -1978,29 +2025,9 @@
           "history": []
         },
         {
-          "id": "6220c48e563232aeb29793f3",
-          "name": "Gabe Miranda",
-          "position": "OF",
-          "role": "batting",
-          "baseline": null,
-          "score": null,
-          "method": "unranked",
-          "history": []
-        },
-        {
           "id": "61f20fd7d5663ca16ace8c1e",
           "name": "Hudson Hall",
           "position": "C",
-          "role": "batting",
-          "baseline": null,
-          "score": null,
-          "method": "unranked",
-          "history": []
-        },
-        {
-          "id": "9880cd8d90696450a131f685",
-          "name": "Jackson Forbes",
-          "position": "INF",
           "role": "batting",
           "baseline": null,
           "score": null,
@@ -2020,16 +2047,6 @@
         {
           "id": "c8ae8a216421566d585fe1ab",
           "name": "Justin Heffler",
-          "position": "OF",
-          "role": "batting",
-          "baseline": null,
-          "score": null,
-          "method": "unranked",
-          "history": []
-        },
-        {
-          "id": "a0133de8b2c0ad35d9f505ab",
-          "name": "Kyle Becker",
           "position": "OF",
           "role": "batting",
           "baseline": null,
@@ -2079,16 +2096,16 @@
             {
               "year": 2025,
               "score": 48.54,
+              "source": "https://usdtoreros.com/sports/baseball/stats/2025",
               "sample": 145,
-              "unit": "outs",
-              "source": "https://usdtoreros.com/sports/baseball/stats/2025"
+              "unit": "outs"
             },
             {
               "year": 2026,
               "score": 49.86,
+              "source": "https://usdtoreros.com/sports/baseball/stats/2026",
               "sample": 76,
-              "unit": "outs",
-              "source": "https://usdtoreros.com/sports/baseball/stats/2026"
+              "unit": "outs"
             }
           ]
         },
@@ -2104,9 +2121,9 @@
             {
               "year": 2026,
               "score": 45.84,
+              "source": "https://usdtoreros.com/sports/baseball/stats/2026",
               "sample": 68,
-              "unit": "outs",
-              "source": "https://usdtoreros.com/sports/baseball/stats/2026"
+              "unit": "outs"
             }
           ]
         },
@@ -2122,9 +2139,9 @@
             {
               "year": 2026,
               "score": 36.77,
+              "source": "https://usdtoreros.com/sports/baseball/stats/2026",
               "sample": 96,
-              "unit": "outs",
-              "source": "https://usdtoreros.com/sports/baseball/stats/2026"
+              "unit": "outs"
             }
           ]
         },
@@ -2140,9 +2157,9 @@
             {
               "year": 2026,
               "score": 32.31,
+              "source": "https://usdtoreros.com/sports/baseball/stats/2026",
               "sample": 111,
-              "unit": "outs",
-              "source": "https://usdtoreros.com/sports/baseball/stats/2026"
+              "unit": "outs"
             }
           ]
         },
@@ -2316,34 +2333,34 @@
           "method": "unranked",
           "history": []
         }
+      ],
+      "baseline": 44.37,
+      "score": 44.37,
+      "method": "historical",
+      "history": [
+        {
+          "year": 2025,
+          "score": 48.54,
+          "source": "https://wccsports.com/stats.aspx?path=baseball&year=2025",
+          "games": 58,
+          "wins": 28,
+          "losses": 30,
+          "ties": 0
+        },
+        {
+          "year": 2026,
+          "score": 42.13,
+          "source": "https://wccsports.com/stats.aspx?path=baseball&year=2026",
+          "games": 51,
+          "wins": 20,
+          "losses": 30,
+          "ties": 1
+        }
       ]
     },
     {
       "id": "pac",
       "name": "Pacific",
-      "baseline": 42.81,
-      "score": 42.81,
-      "method": "historical",
-      "history": [
-        {
-          "year": 2025,
-          "games": 56,
-          "wins": 20,
-          "losses": 36,
-          "ties": 0,
-          "score": 37.38,
-          "source": "https://wccsports.com/stats.aspx?path=baseball&year=2025"
-        },
-        {
-          "year": 2026,
-          "games": 55,
-          "wins": 24,
-          "losses": 30,
-          "ties": 1,
-          "score": 45.74,
-          "source": "https://wccsports.com/stats.aspx?path=baseball&year=2026"
-        }
-      ],
       "roster_available": true,
       "players": [
         {
@@ -2358,9 +2375,27 @@
             {
               "year": 2026,
               "score": 56.07,
+              "source": "https://pacifictigers.com/sports/baseball/stats/2026",
               "sample": 170,
-              "unit": "AB",
-              "source": "https://pacifictigers.com/sports/baseball/stats/2026"
+              "unit": "AB"
+            }
+          ]
+        },
+        {
+          "id": "b917ca944cb2776621979e97",
+          "name": "Yariel Rodriguez",
+          "position": "INF",
+          "role": "batting",
+          "baseline": 53.53,
+          "score": 53.53,
+          "method": "historical",
+          "history": [
+            {
+              "year": 2026,
+              "score": 53.53,
+              "source": "https://towsontigers.com/sports/baseball/stats",
+              "sample": 114,
+              "unit": "AB"
             }
           ]
         },
@@ -2376,16 +2411,16 @@
             {
               "year": 2025,
               "score": 53.36,
+              "source": "https://pacifictigers.com/sports/baseball/stats/2025",
               "sample": 143,
-              "unit": "AB",
-              "source": "https://pacifictigers.com/sports/baseball/stats/2025"
+              "unit": "AB"
             },
             {
               "year": 2026,
               "score": 50.62,
+              "source": "https://pacifictigers.com/sports/baseball/stats/2026",
               "sample": 129,
-              "unit": "AB",
-              "source": "https://pacifictigers.com/sports/baseball/stats/2026"
+              "unit": "AB"
             }
           ]
         },
@@ -2401,9 +2436,9 @@
             {
               "year": 2026,
               "score": 47.9,
+              "source": "https://pacifictigers.com/sports/baseball/stats/2026",
               "sample": 71,
-              "unit": "AB",
-              "source": "https://pacifictigers.com/sports/baseball/stats/2026"
+              "unit": "AB"
             }
           ]
         },
@@ -2419,16 +2454,16 @@
             {
               "year": 2025,
               "score": 51.26,
+              "source": "https://pacifictigers.com/sports/baseball/stats/2025",
               "sample": 130,
-              "unit": "AB",
-              "source": "https://pacifictigers.com/sports/baseball/stats/2025"
+              "unit": "AB"
             },
             {
               "year": 2026,
               "score": 45.05,
+              "source": "https://pacifictigers.com/sports/baseball/stats/2026",
               "sample": 41,
-              "unit": "AB",
-              "source": "https://pacifictigers.com/sports/baseball/stats/2026"
+              "unit": "AB"
             }
           ]
         },
@@ -2444,9 +2479,9 @@
             {
               "year": 2026,
               "score": 42.42,
+              "source": "https://pacifictigers.com/sports/baseball/stats/2026",
               "sample": 37,
-              "unit": "AB",
-              "source": "https://pacifictigers.com/sports/baseball/stats/2026"
+              "unit": "AB"
             }
           ]
         },
@@ -2511,16 +2546,6 @@
           "history": []
         },
         {
-          "id": "b917ca944cb2776621979e97",
-          "name": "Yariel Rodriguez",
-          "position": "INF",
-          "role": "batting",
-          "baseline": null,
-          "score": null,
-          "method": "unranked",
-          "history": []
-        },
-        {
           "id": "b92cf34e034f7fc8c9ed3d8c",
           "name": "Zach Todd",
           "position": "RHP",
@@ -2532,9 +2557,9 @@
             {
               "year": 2026,
               "score": 56.9,
+              "source": "https://pacifictigers.com/sports/baseball/stats/2026",
               "sample": 245,
-              "unit": "outs",
-              "source": "https://pacifictigers.com/sports/baseball/stats/2026"
+              "unit": "outs"
             }
           ]
         },
@@ -2550,9 +2575,9 @@
             {
               "year": 2026,
               "score": 42.9,
+              "source": "https://pacifictigers.com/sports/baseball/stats/2026",
               "sample": 113,
-              "unit": "outs",
-              "source": "https://pacifictigers.com/sports/baseball/stats/2026"
+              "unit": "outs"
             }
           ]
         },
@@ -2568,9 +2593,9 @@
             {
               "year": 2025,
               "score": 42.45,
+              "source": "https://pacifictigers.com/sports/baseball/stats/2025",
               "sample": 75,
-              "unit": "outs",
-              "source": "https://pacifictigers.com/sports/baseball/stats/2025"
+              "unit": "outs"
             }
           ]
         },
@@ -2586,16 +2611,16 @@
             {
               "year": 2025,
               "score": 47.18,
+              "source": "https://pacifictigers.com/sports/baseball/stats/2025",
               "sample": 145,
-              "unit": "outs",
-              "source": "https://pacifictigers.com/sports/baseball/stats/2025"
+              "unit": "outs"
             },
             {
               "year": 2026,
               "score": 39.4,
+              "source": "https://pacifictigers.com/sports/baseball/stats/2026",
               "sample": 105,
-              "unit": "outs",
-              "source": "https://pacifictigers.com/sports/baseball/stats/2026"
+              "unit": "outs"
             }
           ]
         },
@@ -2611,9 +2636,9 @@
             {
               "year": 2025,
               "score": 39.57,
+              "source": "https://pacifictigers.com/sports/baseball/stats/2025",
               "sample": 58,
-              "unit": "outs",
-              "source": "https://pacifictigers.com/sports/baseball/stats/2025"
+              "unit": "outs"
             }
           ]
         },
@@ -2629,9 +2654,9 @@
             {
               "year": 2026,
               "score": 35.25,
+              "source": "https://pacifictigers.com/sports/baseball/stats/2026",
               "sample": 137,
-              "unit": "outs",
-              "source": "https://pacifictigers.com/sports/baseball/stats/2026"
+              "unit": "outs"
             }
           ]
         },
@@ -2705,27 +2730,54 @@
           "method": "unranked",
           "history": []
         }
+      ],
+      "baseline": 42.81,
+      "score": 42.81,
+      "method": "historical",
+      "history": [
+        {
+          "year": 2025,
+          "score": 37.38,
+          "source": "https://wccsports.com/stats.aspx?path=baseball&year=2025",
+          "games": 56,
+          "wins": 20,
+          "losses": 36,
+          "ties": 0
+        },
+        {
+          "year": 2026,
+          "score": 45.74,
+          "source": "https://wccsports.com/stats.aspx?path=baseball&year=2026",
+          "games": 55,
+          "wins": 24,
+          "losses": 30,
+          "ties": 1
+        }
       ]
     },
     {
       "id": "sea",
       "name": "Seattle U",
-      "baseline": 40.06,
-      "score": 40.06,
-      "method": "historical",
-      "history": [
-        {
-          "year": 2026,
-          "games": 48,
-          "wins": 18,
-          "losses": 30,
-          "ties": 0,
-          "score": 40.06,
-          "source": "https://wccsports.com/stats.aspx?path=baseball&year=2026"
-        }
-      ],
       "roster_available": true,
       "players": [
+        {
+          "id": "6f7c8f20458dcadcea778253",
+          "name": "Kenneth Rhein",
+          "position": "Infielder",
+          "role": "batting",
+          "baseline": 55.7,
+          "score": 55.7,
+          "method": "historical",
+          "history": [
+            {
+              "year": 2026,
+              "score": 55.7,
+              "source": "https://wccsports.com/stats.aspx?path=baseball&year=2026",
+              "sample": 171,
+              "unit": "AB"
+            }
+          ]
+        },
         {
           "id": "8c8595b6ddb483eca396e694",
           "name": "Cash Erdman",
@@ -2738,9 +2790,9 @@
             {
               "year": 2026,
               "score": 49.89,
+              "source": "https://goseattleu.com/sports/baseball/stats/season/2026",
               "sample": 46,
-              "unit": "AB",
-              "source": "https://goseattleu.com/sports/baseball/stats/season/2026"
+              "unit": "AB"
             }
           ]
         },
@@ -2756,16 +2808,16 @@
             {
               "year": 2025,
               "score": 53.03,
+              "source": "https://goseattleu.com/sports/baseball/stats/season/2025",
               "sample": 48,
-              "unit": "AB",
-              "source": "https://goseattleu.com/sports/baseball/stats/season/2025"
+              "unit": "AB"
             },
             {
               "year": 2026,
               "score": 45.46,
+              "source": "https://goseattleu.com/sports/baseball/stats/season/2026",
               "sample": 89,
-              "unit": "AB",
-              "source": "https://goseattleu.com/sports/baseball/stats/season/2026"
+              "unit": "AB"
             }
           ]
         },
@@ -2781,16 +2833,16 @@
             {
               "year": 2025,
               "score": 46.89,
+              "source": "https://goseattleu.com/sports/baseball/stats/season/2025",
               "sample": 56,
-              "unit": "AB",
-              "source": "https://goseattleu.com/sports/baseball/stats/season/2025"
+              "unit": "AB"
             },
             {
               "year": 2026,
               "score": 46.27,
+              "source": "https://goseattleu.com/sports/baseball/stats/season/2026",
               "sample": 158,
-              "unit": "AB",
-              "source": "https://goseattleu.com/sports/baseball/stats/season/2026"
+              "unit": "AB"
             }
           ]
         },
@@ -2806,9 +2858,9 @@
             {
               "year": 2026,
               "score": 42.06,
+              "source": "https://goseattleu.com/sports/baseball/stats/season/2026",
               "sample": 72,
-              "unit": "AB",
-              "source": "https://goseattleu.com/sports/baseball/stats/season/2026"
+              "unit": "AB"
             }
           ]
         },
@@ -2933,16 +2985,6 @@
           "history": []
         },
         {
-          "id": "6f7c8f20458dcadcea778253",
-          "name": "Kenneth Rhein",
-          "position": "Infielder",
-          "role": "batting",
-          "baseline": null,
-          "score": null,
-          "method": "unranked",
-          "history": []
-        },
-        {
           "id": "16e0cbfce8d82b5a6f98df7e",
           "name": "Lucas Coma",
           "position": "Infielder",
@@ -3004,16 +3046,16 @@
             {
               "year": 2025,
               "score": 53.78,
+              "source": "https://goseattleu.com/sports/baseball/stats/season/2025",
               "sample": 177,
-              "unit": "outs",
-              "source": "https://goseattleu.com/sports/baseball/stats/season/2025"
+              "unit": "outs"
             },
             {
               "year": 2026,
               "score": 41.72,
+              "source": "https://goseattleu.com/sports/baseball/stats/season/2026",
               "sample": 200,
-              "unit": "outs",
-              "source": "https://goseattleu.com/sports/baseball/stats/season/2026"
+              "unit": "outs"
             }
           ]
         },
@@ -3029,9 +3071,9 @@
             {
               "year": 2025,
               "score": 37.09,
+              "source": "https://goseattleu.com/sports/baseball/stats/season/2025",
               "sample": 67,
-              "unit": "outs",
-              "source": "https://goseattleu.com/sports/baseball/stats/season/2025"
+              "unit": "outs"
             }
           ]
         },
@@ -3145,34 +3187,25 @@
           "method": "unranked",
           "history": []
         }
+      ],
+      "baseline": 40.06,
+      "score": 40.06,
+      "method": "historical",
+      "history": [
+        {
+          "year": 2026,
+          "score": 40.06,
+          "source": "https://wccsports.com/stats.aspx?path=baseball&year=2026",
+          "games": 48,
+          "wins": 18,
+          "losses": 30,
+          "ties": 0
+        }
       ]
     },
     {
       "id": "pep",
       "name": "Pepperdine",
-      "baseline": 36.26,
-      "score": 36.26,
-      "method": "historical",
-      "history": [
-        {
-          "year": 2025,
-          "games": 54,
-          "wins": 12,
-          "losses": 42,
-          "ties": 0,
-          "score": 27.74,
-          "source": "https://wccsports.com/stats.aspx?path=baseball&year=2025"
-        },
-        {
-          "year": 2026,
-          "games": 54,
-          "wins": 21,
-          "losses": 33,
-          "ties": 0,
-          "score": 40.84,
-          "source": "https://wccsports.com/stats.aspx?path=baseball&year=2026"
-        }
-      ],
       "roster_available": true,
       "players": [
         {
@@ -3187,9 +3220,9 @@
             {
               "year": 2026,
               "score": 56.7,
+              "source": "https://pepperdinewaves.com/sports/baseball/stats/2026",
               "sample": 183,
-              "unit": "AB",
-              "source": "https://pepperdinewaves.com/sports/baseball/stats/2026"
+              "unit": "AB"
             }
           ]
         },
@@ -3205,16 +3238,16 @@
             {
               "year": 2025,
               "score": 48.53,
+              "source": "https://goseattleu.com/sports/baseball/stats/season/2025",
               "sample": 65,
-              "unit": "AB",
-              "source": "https://goseattleu.com/sports/baseball/stats/season/2025"
+              "unit": "AB"
             },
             {
               "year": 2026,
               "score": 58.6,
+              "source": "https://goseattleu.com/sports/baseball/stats/season/2026",
               "sample": 46,
-              "unit": "AB",
-              "source": "https://goseattleu.com/sports/baseball/stats/season/2026"
+              "unit": "AB"
             }
           ]
         },
@@ -3230,9 +3263,9 @@
             {
               "year": 2026,
               "score": 49.48,
+              "source": "https://pepperdinewaves.com/sports/baseball/stats/2026",
               "sample": 97,
-              "unit": "AB",
-              "source": "https://pepperdinewaves.com/sports/baseball/stats/2026"
+              "unit": "AB"
             }
           ]
         },
@@ -3248,9 +3281,9 @@
             {
               "year": 2026,
               "score": 48.74,
+              "source": "https://pepperdinewaves.com/sports/baseball/stats/2026",
               "sample": 187,
-              "unit": "AB",
-              "source": "https://pepperdinewaves.com/sports/baseball/stats/2026"
+              "unit": "AB"
             }
           ]
         },
@@ -3266,9 +3299,9 @@
             {
               "year": 2026,
               "score": 48.21,
+              "source": "https://pepperdinewaves.com/sports/baseball/stats/2026",
               "sample": 43,
-              "unit": "AB",
-              "source": "https://pepperdinewaves.com/sports/baseball/stats/2026"
+              "unit": "AB"
             }
           ]
         },
@@ -3284,9 +3317,9 @@
             {
               "year": 2026,
               "score": 47.75,
+              "source": "https://pepperdinewaves.com/sports/baseball/stats/2026",
               "sample": 178,
-              "unit": "AB",
-              "source": "https://pepperdinewaves.com/sports/baseball/stats/2026"
+              "unit": "AB"
             }
           ]
         },
@@ -3302,16 +3335,16 @@
             {
               "year": 2025,
               "score": 50.75,
+              "source": "https://pepperdinewaves.com/sports/baseball/stats/2025",
               "sample": 132,
-              "unit": "AB",
-              "source": "https://pepperdinewaves.com/sports/baseball/stats/2025"
+              "unit": "AB"
             },
             {
               "year": 2026,
               "score": 46.09,
+              "source": "https://pepperdinewaves.com/sports/baseball/stats/2026",
               "sample": 128,
-              "unit": "AB",
-              "source": "https://pepperdinewaves.com/sports/baseball/stats/2026"
+              "unit": "AB"
             }
           ]
         },
@@ -3327,9 +3360,9 @@
             {
               "year": 2026,
               "score": 47.39,
+              "source": "https://pepperdinewaves.com/sports/baseball/stats/2026",
               "sample": 87,
-              "unit": "AB",
-              "source": "https://pepperdinewaves.com/sports/baseball/stats/2026"
+              "unit": "AB"
             }
           ]
         },
@@ -3345,16 +3378,16 @@
             {
               "year": 2025,
               "score": 49.69,
+              "source": "https://pepperdinewaves.com/sports/baseball/stats/2025",
               "sample": 180,
-              "unit": "AB",
-              "source": "https://pepperdinewaves.com/sports/baseball/stats/2025"
+              "unit": "AB"
             },
             {
               "year": 2026,
               "score": 44.15,
+              "source": "https://pepperdinewaves.com/sports/baseball/stats/2026",
               "sample": 88,
-              "unit": "AB",
-              "source": "https://pepperdinewaves.com/sports/baseball/stats/2026"
+              "unit": "AB"
             }
           ]
         },
@@ -3370,16 +3403,16 @@
             {
               "year": 2025,
               "score": 46.66,
+              "source": "https://pepperdinewaves.com/sports/baseball/stats/2025",
               "sample": 77,
-              "unit": "AB",
-              "source": "https://pepperdinewaves.com/sports/baseball/stats/2025"
+              "unit": "AB"
             },
             {
               "year": 2026,
               "score": 40.86,
+              "source": "https://pepperdinewaves.com/sports/baseball/stats/2026",
               "sample": 47,
-              "unit": "AB",
-              "source": "https://pepperdinewaves.com/sports/baseball/stats/2026"
+              "unit": "AB"
             }
           ]
         },
@@ -3495,9 +3528,9 @@
             {
               "year": 2026,
               "score": 58.07,
+              "source": "https://pepperdinewaves.com/sports/baseball/stats/2026",
               "sample": 226,
-              "unit": "outs",
-              "source": "https://pepperdinewaves.com/sports/baseball/stats/2026"
+              "unit": "outs"
             }
           ]
         },
@@ -3513,9 +3546,9 @@
             {
               "year": 2025,
               "score": 48.79,
+              "source": "https://pepperdinewaves.com/sports/baseball/stats/2025",
               "sample": 49,
-              "unit": "outs",
-              "source": "https://pepperdinewaves.com/sports/baseball/stats/2025"
+              "unit": "outs"
             }
           ]
         },
@@ -3531,16 +3564,16 @@
             {
               "year": 2025,
               "score": 43.96,
+              "source": "https://pepperdinewaves.com/sports/baseball/stats/2025",
               "sample": 123,
-              "unit": "outs",
-              "source": "https://pepperdinewaves.com/sports/baseball/stats/2025"
+              "unit": "outs"
             },
             {
               "year": 2026,
               "score": 50.41,
+              "source": "https://pepperdinewaves.com/sports/baseball/stats/2026",
               "sample": 203,
-              "unit": "outs",
-              "source": "https://pepperdinewaves.com/sports/baseball/stats/2026"
+              "unit": "outs"
             }
           ]
         },
@@ -3556,9 +3589,9 @@
             {
               "year": 2026,
               "score": 44.44,
+              "source": "https://pepperdinewaves.com/sports/baseball/stats/2026",
               "sample": 114,
-              "unit": "outs",
-              "source": "https://pepperdinewaves.com/sports/baseball/stats/2026"
+              "unit": "outs"
             }
           ]
         },
@@ -3574,16 +3607,16 @@
             {
               "year": 2025,
               "score": 33.21,
+              "source": "https://pepperdinewaves.com/sports/baseball/stats/2025",
               "sample": 62,
-              "unit": "outs",
-              "source": "https://pepperdinewaves.com/sports/baseball/stats/2025"
+              "unit": "outs"
             },
             {
               "year": 2026,
               "score": 46.6,
+              "source": "https://pepperdinewaves.com/sports/baseball/stats/2026",
               "sample": 58,
-              "unit": "outs",
-              "source": "https://pepperdinewaves.com/sports/baseball/stats/2026"
+              "unit": "outs"
             }
           ]
         },
@@ -3599,9 +3632,9 @@
             {
               "year": 2026,
               "score": 40.61,
+              "source": "https://pepperdinewaves.com/sports/baseball/stats/2026",
               "sample": 61,
-              "unit": "outs",
-              "source": "https://pepperdinewaves.com/sports/baseball/stats/2026"
+              "unit": "outs"
             }
           ]
         },
@@ -3617,9 +3650,9 @@
             {
               "year": 2025,
               "score": 40.48,
+              "source": "https://pepperdinewaves.com/sports/baseball/stats/2025",
               "sample": 66,
-              "unit": "outs",
-              "source": "https://pepperdinewaves.com/sports/baseball/stats/2025"
+              "unit": "outs"
             }
           ]
         },
@@ -3635,9 +3668,9 @@
             {
               "year": 2026,
               "score": 35.68,
+              "source": "https://pepperdinewaves.com/sports/baseball/stats/2026",
               "sample": 48,
-              "unit": "outs",
-              "source": "https://pepperdinewaves.com/sports/baseball/stats/2026"
+              "unit": "outs"
             }
           ]
         },
@@ -3761,34 +3794,34 @@
           "method": "unranked",
           "history": []
         }
+      ],
+      "baseline": 36.26,
+      "score": 36.26,
+      "method": "historical",
+      "history": [
+        {
+          "year": 2025,
+          "score": 27.74,
+          "source": "https://wccsports.com/stats.aspx?path=baseball&year=2025",
+          "games": 54,
+          "wins": 12,
+          "losses": 42,
+          "ties": 0
+        },
+        {
+          "year": 2026,
+          "score": 40.84,
+          "source": "https://wccsports.com/stats.aspx?path=baseball&year=2026",
+          "games": 54,
+          "wins": 21,
+          "losses": 33,
+          "ties": 0
+        }
       ]
     },
     {
       "id": "lmu",
       "name": "LMU",
-      "baseline": 35.25,
-      "score": 35.25,
-      "method": "historical",
-      "history": [
-        {
-          "year": 2025,
-          "games": 58,
-          "wins": 29,
-          "losses": 29,
-          "ties": 0,
-          "score": 50.37,
-          "source": "https://wccsports.com/stats.aspx?path=baseball&year=2025"
-        },
-        {
-          "year": 2026,
-          "games": 56,
-          "wins": 12,
-          "losses": 44,
-          "ties": 0,
-          "score": 27.11,
-          "source": "https://wccsports.com/stats.aspx?path=baseball&year=2026"
-        }
-      ],
       "roster_available": true,
       "players": [
         {
@@ -3803,9 +3836,9 @@
             {
               "year": 2026,
               "score": 49.39,
+              "source": "https://lmulions.com/sports/baseball/stats/season/2026",
               "sample": 155,
-              "unit": "AB",
-              "source": "https://lmulions.com/sports/baseball/stats/season/2026"
+              "unit": "AB"
             }
           ]
         },
@@ -3821,9 +3854,9 @@
             {
               "year": 2026,
               "score": 49.35,
+              "source": "https://lmulions.com/sports/baseball/stats/season/2026",
               "sample": 60,
-              "unit": "AB",
-              "source": "https://lmulions.com/sports/baseball/stats/season/2026"
+              "unit": "AB"
             }
           ]
         },
@@ -3839,9 +3872,9 @@
             {
               "year": 2026,
               "score": 47.88,
+              "source": "https://lmulions.com/sports/baseball/stats/season/2026",
               "sample": 190,
-              "unit": "AB",
-              "source": "https://lmulions.com/sports/baseball/stats/season/2026"
+              "unit": "AB"
             }
           ]
         },
@@ -3857,16 +3890,16 @@
             {
               "year": 2025,
               "score": 41.92,
+              "source": "https://lmulions.com/sports/baseball/stats/season/2025",
               "sample": 74,
-              "unit": "AB",
-              "source": "https://lmulions.com/sports/baseball/stats/season/2025"
+              "unit": "AB"
             },
             {
               "year": 2026,
               "score": 51.08,
+              "source": "https://lmulions.com/sports/baseball/stats/season/2026",
               "sample": 86,
-              "unit": "AB",
-              "source": "https://lmulions.com/sports/baseball/stats/season/2026"
+              "unit": "AB"
             }
           ]
         },
@@ -3882,9 +3915,9 @@
             {
               "year": 2026,
               "score": 45.82,
+              "source": "https://lmulions.com/sports/baseball/stats/season/2026",
               "sample": 51,
-              "unit": "AB",
-              "source": "https://lmulions.com/sports/baseball/stats/season/2026"
+              "unit": "AB"
             }
           ]
         },
@@ -3900,9 +3933,9 @@
             {
               "year": 2026,
               "score": 42.75,
+              "source": "https://lmulions.com/sports/baseball/stats/season/2026",
               "sample": 103,
-              "unit": "AB",
-              "source": "https://lmulions.com/sports/baseball/stats/season/2026"
+              "unit": "AB"
             }
           ]
         },
@@ -3918,16 +3951,16 @@
             {
               "year": 2025,
               "score": 43.03,
+              "source": "https://lmulions.com/sports/baseball/stats/season/2025",
               "sample": 55,
-              "unit": "AB",
-              "source": "https://lmulions.com/sports/baseball/stats/season/2025"
+              "unit": "AB"
             },
             {
               "year": 2026,
               "score": 42.57,
+              "source": "https://lmulions.com/sports/baseball/stats/season/2026",
               "sample": 55,
-              "unit": "AB",
-              "source": "https://lmulions.com/sports/baseball/stats/season/2026"
+              "unit": "AB"
             }
           ]
         },
@@ -3943,9 +3976,9 @@
             {
               "year": 2026,
               "score": 42.34,
+              "source": "https://lmulions.com/sports/baseball/stats/season/2026",
               "sample": 96,
-              "unit": "AB",
-              "source": "https://lmulions.com/sports/baseball/stats/season/2026"
+              "unit": "AB"
             }
           ]
         },
@@ -3961,9 +3994,9 @@
             {
               "year": 2026,
               "score": 41.57,
+              "source": "https://lmulions.com/sports/baseball/stats/season/2026",
               "sample": 82,
-              "unit": "AB",
-              "source": "https://lmulions.com/sports/baseball/stats/season/2026"
+              "unit": "AB"
             }
           ]
         },
@@ -3979,9 +4012,9 @@
             {
               "year": 2026,
               "score": 38.8,
+              "source": "https://lmulions.com/sports/baseball/stats/season/2026",
               "sample": 42,
-              "unit": "AB",
-              "source": "https://lmulions.com/sports/baseball/stats/season/2026"
+              "unit": "AB"
             }
           ]
         },
@@ -3997,9 +4030,9 @@
             {
               "year": 2026,
               "score": 34.25,
+              "source": "https://lmulions.com/sports/baseball/stats/season/2026",
               "sample": 145,
-              "unit": "AB",
-              "source": "https://lmulions.com/sports/baseball/stats/season/2026"
+              "unit": "AB"
             }
           ]
         },
@@ -4155,9 +4188,9 @@
             {
               "year": 2025,
               "score": 58.99,
+              "source": "https://lmulions.com/sports/baseball/stats/season/2025",
               "sample": 62,
-              "unit": "outs",
-              "source": "https://lmulions.com/sports/baseball/stats/season/2025"
+              "unit": "outs"
             }
           ]
         },
@@ -4173,9 +4206,9 @@
             {
               "year": 2026,
               "score": 46.23,
+              "source": "https://lmulions.com/sports/baseball/stats/season/2026",
               "sample": 54,
-              "unit": "outs",
-              "source": "https://lmulions.com/sports/baseball/stats/season/2026"
+              "unit": "outs"
             }
           ]
         },
@@ -4191,9 +4224,9 @@
             {
               "year": 2026,
               "score": 39.47,
+              "source": "https://lmulions.com/sports/baseball/stats/season/2026",
               "sample": 158,
-              "unit": "outs",
-              "source": "https://lmulions.com/sports/baseball/stats/season/2026"
+              "unit": "outs"
             }
           ]
         },
@@ -4209,9 +4242,9 @@
             {
               "year": 2026,
               "score": 39.17,
+              "source": "https://lmulions.com/sports/baseball/stats/season/2026",
               "sample": 203,
-              "unit": "outs",
-              "source": "https://lmulions.com/sports/baseball/stats/season/2026"
+              "unit": "outs"
             }
           ]
         },
@@ -4227,9 +4260,9 @@
             {
               "year": 2025,
               "score": 37.28,
+              "source": "https://lmulions.com/sports/baseball/stats/season/2025",
               "sample": 78,
-              "unit": "outs",
-              "source": "https://lmulions.com/sports/baseball/stats/season/2025"
+              "unit": "outs"
             }
           ]
         },
@@ -4245,9 +4278,9 @@
             {
               "year": 2026,
               "score": 36.91,
+              "source": "https://lmulions.com/sports/baseball/stats/season/2026",
               "sample": 65,
-              "unit": "outs",
-              "source": "https://lmulions.com/sports/baseball/stats/season/2026"
+              "unit": "outs"
             }
           ]
         },
@@ -4263,9 +4296,9 @@
             {
               "year": 2026,
               "score": 36.57,
+              "source": "https://lmulions.com/sports/baseball/stats/season/2026",
               "sample": 52,
-              "unit": "outs",
-              "source": "https://lmulions.com/sports/baseball/stats/season/2026"
+              "unit": "outs"
             }
           ]
         },
@@ -4448,6 +4481,29 @@
           "score": null,
           "method": "unranked",
           "history": []
+        }
+      ],
+      "baseline": 35.25,
+      "score": 35.25,
+      "method": "historical",
+      "history": [
+        {
+          "year": 2025,
+          "score": 50.37,
+          "source": "https://wccsports.com/stats.aspx?path=baseball&year=2025",
+          "games": 58,
+          "wins": 29,
+          "losses": 29,
+          "ties": 0
+        },
+        {
+          "year": 2026,
+          "score": 27.11,
+          "source": "https://wccsports.com/stats.aspx?path=baseball&year=2026",
+          "games": 56,
+          "wins": 12,
+          "losses": 44,
+          "ties": 0
         }
       ]
     }

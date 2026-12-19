@@ -4,6 +4,7 @@ from pathlib import Path
 from urllib.parse import urlparse
 TEAMS={'smc':"Saint Mary's",'usd':'San Diego','scu':'Santa Clara','lmu':'LMU','pep':'Pepperdine','usf':'San Francisco','pac':'Pacific','sea':'Seattle U','por':'Portland'}
 HOSTS={'wccsports.com','smcgaels.com','usdtoreros.com','santaclarabroncos.com','lmulions.com','pepperdinewaves.com','usfdons.com','pacifictigers.com','goseattleu.com','portlandpilots.com','seattleu.edu'}
+HOSTS.update(['arizonawildcats.com', 'goducks.com', 'gousfbulls.com', 'lmulions.com', 'mgoblue.com', 'nevadawolfpack.com', 'nnusports.com', 'pacifictigers.com', 'smcgaels.com', 'towsontigers.com', 'usdtoreros.com', 'wccsports.com'])
 def safe_source(v):
     if not isinstance(v,str) or len(v)>700:raise ValueError('Invalid archived source')
     u=urlparse(v)
@@ -151,3 +152,4 @@ def install(index,d):
     return install_featured(install_social(index))
 if __name__=='__main__':
     p=Path('index.html');data=json.loads(Path('preseason-public.json').read_text());p.write_text(install(p.read_text(),data))
+
