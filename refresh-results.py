@@ -11,7 +11,7 @@ def key(s):return re.sub(r"[^a-z0-9]","",s.lower())
 ALIASES={key(v):k for k,v in SCHOOLS.items()}|{"lmu":"lmu","seattleuniversity":"sea","seattle":"sea","saintmaryscollege":"smc"}
 def opponent(s):return re.sub(r"^[*\s]+|^(?:at|vs\.?)\s+","",s,flags=re.I).strip()
 def txt(e):return " ".join(e.text_content().split())
-def parse(doc,asof):
+def parse(doc,asof,max_age=7):
     if not re.search(r"\b2027\b",doc.xpath("string(//title)")):raise ValueError("season mismatch")
     groups=defaultdict(list);members=set();bad=0
     for t in doc.xpath("//table"):
@@ -30,7 +30,7 @@ def parse(doc,asof):
             if not m:continue
             try:
                 d=dt.datetime.strptime(r["DATE"],"%m/%d/%Y").date()
-                if d.year!=2027 or not 0<=(asof-d).days<=7:continue
+                if d.year!=2027 or not 0<=(asof-d).days<=max_age:continue
                 links=row.xpath(".//a[contains(@href,'boxscore')]/@href")
                 if len(set(links))!=1:raise ValueError("ambiguous link")
                 url=urllib.parse.urljoin(URL,links[0]);u=urllib.parse.urlparse(url);q=urllib.parse.parse_qs(u.query)
@@ -63,12 +63,15 @@ def main():
     # During preseason, use verified static release. Do not probe unavailable future season.
     if now<dt.date(2027,2,1) or now>dt.date(2027,7,1):
         print("Outside 2027 collection window; verified release preserved.");return
-    try:rows=parse(fetch(),now)
+    try:
+        season_rows=parse(fetch(),now,max_age=365)
+        rows=[x for x in season_rows if 0<=(now-dt.date.fromisoformat(x["date"])).days<=7]
     except Exception as e:
         print("Official source unavailable or incomplete; previous verified release retained:",str(e)[:180]);return
     # If an official previously recorded final disappears within the rolling window, preserve and flag rather than quietly deleting it.
     old={x["id"] for x in g["recent_results"] if 0<=(now-dt.date.fromisoformat(x["date"])).days<=7}
     if not old<={x["id"] for x in rows}:print("Previously verified result disappeared; review required.");return
+    Path(".verified-season-results.json").write_text(json.dumps(season_rows))
     g["schedule_as_of"]=g.get("schedule_as_of",g["as_of"]);g["as_of"]=now.isoformat();g["recent_results"]=rows
     p.write_text(json.dumps(g,indent=2,ensure_ascii=False)+"\n");print("Verified recent official scores:",len(rows))
 if __name__=="__main__":main()

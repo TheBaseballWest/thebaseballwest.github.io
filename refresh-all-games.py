@@ -1,0 +1,130 @@
+"""Public facts only: preserve verified schedules and accumulate official finals."""
+import datetime as dt, hashlib, json, re, urllib.request, urllib.parse, urllib.robotparser
+from collections import Counter, defaultdict
+from concurrent.futures import ThreadPoolExecutor
+from pathlib import Path
+from zoneinfo import ZoneInfo
+from lxml import html
+from public_schedule import SCHOOLS, team, key, urls, wmt_schedule, grid_schedule, sidearm_schedule
+UA='TheBaseballWest/1.0 (+https://thebaseballwest.com/; independent baseball statistics)'
+SCHEMA='baseball-west-all-games-v1'
+def opkey(name):
+    n=re.sub(r'\s*\(DH\)\s*$','',name,flags=re.I).strip('* ')
+    n=re.sub(r'^(?:at|vs\.?)\s+','',n,flags=re.I)
+    return team(n) or 'other:'+key(n)
+def digest(parts):return hashlib.sha256(json.dumps(parts,separators=(',',':')).encode()).hexdigest()[:24]
+def named(n):
+    return isinstance(n,str) and 0<len(n)<=100 and not re.search(r'[<>\x00-\x1f]',n) and not re.fullmatch(r'(?:west coast conference|wcc|ncaa)(?: baseball)? (?:tournament|championship|regional|super regional)s?|play-in day|first round|second round|quarterfinals?|semifinals?|championship day|tbd|tba',n,re.I)
+def extract(page):
+    i=page.index('const data=')+len('const data=')
+    d,n=json.JSONDecoder().raw_decode(page[i:])
+    if d['schema']!=SCHEMA or d['season']!=2027:raise ValueError('wrong baseline')
+    return d,i,i+n
+def fetch(url,k):
+    host=SCHOOLS[k][1]
+    def read(u,limit):
+        with urllib.request.urlopen(urllib.request.Request(u,headers={'User-Agent':UA}),timeout=12) as r:
+            end=urllib.parse.urlsplit(r.geturl())
+            if end.scheme!='https' or end.hostname!=host:raise ValueError('unexpected redirect')
+            b=r.read(limit+1)
+            if len(b)>limit:raise ValueError('too large')
+            return b
+    rp=urllib.robotparser.RobotFileParser();rp.parse(read('https://'+host+'/robots.txt',200000).decode().splitlines())
+    if not rp.can_fetch(UA,url):raise ValueError('robots denies')
+    doc=html.fromstring(read(url,12_000_000))
+    if 'baseball' not in doc.xpath('string(//title)').lower():raise ValueError('wrong sport')
+    return wmt_schedule(doc,2027,k) or grid_schedule(doc,2027,k) or sidearm_schedule(doc,2027,k)
+def classify(k,o,d,conf,series):
+    if (d,frozenset((k,o))) in conf:return 'wcc'
+    if any({k,o}=={s['away'],s['home']} and s['start']<=d<=s['end'] for s in series):return 'unclassified'
+    return 'nonconference'
+def reconcile(k,old,new,url,conf,series,today):
+    groups=defaultdict(list)
+    for r in new:
+        n=r['opponent'].strip('* ')
+        if not named(n):continue
+        o=opkey(n);d=r['date']
+        if o==k or o=='other:' or dt.date.fromisoformat(d).year!=2027:continue
+        scope=classify(k,o,d,conf,series)
+        if scope=='wcc':continue
+        if scope=='unclassified' or r.get('official_wcc'):raise ValueError('conference date requires review')
+        groups[d,o].append(r)
+    rows=[]
+    for (d,o),rr in groups.items():
+        ids=[r.get('source_game_id') for r in rr]
+        if len(rr)>1 and (not all(isinstance(x,str) and re.fullmatch(r'[A-Za-z0-9_-]{1,80}',x) for x in ids) or len(set(ids))!=len(ids)):raise ValueError('ambiguous doubleheader')
+        for r,sid in zip(rr,ids):
+            label=sid[5:7]+':'+sid[7:]+' (source-listed time)' if len(rr)>1 and sid and re.fullmatch(r'time-[0-2][0-9][0-5][0-9]',sid) else None
+            rows.append({'id':digest([k,d,o,sid if len(rr)>1 else '']),'team':k,'date':d,'opponent':re.sub(r'\s*\(DH\)\s*$','',r['opponent'],flags=re.I).strip('* '),'opponent_key':o,'site':r['site'],'scope':'nonconference','source':url,'game_label':label,'status':'scheduled' if d>=today else 'past schedule; check results'})
+    def counts(x):return Counter((r['date'],r['opponent_key']) for r in x)
+    if len(rows)<20 or counts(old)-counts(rows):raise ValueError('incomplete or changed schedule; previous verified dates retained')
+    for a in old:
+        matches=[r for r in rows if (r['date'],r['opponent_key'])==(a['date'],a['opponent_key'])]
+        if a['site']!='unknown' and not any(b['site']==a['site'] for b in matches):raise ValueError('venue change needs review')
+    # Keep stable IDs for unchanged entries including source-listed doubleheaders.
+    old_keys={(r['date'],r['opponent_key'],r['game_label']):r['id'] for r in old}
+    for r in rows:r['id']=old_keys.get((r['date'],r['opponent_key'],r['game_label']),r['id'])
+    return rows
+def sync_conference(d,g,series):
+    conf={}
+    for r in d['schedule']:
+        if r['scope']!='wcc' or r['site']!='away':continue
+        a,h,date=r['team'],r['opponent_key'],r['date']
+        if not any(s['away']==a and s['home']==h and s['start']<=date<=s['end'] for s in series):raise ValueError('conference date outside official series')
+        if not any(x['team']==h and x['opponent_key']==a and x['date']==date and x['site']=='home' and x['scope']=='wcc' for x in d['schedule']):raise ValueError('missing reciprocal date')
+        conf[date,a,h]={'away':a,'home':h,'date':date}
+    if len(conf)!=108 or any(sum(x['team']==k and x['scope']=='wcc' for x in d['schedule'])!=24 for k in SCHOOLS):raise ValueError('incomplete verified conference schedule')
+    g['confirmed_conference_dates']=list(v for _,v in sorted(conf.items()))
+    g['schedule_as_of']=d['as_of']
+    return {(d,frozenset((a,h))) for d,a,h in conf}
+def merge_finals(old,raw,conf,series):
+    result={(x['team'],x['id']):x for x in old}
+    for g in raw:
+        a,b=g['score']
+        for x,y in ((a,b),(b,a)):
+            k=team(x['team'])
+            if not k:continue
+            o=opkey(y['team']);d=g['date']
+            f={'id':g['id'],'team':k,'date':d,'opponent':y['team'],'scope':classify(k,o,d,conf,series),'runs':x['runs'],'allowed':y['runs'],'source':g['source']}
+            result[k,g['id']]=f
+    return sorted(result.values(),key=lambda x:(x['date'],x['team'],x['id']))
+def summarize(d,today):
+    cnt=Counter((r['team'],r['date'],opkey(r['opponent'])) for r in d['results'])
+    sc=Counter((r['team'],r['date'],r['opponent_key']) for r in d['schedule'])
+    for r in d['schedule']:
+        k=(r['team'],r['date'],r['opponent_key'])
+        r['status']='final' if cnt[k] and cnt[k]==sc[k] else 'scheduled' if r['date']>=today else 'past schedule; check results'
+    def rec(rows):return {'games':len(rows),'wins':sum(r['runs']>r['allowed'] for r in rows),'losses':sum(r['runs']<r['allowed'] for r in rows),'ties':sum(r['runs']==r['allowed'] for r in rows)}
+    for t in d['teams']:
+        rows=[r for r in d['schedule'] if r['team']==t['team']]
+        finals=[r for r in d['results'] if r['team']==t['team']]
+        t.update(scheduled_entries=len(rows),nonconference_entries=sum(r['scope']=='nonconference' for r in rows),wcc_entries=sum(r['scope']=='wcc' for r in rows),unclassified_entries=sum(r['scope']=='unclassified' for r in rows),overall=rec(finals),wcc=rec([r for r in finals if r['scope']=='wcc']),unclassified_finals=sum(r['scope']=='unclassified' for r in finals))
+def main():
+    p=Path('all-games.html');page=p.read_text();d,i,j=extract(page)
+    gpath=Path('public-games.json');g=json.loads(gpath.read_text())
+    series=json.loads(Path('public-feed.json').read_text())['conference_series']
+    today=dt.datetime.now(ZoneInfo('America/Los_Angeles')).date().isoformat()
+    conf=sync_conference(d,g,series)
+    if '2026-12-01'<=today<='2027-07-01':
+        def run(t):
+            k=t['team'];old=[r for r in d['schedule'] if r['team']==k and r['scope']!='wcc']
+            url=old[0]['source'] if old else urls(k)[0]
+            try:return k,reconcile(k,old,fetch(url,k),url,conf,series,today),None
+            except Exception as e:return k,old,str(e)[:160]
+        with ThreadPoolExecutor(max_workers=9) as pool:
+            for k,rows,error in pool.map(run,d['teams']):
+                t=next(t for t in d['teams'] if t['team']==k)
+                if error:print(k,'held:',error);t['refresh_status']='Retained previous verified schedule; latest check incomplete'
+                else:
+                    d['schedule']=[r for r in d['schedule'] if r['team']!=k or r['scope']=='wcc']+rows
+                    t['schedule_source_verified']=True;t['schedule_checked_as_of']=today;t['refresh_status']='Official schedule verified'
+        f=Path('.verified-season-results.json')
+        if f.exists():d['results']=merge_finals(d['results'],json.loads(f.read_text()),conf,series)
+        else:d['results']=merge_finals(d['results'],g['recent_results'],conf,series)
+        d['as_of']=today
+    summarize(d,today)
+    d['schedule'].sort(key=lambda r:(r['date'],r['team'],r['game_label'] or '',r['id']))
+    new=page[:i]+json.dumps(d,ensure_ascii=True,separators=(',',':')).replace('<','\\u003c')+page[j:]
+    p.write_text(new);gpath.write_text(json.dumps(g,indent=2,ensure_ascii=False)+'\n')
+    print('Verified conference dates:',len(conf),'schedule entries:',len(d['schedule']),'season result entries:',len(d['results']))
+if __name__=='__main__':main()
