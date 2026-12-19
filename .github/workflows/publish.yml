@@ -13,7 +13,7 @@ jobs:
   build:
     if: github.repository == 'TheBaseballWest/thebaseballwest.github.io' && github.ref == 'refs/heads/main'
     runs-on: ubuntu-latest
-    timeout-minutes: 5
+    timeout-minutes: 8
     permissions:
       contents: write
     steps:
@@ -26,15 +26,17 @@ jobs:
         run: |
           python test-refresh-results.py
           python test-refresh-all-games.py
+          python test-launch-public.py
       - name: Refresh official facts only
         run: |
           python refresh-results.py
           python refresh-all-games.py
+          python refresh-player-facts.py
       - name: Save verified public facts
         run: |
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          git add -- public-games.json all-games.html
+          git add -- public-games.json all-games.html public-all-games.json public-player-facts.json player-box-cache.json
           if ! git diff --cached --quiet; then
             git commit -m 'Refresh verified public season schedule and results [skip ci]'
             git push origin HEAD:main
@@ -42,7 +44,7 @@ jobs:
       - name: Build allowlisted website artifact
         run: |
           mkdir -p _site
-          cp index.html all-games.html public-feed.json public-games.json favicon.ico _site/
+          cp index.html all-games.html public-feed.json public-games.json public-all-games.json public-player-facts.json favicon.ico _site/
           if [ -f public-rosters.json ]; then cp public-rosters.json _site/; fi
           if [ -f CNAME ]; then cp CNAME _site/; fi
           touch _site/.nojekyll
