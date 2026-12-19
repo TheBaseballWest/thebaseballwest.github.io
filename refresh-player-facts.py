@@ -91,6 +91,10 @@ def parse_box(doc,observations):
     return {"season":year,"date":date,"score":score,"batting":bat,"pitching":pitch,
             "source":observations[0]["boxscore"],"game_id":game_id(observations[0]["boxscore"])}
 SCHEMA='baseball-west-player-facts-v1'
+def person_key(s):
+    if s.count(',')==1:
+        last,first=map(str.strip,s.split(','));s=first+' '+last
+    return key(s)
 UA='TheBaseballWest/1.0 (+https://thebaseballwest.com/; independent baseball statistics)'
 FIELDS={'batting':('AB','H','R','RBI','BB','SO'),'pitching':('outs','H','R','ER','BB','SO')}
 def fingerprint(rows):
@@ -112,13 +116,15 @@ def collect(data,rosters,previous,today,loader,limit=12):
     boxes={}
     for ident,entry in previous.get('boxes',{}).items():
         if ident in groups and entry['fingerprint']==fingerprint(groups[ident]):boxes[ident]=entry
-    pending=sorted(groups,key=lambda g:(groups[g][0]['date'],g))
+    last=previous.get('attempted_on',{});attempted_on={g:v for g,v in last.items() if g in groups}
+    recent=(dt.date.fromisoformat(today)-dt.timedelta(days=3)).isoformat()
+    pending=sorted(groups,key=lambda g:(g in boxes,last.get(g,''),groups[g][0]['date'],g))
     attempts=0;errors=0
     for ident in pending:
         rows=groups[ident]
-        if ident in boxes:continue
+        if ident in boxes and (rows[0]['date']<recent or last.get(ident)==today):continue
         if attempts>=limit:break
-        attempts+=1
+        attempts+=1;attempted_on[ident]=today
         try:
             if len({r['source'] for r in rows})!=1:raise ValueError('conflicting source')
             url=rows[0]['source'];game_id(url)
@@ -133,7 +139,7 @@ def collect(data,rosters,previous,today,loader,limit=12):
     by={}
     for t in rosters['teams']:
         for p in t['players']:
-            by.setdefault((t['team'],key(p['name'])),[]).append(p['id'])
+            by.setdefault((t['team'],person_key(p['name'])),[]).append(p['id'])
     players={}; coverage={k:{'finals':0,'boxes':0,'unlinked_rows':0} for k in SCHOOLS}
     for ident,rows in groups.items():
         for r in rows:
@@ -143,14 +149,14 @@ def collect(data,rosters,previous,today,loader,limit=12):
             coverage[k]['boxes']+=1
             for role,pp in box['facts'][k].items():
                 for p in pp:
-                    ids=by.get((k,key(p['name'])),[])
+                    ids=by.get((k,person_key(p['name'])),[])
                     if len(ids)!=1:coverage[k]['unlinked_rows']+=1;continue
                     player=players.setdefault(k+':'+ids[0],{})
                     series=player.setdefault(role,[])
                     series.append({'id':ident,'date':box['date'],'scope':r['scope'],'source':box['source'],'stats':p['stats']})
     for player in players.values():
         for role,series in player.items():series.sort(key=lambda row:(row['date'],row['id']))
-    return {'schema':SCHEMA,'season':2027,'as_of':today,'coverage':coverage,'players':players,'boxes':boxes,'attempted':attempts,'errors':errors}
+    return {'schema':SCHEMA,'season':2027,'as_of':today,'coverage':coverage,'players':players,'boxes':boxes,'attempted_on':attempted_on,'attempted':attempts,'errors':errors}
 def main():
     data=json.loads(Path('public-all-games.json').read_text());rosters=json.loads(Path('public-rosters.json').read_text())
     p=Path('player-box-cache.json');prev=json.loads(p.read_text()) if p.exists() else {}
@@ -165,7 +171,7 @@ def main():
         except Exception:robots.disallow_all=True
     report=collect(data,rosters,prev,today,lambda u:fetch(u,robots))
     # Keep raw cache out of the Pages artifact.
-    p.write_text(json.dumps({'boxes':report.pop('boxes')},sort_keys=True,separators=(',',':'))+'\n')
+    p.write_text(json.dumps({'boxes':report.pop('boxes'),'attempted_on':report.pop('attempted_on')},sort_keys=True,separators=(',',':'))+'\n')
     Path('public-player-facts.json').write_text(json.dumps(report,sort_keys=True,separators=(',',':'))+'\n')
     print('Verified player facts:',len(report['players']),'coverage:',report['coverage'])
 if __name__=='__main__':main()
