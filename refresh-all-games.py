@@ -125,6 +125,6 @@ def main():
     summarize(d,today)
     d['schedule'].sort(key=lambda r:(r['date'],r['team'],r['game_label'] or '',r['id']))
     new=page[:i]+json.dumps(d,ensure_ascii=True,separators=(',',':')).replace('<','\\u003c')+page[j:]
-    p.write_text(new);gpath.write_text(json.dumps(g,indent=2,ensure_ascii=False)+'\n')
+    p.write_text(new);Path('public-all-games.json').write_text(json.dumps(d,ensure_ascii=False,separators=(',',':'))+'\n');gpath.write_text(json.dumps(g,indent=2,ensure_ascii=False)+'\n')
     print('Verified conference dates:',len(conf),'schedule entries:',len(d['schedule']),'season result entries:',len(d['results']))
 if __name__=='__main__':main()
