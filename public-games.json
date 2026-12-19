@@ -3,532 +3,548 @@
   "confirmed_conference_dates": [
     {
       "away": "lmu",
-      "date": "2027-03-25",
-      "home": "smc"
+      "home": "smc",
+      "date": "2027-03-25"
     },
     {
       "away": "pac",
-      "date": "2027-03-25",
-      "home": "scu"
+      "home": "scu",
+      "date": "2027-03-25"
     },
     {
       "away": "por",
-      "date": "2027-03-25",
-      "home": "usf"
+      "home": "usf",
+      "date": "2027-03-25"
     },
     {
       "away": "sea",
-      "date": "2027-03-25",
-      "home": "pep"
+      "home": "pep",
+      "date": "2027-03-25"
     },
     {
       "away": "lmu",
-      "date": "2027-03-26",
-      "home": "smc"
+      "home": "smc",
+      "date": "2027-03-26"
     },
     {
       "away": "pac",
-      "date": "2027-03-26",
-      "home": "scu"
+      "home": "scu",
+      "date": "2027-03-26"
     },
     {
       "away": "por",
-      "date": "2027-03-26",
-      "home": "usf"
+      "home": "usf",
+      "date": "2027-03-26"
     },
     {
       "away": "sea",
-      "date": "2027-03-26",
-      "home": "pep"
+      "home": "pep",
+      "date": "2027-03-26"
     },
     {
       "away": "lmu",
-      "date": "2027-03-27",
-      "home": "smc"
+      "home": "smc",
+      "date": "2027-03-27"
     },
     {
       "away": "pac",
-      "date": "2027-03-27",
-      "home": "scu"
+      "home": "scu",
+      "date": "2027-03-27"
     },
     {
       "away": "por",
-      "date": "2027-03-27",
-      "home": "usf"
+      "home": "usf",
+      "date": "2027-03-27"
     },
     {
       "away": "sea",
-      "date": "2027-03-27",
-      "home": "pep"
+      "home": "pep",
+      "date": "2027-03-27"
     },
     {
       "away": "pep",
-      "date": "2027-04-02",
-      "home": "pac"
+      "home": "pac",
+      "date": "2027-04-02"
     },
     {
       "away": "scu",
-      "date": "2027-04-02",
-      "home": "por"
+      "home": "por",
+      "date": "2027-04-02"
     },
     {
       "away": "smc",
-      "date": "2027-04-02",
-      "home": "sea"
+      "home": "sea",
+      "date": "2027-04-02"
     },
     {
       "away": "usd",
-      "date": "2027-04-02",
-      "home": "lmu"
+      "home": "lmu",
+      "date": "2027-04-02"
     },
     {
       "away": "pep",
-      "date": "2027-04-03",
-      "home": "pac"
+      "home": "pac",
+      "date": "2027-04-03"
     },
     {
       "away": "scu",
-      "date": "2027-04-03",
-      "home": "por"
+      "home": "por",
+      "date": "2027-04-03"
     },
     {
       "away": "smc",
-      "date": "2027-04-03",
-      "home": "sea"
+      "home": "sea",
+      "date": "2027-04-03"
     },
     {
       "away": "usd",
-      "date": "2027-04-03",
-      "home": "lmu"
+      "home": "lmu",
+      "date": "2027-04-03"
     },
     {
       "away": "pep",
-      "date": "2027-04-04",
-      "home": "pac"
+      "home": "pac",
+      "date": "2027-04-04"
     },
     {
       "away": "scu",
-      "date": "2027-04-04",
-      "home": "por"
+      "home": "por",
+      "date": "2027-04-04"
     },
     {
       "away": "smc",
-      "date": "2027-04-04",
-      "home": "sea"
+      "home": "sea",
+      "date": "2027-04-04"
     },
     {
       "away": "usd",
-      "date": "2027-04-04",
-      "home": "lmu"
+      "home": "lmu",
+      "date": "2027-04-04"
     },
     {
       "away": "lmu",
-      "date": "2027-04-09",
-      "home": "pep"
+      "home": "pep",
+      "date": "2027-04-09"
     },
     {
       "away": "pac",
-      "date": "2027-04-09",
-      "home": "usd"
+      "home": "usd",
+      "date": "2027-04-09"
     },
     {
       "away": "por",
-      "date": "2027-04-09",
-      "home": "smc"
+      "home": "smc",
+      "date": "2027-04-09"
     },
     {
       "away": "usf",
-      "date": "2027-04-09",
-      "home": "scu"
+      "home": "scu",
+      "date": "2027-04-09"
     },
     {
       "away": "lmu",
-      "date": "2027-04-10",
-      "home": "pep"
+      "home": "pep",
+      "date": "2027-04-10"
     },
     {
       "away": "pac",
-      "date": "2027-04-10",
-      "home": "usd"
+      "home": "usd",
+      "date": "2027-04-10"
     },
     {
       "away": "por",
-      "date": "2027-04-10",
-      "home": "smc"
+      "home": "smc",
+      "date": "2027-04-10"
     },
     {
       "away": "usf",
-      "date": "2027-04-10",
-      "home": "scu"
+      "home": "scu",
+      "date": "2027-04-10"
     },
     {
       "away": "lmu",
-      "date": "2027-04-11",
-      "home": "pep"
+      "home": "pep",
+      "date": "2027-04-11"
     },
     {
       "away": "pac",
-      "date": "2027-04-11",
-      "home": "usd"
+      "home": "usd",
+      "date": "2027-04-11"
     },
     {
       "away": "por",
-      "date": "2027-04-11",
-      "home": "smc"
+      "home": "smc",
+      "date": "2027-04-11"
     },
     {
       "away": "usf",
-      "date": "2027-04-11",
-      "home": "scu"
+      "home": "scu",
+      "date": "2027-04-11"
     },
     {
       "away": "pep",
-      "date": "2027-04-16",
-      "home": "usf"
+      "home": "usf",
+      "date": "2027-04-16"
     },
     {
       "away": "sea",
-      "date": "2027-04-16",
-      "home": "por"
+      "home": "por",
+      "date": "2027-04-16"
     },
     {
       "away": "smc",
-      "date": "2027-04-16",
-      "home": "pac"
+      "home": "pac",
+      "date": "2027-04-16"
     },
     {
       "away": "usd",
-      "date": "2027-04-16",
-      "home": "scu"
+      "home": "scu",
+      "date": "2027-04-16"
     },
     {
       "away": "pep",
-      "date": "2027-04-17",
-      "home": "usf"
+      "home": "usf",
+      "date": "2027-04-17"
     },
     {
       "away": "sea",
-      "date": "2027-04-17",
-      "home": "por"
+      "home": "por",
+      "date": "2027-04-17"
     },
     {
       "away": "smc",
-      "date": "2027-04-17",
-      "home": "pac"
+      "home": "pac",
+      "date": "2027-04-17"
     },
     {
       "away": "usd",
-      "date": "2027-04-17",
-      "home": "scu"
+      "home": "scu",
+      "date": "2027-04-17"
     },
     {
       "away": "pep",
-      "date": "2027-04-18",
-      "home": "usf"
+      "home": "usf",
+      "date": "2027-04-18"
     },
     {
       "away": "sea",
-      "date": "2027-04-18",
-      "home": "por"
+      "home": "por",
+      "date": "2027-04-18"
     },
     {
       "away": "smc",
-      "date": "2027-04-18",
-      "home": "pac"
+      "home": "pac",
+      "date": "2027-04-18"
     },
     {
       "away": "usd",
-      "date": "2027-04-18",
-      "home": "scu"
+      "home": "scu",
+      "date": "2027-04-18"
     },
     {
       "away": "lmu",
-      "date": "2027-04-23",
-      "home": "por"
+      "home": "por",
+      "date": "2027-04-23"
     },
     {
       "away": "pac",
-      "date": "2027-04-23",
-      "home": "sea"
+      "home": "sea",
+      "date": "2027-04-23"
     },
     {
       "away": "scu",
-      "date": "2027-04-23",
-      "home": "smc"
+      "home": "smc",
+      "date": "2027-04-23"
     },
     {
       "away": "usf",
-      "date": "2027-04-23",
-      "home": "usd"
+      "home": "usd",
+      "date": "2027-04-23"
     },
     {
       "away": "lmu",
-      "date": "2027-04-24",
-      "home": "por"
+      "home": "por",
+      "date": "2027-04-24"
     },
     {
       "away": "pac",
-      "date": "2027-04-24",
-      "home": "sea"
+      "home": "sea",
+      "date": "2027-04-24"
     },
     {
       "away": "scu",
-      "date": "2027-04-24",
-      "home": "smc"
+      "home": "smc",
+      "date": "2027-04-24"
     },
     {
       "away": "usf",
-      "date": "2027-04-24",
-      "home": "usd"
+      "home": "usd",
+      "date": "2027-04-24"
     },
     {
       "away": "lmu",
-      "date": "2027-04-25",
-      "home": "por"
+      "home": "por",
+      "date": "2027-04-25"
     },
     {
       "away": "pac",
-      "date": "2027-04-25",
-      "home": "sea"
+      "home": "sea",
+      "date": "2027-04-25"
     },
     {
       "away": "scu",
-      "date": "2027-04-25",
-      "home": "smc"
+      "home": "smc",
+      "date": "2027-04-25"
     },
     {
       "away": "usf",
-      "date": "2027-04-25",
-      "home": "usd"
+      "home": "usd",
+      "date": "2027-04-25"
     },
     {
       "away": "pep",
-      "date": "2027-04-30",
-      "home": "usd"
+      "home": "usd",
+      "date": "2027-04-30"
     },
     {
       "away": "por",
-      "date": "2027-04-30",
-      "home": "pac"
-    },
-    {
-      "away": "smc",
-      "date": "2027-04-30",
-      "home": "usf"
-    },
-    {
-      "away": "pep",
-      "date": "2027-05-01",
-      "home": "usd"
-    },
-    {
-      "away": "por",
-      "date": "2027-05-01",
-      "home": "pac"
-    },
-    {
-      "away": "smc",
-      "date": "2027-05-01",
-      "home": "usf"
-    },
-    {
-      "away": "pep",
-      "date": "2027-05-02",
-      "home": "usd"
-    },
-    {
-      "away": "por",
-      "date": "2027-05-02",
-      "home": "pac"
-    },
-    {
-      "away": "smc",
-      "date": "2027-05-02",
-      "home": "usf"
-    },
-    {
-      "away": "pac",
-      "date": "2027-05-07",
-      "home": "lmu"
-    },
-    {
-      "away": "scu",
-      "date": "2027-05-07",
-      "home": "pep"
-    },
-    {
-      "away": "usd",
-      "date": "2027-05-07",
-      "home": "smc"
-    },
-    {
-      "away": "usf",
-      "date": "2027-05-07",
-      "home": "sea"
-    },
-    {
-      "away": "pac",
-      "date": "2027-05-08",
-      "home": "lmu"
-    },
-    {
-      "away": "scu",
-      "date": "2027-05-08",
-      "home": "pep"
-    },
-    {
-      "away": "usd",
-      "date": "2027-05-08",
-      "home": "smc"
-    },
-    {
-      "away": "usf",
-      "date": "2027-05-08",
-      "home": "sea"
-    },
-    {
-      "away": "pac",
-      "date": "2027-05-09",
-      "home": "lmu"
-    },
-    {
-      "away": "scu",
-      "date": "2027-05-09",
-      "home": "pep"
-    },
-    {
-      "away": "usd",
-      "date": "2027-05-09",
-      "home": "smc"
-    },
-    {
-      "away": "usf",
-      "date": "2027-05-09",
-      "home": "sea"
-    },
-    {
-      "away": "lmu",
-      "date": "2027-05-14",
-      "home": "usf"
-    },
-    {
-      "away": "por",
-      "date": "2027-05-14",
-      "home": "usd"
+      "home": "pac",
+      "date": "2027-04-30"
     },
     {
       "away": "sea",
-      "date": "2027-05-14",
-      "home": "scu"
+      "home": "lmu",
+      "date": "2027-04-30"
     },
     {
       "away": "smc",
-      "date": "2027-05-14",
-      "home": "pep"
+      "home": "usf",
+      "date": "2027-04-30"
     },
     {
-      "away": "lmu",
-      "date": "2027-05-15",
-      "home": "usf"
+      "away": "pep",
+      "home": "usd",
+      "date": "2027-05-01"
     },
     {
       "away": "por",
-      "date": "2027-05-15",
-      "home": "usd"
+      "home": "pac",
+      "date": "2027-05-01"
     },
     {
       "away": "sea",
-      "date": "2027-05-15",
-      "home": "scu"
+      "home": "lmu",
+      "date": "2027-05-01"
     },
     {
       "away": "smc",
-      "date": "2027-05-15",
-      "home": "pep"
+      "home": "usf",
+      "date": "2027-05-01"
     },
     {
-      "away": "lmu",
-      "date": "2027-05-16",
-      "home": "usf"
+      "away": "pep",
+      "home": "usd",
+      "date": "2027-05-02"
     },
     {
       "away": "por",
-      "date": "2027-05-16",
-      "home": "usd"
+      "home": "pac",
+      "date": "2027-05-02"
     },
     {
       "away": "sea",
-      "date": "2027-05-16",
-      "home": "scu"
+      "home": "lmu",
+      "date": "2027-05-02"
     },
     {
       "away": "smc",
-      "date": "2027-05-16",
-      "home": "pep"
+      "home": "usf",
+      "date": "2027-05-02"
     },
     {
-      "away": "pep",
-      "date": "2027-05-20",
-      "home": "por"
-    },
-    {
-      "away": "scu",
-      "date": "2027-05-20",
-      "home": "lmu"
-    },
-    {
-      "away": "usd",
-      "date": "2027-05-20",
-      "home": "sea"
-    },
-    {
-      "away": "usf",
-      "date": "2027-05-20",
-      "home": "pac"
-    },
-    {
-      "away": "pep",
-      "date": "2027-05-21",
-      "home": "por"
+      "away": "pac",
+      "home": "lmu",
+      "date": "2027-05-07"
     },
     {
       "away": "scu",
-      "date": "2027-05-21",
-      "home": "lmu"
+      "home": "pep",
+      "date": "2027-05-07"
     },
     {
       "away": "usd",
-      "date": "2027-05-21",
-      "home": "sea"
+      "home": "smc",
+      "date": "2027-05-07"
     },
     {
       "away": "usf",
-      "date": "2027-05-21",
-      "home": "pac"
+      "home": "sea",
+      "date": "2027-05-07"
     },
     {
-      "away": "pep",
-      "date": "2027-05-22",
-      "home": "por"
+      "away": "pac",
+      "home": "lmu",
+      "date": "2027-05-08"
     },
     {
       "away": "scu",
-      "date": "2027-05-22",
-      "home": "lmu"
+      "home": "pep",
+      "date": "2027-05-08"
     },
     {
       "away": "usd",
-      "date": "2027-05-22",
-      "home": "sea"
+      "home": "smc",
+      "date": "2027-05-08"
     },
     {
       "away": "usf",
-      "date": "2027-05-22",
-      "home": "pac"
+      "home": "sea",
+      "date": "2027-05-08"
+    },
+    {
+      "away": "pac",
+      "home": "lmu",
+      "date": "2027-05-09"
+    },
+    {
+      "away": "scu",
+      "home": "pep",
+      "date": "2027-05-09"
+    },
+    {
+      "away": "usd",
+      "home": "smc",
+      "date": "2027-05-09"
+    },
+    {
+      "away": "usf",
+      "home": "sea",
+      "date": "2027-05-09"
+    },
+    {
+      "away": "lmu",
+      "home": "usf",
+      "date": "2027-05-14"
+    },
+    {
+      "away": "por",
+      "home": "usd",
+      "date": "2027-05-14"
+    },
+    {
+      "away": "sea",
+      "home": "scu",
+      "date": "2027-05-14"
+    },
+    {
+      "away": "smc",
+      "home": "pep",
+      "date": "2027-05-14"
+    },
+    {
+      "away": "lmu",
+      "home": "usf",
+      "date": "2027-05-15"
+    },
+    {
+      "away": "por",
+      "home": "usd",
+      "date": "2027-05-15"
+    },
+    {
+      "away": "sea",
+      "home": "scu",
+      "date": "2027-05-15"
+    },
+    {
+      "away": "smc",
+      "home": "pep",
+      "date": "2027-05-15"
+    },
+    {
+      "away": "lmu",
+      "home": "usf",
+      "date": "2027-05-16"
+    },
+    {
+      "away": "por",
+      "home": "usd",
+      "date": "2027-05-16"
+    },
+    {
+      "away": "sea",
+      "home": "scu",
+      "date": "2027-05-16"
+    },
+    {
+      "away": "smc",
+      "home": "pep",
+      "date": "2027-05-16"
+    },
+    {
+      "away": "pep",
+      "home": "por",
+      "date": "2027-05-20"
+    },
+    {
+      "away": "scu",
+      "home": "lmu",
+      "date": "2027-05-20"
+    },
+    {
+      "away": "usd",
+      "home": "sea",
+      "date": "2027-05-20"
+    },
+    {
+      "away": "usf",
+      "home": "pac",
+      "date": "2027-05-20"
+    },
+    {
+      "away": "pep",
+      "home": "por",
+      "date": "2027-05-21"
+    },
+    {
+      "away": "scu",
+      "home": "lmu",
+      "date": "2027-05-21"
+    },
+    {
+      "away": "usd",
+      "home": "sea",
+      "date": "2027-05-21"
+    },
+    {
+      "away": "usf",
+      "home": "pac",
+      "date": "2027-05-21"
+    },
+    {
+      "away": "pep",
+      "home": "por",
+      "date": "2027-05-22"
+    },
+    {
+      "away": "scu",
+      "home": "lmu",
+      "date": "2027-05-22"
+    },
+    {
+      "away": "usd",
+      "home": "sea",
+      "date": "2027-05-22"
+    },
+    {
+      "away": "usf",
+      "home": "pac",
+      "date": "2027-05-22"
     }
   ],
   "recent_results": [],
   "schema": "baseball-west-public-games-v1",
   "season": 2027,
-  "source": "https://wccsports.com/news/2026/12/2/west-coast-conference-announces-2027-baseball-conference-schedule.aspx"
+  "source": "https://wccsports.com/news/2026/12/2/west-coast-conference-announces-2027-baseball-conference-schedule.aspx",
+  "schedule_as_of": "2026-12-18"
 }
