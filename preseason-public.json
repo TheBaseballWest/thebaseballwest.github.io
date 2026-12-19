@@ -1,0 +1,4455 @@
+{
+  "season": 2027,
+  "as_of": "2026-12-18",
+  "model": "historical-editorial-preseason-v1",
+  "teams": [
+    {
+      "id": "smc",
+      "name": "Saint Mary's",
+      "baseline": 55.87,
+      "score": 55.87,
+      "method": "historical",
+      "history": [
+        {
+          "year": 2025,
+          "games": 62,
+          "wins": 36,
+          "losses": 26,
+          "ties": 0,
+          "score": 56.34,
+          "source": "https://wccsports.com/stats.aspx?path=baseball&year=2025"
+        },
+        {
+          "year": 2026,
+          "games": 62,
+          "wins": 35,
+          "losses": 27,
+          "ties": 0,
+          "score": 55.61,
+          "source": "https://wccsports.com/stats.aspx?path=baseball&year=2026"
+        }
+      ],
+      "roster_available": true,
+      "players": [
+        {
+          "id": "f70473bdb6a959dc231d8cf9",
+          "name": "Ian Josephson",
+          "position": "INF",
+          "role": "batting",
+          "baseline": 63.04,
+          "score": 63.04,
+          "method": "historical",
+          "history": [
+            {
+              "year": 2026,
+              "score": 63.04,
+              "sample": 134,
+              "unit": "AB",
+              "source": "https://smcgaels.com/sports/baseball/stats/2026"
+            }
+          ]
+        },
+        {
+          "id": "3f695cc10b5b048540b3f997",
+          "name": "Makoa Sniffen",
+          "position": "INF",
+          "role": "batting",
+          "baseline": 56.31,
+          "score": 56.31,
+          "method": "historical",
+          "history": [
+            {
+              "year": 2025,
+              "score": 48.75,
+              "sample": 51,
+              "unit": "AB",
+              "source": "https://smcgaels.com/sports/baseball/stats/2025"
+            },
+            {
+              "year": 2026,
+              "score": 60.38,
+              "sample": 274,
+              "unit": "AB",
+              "source": "https://smcgaels.com/sports/baseball/stats/2026"
+            }
+          ]
+        },
+        {
+          "id": "5c44e489975f505403e9cd23",
+          "name": "Micah Nicholson",
+          "position": "INF",
+          "role": "batting",
+          "baseline": 56.16,
+          "score": 56.16,
+          "method": "historical",
+          "history": [
+            {
+              "year": 2025,
+              "score": 58.7,
+              "sample": 30,
+              "unit": "AB",
+              "source": "https://smcgaels.com/sports/baseball/stats/2025"
+            },
+            {
+              "year": 2026,
+              "score": 54.8,
+              "sample": 37,
+              "unit": "AB",
+              "source": "https://smcgaels.com/sports/baseball/stats/2026"
+            }
+          ]
+        },
+        {
+          "id": "0a9fbe302fe9795428caab13",
+          "name": "Brett Williams",
+          "position": "C",
+          "role": "batting",
+          "baseline": 54.4,
+          "score": 54.4,
+          "method": "historical",
+          "history": [
+            {
+              "year": 2025,
+              "score": 55.42,
+              "sample": 40,
+              "unit": "AB",
+              "source": "https://smcgaels.com/sports/baseball/stats/2025"
+            },
+            {
+              "year": 2026,
+              "score": 53.85,
+              "sample": 79,
+              "unit": "AB",
+              "source": "https://smcgaels.com/sports/baseball/stats/2026"
+            }
+          ]
+        },
+        {
+          "id": "e9fbd4659bd283ff84ecc49a",
+          "name": "Dario Freschi",
+          "position": "INF",
+          "role": "batting",
+          "baseline": 52.26,
+          "score": 52.26,
+          "method": "historical",
+          "history": [
+            {
+              "year": 2026,
+              "score": 52.26,
+              "sample": 50,
+              "unit": "AB",
+              "source": "https://smcgaels.com/sports/baseball/stats/2026"
+            }
+          ]
+        },
+        {
+          "id": "11b74a8e056514c1f12bb8b1",
+          "name": "Nick Allred",
+          "position": "OF",
+          "role": "batting",
+          "baseline": 48.49,
+          "score": 48.49,
+          "method": "historical",
+          "history": [
+            {
+              "year": 2026,
+              "score": 48.49,
+              "sample": 108,
+              "unit": "AB",
+              "source": "https://smcgaels.com/sports/baseball/stats/2026"
+            }
+          ]
+        },
+        {
+          "id": "f5fe1cd98c81c56874c1a0ad",
+          "name": "Aiden Simpson",
+          "position": "UTL",
+          "role": "batting",
+          "baseline": null,
+          "score": null,
+          "method": "unranked",
+          "history": []
+        },
+        {
+          "id": "c2f40dc28fac368f858aaf66",
+          "name": "Alex Dolan",
+          "position": "OF",
+          "role": "batting",
+          "baseline": null,
+          "score": null,
+          "method": "unranked",
+          "history": []
+        },
+        {
+          "id": "4137ed7fb1227cc1906d40cc",
+          "name": "Andrew Wasilchuk",
+          "position": "OF",
+          "role": "batting",
+          "baseline": null,
+          "score": null,
+          "method": "unranked",
+          "history": []
+        },
+        {
+          "id": "f4a993528004e901181e6fa9",
+          "name": "Ari Rothman",
+          "position": "OF",
+          "role": "batting",
+          "baseline": null,
+          "score": null,
+          "method": "unranked",
+          "history": []
+        },
+        {
+          "id": "1c5fd6bfb20da1f209c63c10",
+          "name": "Brady McKay",
+          "position": "INF",
+          "role": "batting",
+          "baseline": null,
+          "score": null,
+          "method": "unranked",
+          "history": []
+        },
+        {
+          "id": "e5c338343658094f1df95c34",
+          "name": "Brayden Gutierrez",
+          "position": "C",
+          "role": "batting",
+          "baseline": null,
+          "score": null,
+          "method": "unranked",
+          "history": []
+        },
+        {
+          "id": "e110cac32d57f9d8286c80fd",
+          "name": "Cameron Clouse",
+          "position": "C",
+          "role": "batting",
+          "baseline": null,
+          "score": null,
+          "method": "unranked",
+          "history": []
+        },
+        {
+          "id": "e9f1260755aa4e9b17272be7",
+          "name": "Colin Linteo",
+          "position": "INF",
+          "role": "batting",
+          "baseline": null,
+          "score": null,
+          "method": "unranked",
+          "history": []
+        },
+        {
+          "id": "73c28405d29a0fa8fa7a1c90",
+          "name": "Evan Furuichi",
+          "position": "INF",
+          "role": "batting",
+          "baseline": null,
+          "score": null,
+          "method": "unranked",
+          "history": []
+        },
+        {
+          "id": "32806365bd4689510653a411",
+          "name": "Hudson Osterhout",
+          "position": "OF",
+          "role": "batting",
+          "baseline": null,
+          "score": null,
+          "method": "unranked",
+          "history": []
+        },
+        {
+          "id": "dccdf183961d7e6a331a7d26",
+          "name": "Jackson Norton",
+          "position": "OF",
+          "role": "batting",
+          "baseline": null,
+          "score": null,
+          "method": "unranked",
+          "history": []
+        },
+        {
+          "id": "d3851ae35ce977c4bcd8abb4",
+          "name": "Joel Roberts",
+          "position": "OF",
+          "role": "batting",
+          "baseline": null,
+          "score": null,
+          "method": "unranked",
+          "history": []
+        },
+        {
+          "id": "6e6fd0a8cf78b9dd3531bbd9",
+          "name": "Jonah Castle",
+          "position": "C",
+          "role": "batting",
+          "baseline": null,
+          "score": null,
+          "method": "unranked",
+          "history": []
+        },
+        {
+          "id": "30d26605d8e8b3c7d5b97dec",
+          "name": "Nolan Eberwein",
+          "position": "OF",
+          "role": "batting",
+          "baseline": null,
+          "score": null,
+          "method": "unranked",
+          "history": []
+        },
+        {
+          "id": "a08ef1bdbad11793e5dda8db",
+          "name": "Theodore Anderson",
+          "position": "INF",
+          "role": "batting",
+          "baseline": null,
+          "score": null,
+          "method": "unranked",
+          "history": []
+        },
+        {
+          "id": "b5b5a33e807ebab3fd2ce37f",
+          "name": "Wyatt Mohler",
+          "position": "INF",
+          "role": "batting",
+          "baseline": null,
+          "score": null,
+          "method": "unranked",
+          "history": []
+        },
+        {
+          "id": "7d48226656d224786578f6cf",
+          "name": "Jake Nobles",
+          "position": "RHP/UTL",
+          "role": "pitching",
+          "baseline": 50.03,
+          "score": 50.03,
+          "method": "historical",
+          "history": [
+            {
+              "year": 2026,
+              "score": 50.03,
+              "sample": 104,
+              "unit": "outs",
+              "source": "https://smcgaels.com/sports/baseball/stats/2026"
+            }
+          ]
+        },
+        {
+          "id": "1065c65498f13f153defa1c2",
+          "name": "Sam Kretsch",
+          "position": "RHP",
+          "role": "pitching",
+          "baseline": 45.23,
+          "score": 45.23,
+          "method": "historical",
+          "history": [
+            {
+              "year": 2025,
+              "score": 44.78,
+              "sample": 110,
+              "unit": "outs",
+              "source": "https://smcgaels.com/sports/baseball/stats/2025"
+            },
+            {
+              "year": 2026,
+              "score": 45.48,
+              "sample": 182,
+              "unit": "outs",
+              "source": "https://smcgaels.com/sports/baseball/stats/2026"
+            }
+          ]
+        },
+        {
+          "id": "cab0910c27bc684a0628f7fb",
+          "name": "Donovan Chriss",
+          "position": "RHP",
+          "role": "pitching",
+          "baseline": 44.19,
+          "score": 44.19,
+          "method": "historical",
+          "history": [
+            {
+              "year": 2025,
+              "score": 44.19,
+              "sample": 161,
+              "unit": "outs",
+              "source": "https://smcgaels.com/sports/baseball/stats/2025"
+            }
+          ]
+        },
+        {
+          "id": "a074f2e5d18b188bcf506d25",
+          "name": "Max Johnson",
+          "position": "RHP",
+          "role": "pitching",
+          "baseline": 41.16,
+          "score": 41.16,
+          "method": "historical",
+          "history": [
+            {
+              "year": 2026,
+              "score": 41.16,
+              "sample": 50,
+              "unit": "outs",
+              "source": "https://smcgaels.com/sports/baseball/stats/2026"
+            }
+          ]
+        },
+        {
+          "id": "80770ccd006f8fe823fc284c",
+          "name": "Aidan Harty",
+          "position": "RHP",
+          "role": "pitching",
+          "baseline": null,
+          "score": null,
+          "method": "unranked",
+          "history": []
+        },
+        {
+          "id": "cd9ee862b7d635921c53bd9c",
+          "name": "Caden Miller",
+          "position": "LHP",
+          "role": "pitching",
+          "baseline": null,
+          "score": null,
+          "method": "unranked",
+          "history": []
+        },
+        {
+          "id": "12cc3a0fb83c1fb6c6e12e53",
+          "name": "Calvin Johnson",
+          "position": "RHP",
+          "role": "pitching",
+          "baseline": null,
+          "score": null,
+          "method": "unranked",
+          "history": []
+        },
+        {
+          "id": "12b83015da8f1c76a99dc1f2",
+          "name": "Chase Wagner",
+          "position": "RHP",
+          "role": "pitching",
+          "baseline": null,
+          "score": null,
+          "method": "unranked",
+          "history": []
+        },
+        {
+          "id": "dfbda139fa4da3718e1980a0",
+          "name": "Cole Knupfer",
+          "position": "LHP",
+          "role": "pitching",
+          "baseline": null,
+          "score": null,
+          "method": "unranked",
+          "history": []
+        },
+        {
+          "id": "8aa39c26d2f9ec990fa56459",
+          "name": "Cooper Berger",
+          "position": "RHP",
+          "role": "pitching",
+          "baseline": null,
+          "score": null,
+          "method": "unranked",
+          "history": []
+        },
+        {
+          "id": "e98fe57ce04cba49de33938d",
+          "name": "Damian Catano",
+          "position": "LHP/UTL",
+          "role": "pitching",
+          "baseline": null,
+          "score": null,
+          "method": "unranked",
+          "history": []
+        },
+        {
+          "id": "f68d0cdb750e0e675898311f",
+          "name": "Diego Lovesy",
+          "position": "RHP",
+          "role": "pitching",
+          "baseline": null,
+          "score": null,
+          "method": "unranked",
+          "history": []
+        },
+        {
+          "id": "9db934b8a512f48c8e8e3e46",
+          "name": "Elliot De La Torre",
+          "position": "LHP",
+          "role": "pitching",
+          "baseline": null,
+          "score": null,
+          "method": "unranked",
+          "history": []
+        },
+        {
+          "id": "205a4373823a218495fce5b3",
+          "name": "Ethan Williams",
+          "position": "RHP",
+          "role": "pitching",
+          "baseline": null,
+          "score": null,
+          "method": "unranked",
+          "history": []
+        },
+        {
+          "id": "5d5481433f87b08b6b87247b",
+          "name": "Jack Soares",
+          "position": "RHP",
+          "role": "pitching",
+          "baseline": null,
+          "score": null,
+          "method": "unranked",
+          "history": []
+        },
+        {
+          "id": "cedfc59bedb13747053a9000",
+          "name": "Jake Sekany",
+          "position": "RHP",
+          "role": "pitching",
+          "baseline": null,
+          "score": null,
+          "method": "unranked",
+          "history": []
+        },
+        {
+          "id": "cfe3d0527dbc732fc9250c87",
+          "name": "Johnny Villarreal",
+          "position": "LHP",
+          "role": "pitching",
+          "baseline": null,
+          "score": null,
+          "method": "unranked",
+          "history": []
+        },
+        {
+          "id": "6d321488e72ea4c8988adc57",
+          "name": "Malachi Bosschart",
+          "position": "RHP",
+          "role": "pitching",
+          "baseline": null,
+          "score": null,
+          "method": "unranked",
+          "history": []
+        },
+        {
+          "id": "56f2234966fa9351ab5a1e3d",
+          "name": "Micah Boo",
+          "position": "LHP",
+          "role": "pitching",
+          "baseline": null,
+          "score": null,
+          "method": "unranked",
+          "history": []
+        },
+        {
+          "id": "0e6a6469c2aada805eb92149",
+          "name": "Morgan Winfield",
+          "position": "RHP/UTL",
+          "role": "pitching",
+          "baseline": null,
+          "score": null,
+          "method": "unranked",
+          "history": []
+        },
+        {
+          "id": "94057a4d3d2b9e5596b6c80e",
+          "name": "Vincent De Marcos",
+          "position": "RHP",
+          "role": "pitching",
+          "baseline": null,
+          "score": null,
+          "method": "unranked",
+          "history": []
+        }
+      ]
+    },
+    {
+      "id": "por",
+      "name": "Portland",
+      "baseline": 49.24,
+      "score": 49.24,
+      "method": "historical",
+      "history": [
+        {
+          "year": 2025,
+          "games": 52,
+          "wins": 22,
+          "losses": 30,
+          "ties": 0,
+          "score": 44.55,
+          "source": "https://wccsports.com/stats.aspx?path=baseball&year=2025"
+        },
+        {
+          "year": 2026,
+          "games": 52,
+          "wins": 27,
+          "losses": 25,
+          "ties": 0,
+          "score": 51.76,
+          "source": "https://wccsports.com/stats.aspx?path=baseball&year=2026"
+        }
+      ],
+      "roster_available": false,
+      "players": []
+    },
+    {
+      "id": "usf",
+      "name": "San Francisco",
+      "baseline": 47.09,
+      "score": 47.09,
+      "method": "historical",
+      "history": [
+        {
+          "year": 2025,
+          "games": 56,
+          "wins": 26,
+          "losses": 30,
+          "ties": 0,
+          "score": 47.02,
+          "source": "https://wccsports.com/stats.aspx?path=baseball&year=2025"
+        },
+        {
+          "year": 2026,
+          "games": 58,
+          "wins": 28,
+          "losses": 30,
+          "ties": 0,
+          "score": 47.12,
+          "source": "https://wccsports.com/stats.aspx?path=baseball&year=2026"
+        }
+      ],
+      "roster_available": true,
+      "players": [
+        {
+          "id": "05c129fd11020de22ccd7f1f",
+          "name": "Jackson Nystrom",
+          "position": "OF",
+          "role": "batting",
+          "baseline": 54.49,
+          "score": 54.49,
+          "method": "historical",
+          "history": [
+            {
+              "year": 2026,
+              "score": 54.49,
+              "sample": 132,
+              "unit": "AB",
+              "source": "https://usfdons.com/sports/baseball/stats/2026"
+            }
+          ]
+        },
+        {
+          "id": "2a02b944ae5210f4d0f91b1f",
+          "name": "Tino Vasell",
+          "position": "INF",
+          "role": "batting",
+          "baseline": 53.78,
+          "score": 53.78,
+          "method": "historical",
+          "history": [
+            {
+              "year": 2026,
+              "score": 53.78,
+              "sample": 63,
+              "unit": "AB",
+              "source": "https://usfdons.com/sports/baseball/stats/2026"
+            }
+          ]
+        },
+        {
+          "id": "506e75ae8d3b83d3bf991e1c",
+          "name": "Eddison Esquivel",
+          "position": "OF",
+          "role": "batting",
+          "baseline": 52.43,
+          "score": 52.43,
+          "method": "historical",
+          "history": [
+            {
+              "year": 2025,
+              "score": 52.42,
+              "sample": 163,
+              "unit": "AB",
+              "source": "https://usfdons.com/sports/baseball/stats/2025"
+            },
+            {
+              "year": 2026,
+              "score": 52.44,
+              "sample": 219,
+              "unit": "AB",
+              "source": "https://usfdons.com/sports/baseball/stats/2026"
+            }
+          ]
+        },
+        {
+          "id": "0acf01d2eb86728a8e4f9d01",
+          "name": "Isaiah Landry",
+          "position": "OF",
+          "role": "batting",
+          "baseline": 51.11,
+          "score": 51.11,
+          "method": "historical",
+          "history": [
+            {
+              "year": 2026,
+              "score": 51.11,
+              "sample": 136,
+              "unit": "AB",
+              "source": "https://usfdons.com/sports/baseball/stats/2026"
+            }
+          ]
+        },
+        {
+          "id": "a6a1d1ea574aeb982963f1bd",
+          "name": "Jared Lewis",
+          "position": "INF",
+          "role": "batting",
+          "baseline": 51.08,
+          "score": 51.08,
+          "method": "historical",
+          "history": [
+            {
+              "year": 2026,
+              "score": 51.08,
+              "sample": 153,
+              "unit": "AB",
+              "source": "https://usfdons.com/sports/baseball/stats/2026"
+            }
+          ]
+        },
+        {
+          "id": "867dca751497abe05a9ccb02",
+          "name": "Trevor Harmon",
+          "position": "C",
+          "role": "batting",
+          "baseline": 50.75,
+          "score": 50.75,
+          "method": "historical",
+          "history": [
+            {
+              "year": 2025,
+              "score": 46.86,
+              "sample": 117,
+              "unit": "AB",
+              "source": "https://usfdons.com/sports/baseball/stats/2025"
+            },
+            {
+              "year": 2026,
+              "score": 52.84,
+              "sample": 163,
+              "unit": "AB",
+              "source": "https://usfdons.com/sports/baseball/stats/2026"
+            }
+          ]
+        },
+        {
+          "id": "c6e55c8370e1af74e9e4c716",
+          "name": "Myles Kallinger",
+          "position": "OF",
+          "role": "batting",
+          "baseline": 47.08,
+          "score": 47.08,
+          "method": "historical",
+          "history": [
+            {
+              "year": 2025,
+              "score": 42.02,
+              "sample": 44,
+              "unit": "AB",
+              "source": "https://usfdons.com/sports/baseball/stats/2025"
+            },
+            {
+              "year": 2026,
+              "score": 49.81,
+              "sample": 69,
+              "unit": "AB",
+              "source": "https://usfdons.com/sports/baseball/stats/2026"
+            }
+          ]
+        },
+        {
+          "id": "d6a91d915695249889b002f6",
+          "name": "Cole Rogers",
+          "position": "OF",
+          "role": "batting",
+          "baseline": null,
+          "score": null,
+          "method": "unranked",
+          "history": []
+        },
+        {
+          "id": "0da957eb26777ab13c5c3516",
+          "name": "Evan Bilter",
+          "position": "UTL",
+          "role": "batting",
+          "baseline": null,
+          "score": null,
+          "method": "unranked",
+          "history": []
+        },
+        {
+          "id": "bd5460c3c286d58d7ba30ddd",
+          "name": "Evan Noble",
+          "position": "INF",
+          "role": "batting",
+          "baseline": null,
+          "score": null,
+          "method": "unranked",
+          "history": []
+        },
+        {
+          "id": "d6e4fc6b236365b4a6475617",
+          "name": "Harrison Falk",
+          "position": "OF",
+          "role": "batting",
+          "baseline": null,
+          "score": null,
+          "method": "unranked",
+          "history": []
+        },
+        {
+          "id": "24e3a87cadaa5db303c45fff",
+          "name": "Jake Hiromoto",
+          "position": "INF",
+          "role": "batting",
+          "baseline": null,
+          "score": null,
+          "method": "unranked",
+          "history": []
+        },
+        {
+          "id": "e307e773fe3228b7662f0575",
+          "name": "Jarren Sanderson",
+          "position": "UTL",
+          "role": "batting",
+          "baseline": null,
+          "score": null,
+          "method": "unranked",
+          "history": []
+        },
+        {
+          "id": "bed767c45b5b9615c4c9636b",
+          "name": "Jayden Garrison",
+          "position": "OF",
+          "role": "batting",
+          "baseline": null,
+          "score": null,
+          "method": "unranked",
+          "history": []
+        },
+        {
+          "id": "7333b25fa754439af5edfbbe",
+          "name": "Macen Collura",
+          "position": "INF",
+          "role": "batting",
+          "baseline": null,
+          "score": null,
+          "method": "unranked",
+          "history": []
+        },
+        {
+          "id": "0e1c4ff9f6588ba9ebf6df9c",
+          "name": "Matt Carrano",
+          "position": "C/INF",
+          "role": "batting",
+          "baseline": null,
+          "score": null,
+          "method": "unranked",
+          "history": []
+        },
+        {
+          "id": "951dbf069052278ad6c89cc1",
+          "name": "Trevor Busby",
+          "position": "INF/RHP",
+          "role": "batting",
+          "baseline": null,
+          "score": null,
+          "method": "unranked",
+          "history": []
+        },
+        {
+          "id": "e977a9b70c800182cbd6b517",
+          "name": "Zach Nagy",
+          "position": "INF",
+          "role": "batting",
+          "baseline": null,
+          "score": null,
+          "method": "unranked",
+          "history": []
+        },
+        {
+          "id": "21f5d9622d2e0ae77d20582e",
+          "name": "Adrian Valdez",
+          "position": "RHP",
+          "role": "pitching",
+          "baseline": null,
+          "score": null,
+          "method": "unranked",
+          "history": []
+        },
+        {
+          "id": "2b33f939c3eb4a18837a43fb",
+          "name": "Alan Gonzalez",
+          "position": "RHP",
+          "role": "pitching",
+          "baseline": null,
+          "score": null,
+          "method": "unranked",
+          "history": []
+        },
+        {
+          "id": "34acb12f59b0bc281df1bc29",
+          "name": "Alex Gomez",
+          "position": "RHP",
+          "role": "pitching",
+          "baseline": null,
+          "score": null,
+          "method": "unranked",
+          "history": []
+        },
+        {
+          "id": "f2afc733c7fe3b35f2a808c1",
+          "name": "Devin Morganfield",
+          "position": "RHP",
+          "role": "pitching",
+          "baseline": null,
+          "score": null,
+          "method": "unranked",
+          "history": []
+        },
+        {
+          "id": "ad7008b56f5db53112a8b2db",
+          "name": "Dylan Henson",
+          "position": "RHP",
+          "role": "pitching",
+          "baseline": null,
+          "score": null,
+          "method": "unranked",
+          "history": []
+        },
+        {
+          "id": "187a72de1dd455e15552a0f4",
+          "name": "Gabriel Larocque",
+          "position": "RHP",
+          "role": "pitching",
+          "baseline": null,
+          "score": null,
+          "method": "unranked",
+          "history": []
+        },
+        {
+          "id": "2806bbac0a1ef8d39a8f1cee",
+          "name": "Gino Rossi",
+          "position": "RHP",
+          "role": "pitching",
+          "baseline": null,
+          "score": null,
+          "method": "unranked",
+          "history": []
+        },
+        {
+          "id": "0bc734c0ed835d45f88a1073",
+          "name": "Isaac Hallam",
+          "position": "RHP",
+          "role": "pitching",
+          "baseline": null,
+          "score": null,
+          "method": "unranked",
+          "history": []
+        },
+        {
+          "id": "291a8eabfa6ed8d567e7daba",
+          "name": "Jake Andreas",
+          "position": "RHP",
+          "role": "pitching",
+          "baseline": null,
+          "score": null,
+          "method": "unranked",
+          "history": []
+        },
+        {
+          "id": "e2bc4951efda238e9a244d40",
+          "name": "Jake Hiner",
+          "position": "LHP",
+          "role": "pitching",
+          "baseline": null,
+          "score": null,
+          "method": "unranked",
+          "history": []
+        },
+        {
+          "id": "4a233b386e1b05b850f27436",
+          "name": "Lorent Hoti",
+          "position": "LHP",
+          "role": "pitching",
+          "baseline": null,
+          "score": null,
+          "method": "unranked",
+          "history": []
+        },
+        {
+          "id": "2ad26c795788e655a8dedc64",
+          "name": "Magnus Nelson",
+          "position": "RHP",
+          "role": "pitching",
+          "baseline": null,
+          "score": null,
+          "method": "unranked",
+          "history": []
+        },
+        {
+          "id": "75603078f9ba72ba5fa2e72a",
+          "name": "Nate Tichy",
+          "position": "RHP",
+          "role": "pitching",
+          "baseline": null,
+          "score": null,
+          "method": "unranked",
+          "history": []
+        },
+        {
+          "id": "ebd01819976a8d5522ab5700",
+          "name": "Nicolas O'Rourke",
+          "position": "LHP",
+          "role": "pitching",
+          "baseline": null,
+          "score": null,
+          "method": "unranked",
+          "history": []
+        },
+        {
+          "id": "daed8fa370598388cb6728dc",
+          "name": "Patrick Fernandez",
+          "position": "RHP",
+          "role": "pitching",
+          "baseline": null,
+          "score": null,
+          "method": "unranked",
+          "history": []
+        },
+        {
+          "id": "ed2adce403546d85c8898672",
+          "name": "Rowan Haynes",
+          "position": "LHP",
+          "role": "pitching",
+          "baseline": null,
+          "score": null,
+          "method": "unranked",
+          "history": []
+        },
+        {
+          "id": "661c1a2076dd838b37ff9c64",
+          "name": "Sebastian Alvarez",
+          "position": "RHP",
+          "role": "pitching",
+          "baseline": null,
+          "score": null,
+          "method": "unranked",
+          "history": []
+        },
+        {
+          "id": "951dbf069052278ad6c89cc1",
+          "name": "Trevor Busby",
+          "position": "INF/RHP",
+          "role": "pitching",
+          "baseline": null,
+          "score": null,
+          "method": "unranked",
+          "history": []
+        },
+        {
+          "id": "ad9bbe637cddb6ad19860f8f",
+          "name": "Will Grizzle",
+          "position": "RHP",
+          "role": "pitching",
+          "baseline": null,
+          "score": null,
+          "method": "unranked",
+          "history": []
+        }
+      ]
+    },
+    {
+      "id": "scu",
+      "name": "Santa Clara",
+      "baseline": 46.1,
+      "score": 46.1,
+      "method": "historical",
+      "history": [
+        {
+          "year": 2025,
+          "games": 50,
+          "wins": 20,
+          "losses": 30,
+          "ties": 0,
+          "score": 43.0,
+          "source": "https://wccsports.com/stats.aspx?path=baseball&year=2025"
+        },
+        {
+          "year": 2026,
+          "games": 54,
+          "wins": 25,
+          "losses": 29,
+          "ties": 0,
+          "score": 47.77,
+          "source": "https://wccsports.com/stats.aspx?path=baseball&year=2026"
+        }
+      ],
+      "roster_available": true,
+      "players": [
+        {
+          "id": "969d547bc0940d8f5497f362",
+          "name": "Will Anderson",
+          "position": "INF/OF",
+          "role": "batting",
+          "baseline": 52.26,
+          "score": 52.26,
+          "method": "historical",
+          "history": [
+            {
+              "year": 2026,
+              "score": 52.26,
+              "sample": 195,
+              "unit": "AB",
+              "source": "https://santaclarabroncos.com/sports/baseball/stats/2026"
+            }
+          ]
+        },
+        {
+          "id": "1aa9d400db7e1fae9fdc1c33",
+          "name": "Max Ross",
+          "position": "OF",
+          "role": "batting",
+          "baseline": 51.71,
+          "score": 51.71,
+          "method": "historical",
+          "history": [
+            {
+              "year": 2025,
+              "score": 46.61,
+              "sample": 139,
+              "unit": "AB",
+              "source": "https://santaclarabroncos.com/sports/baseball/stats/2025"
+            },
+            {
+              "year": 2026,
+              "score": 54.46,
+              "sample": 167,
+              "unit": "AB",
+              "source": "https://santaclarabroncos.com/sports/baseball/stats/2026"
+            }
+          ]
+        },
+        {
+          "id": "f80b054dec00cda3f93d3b8b",
+          "name": "Koen Carston",
+          "position": "C",
+          "role": "batting",
+          "baseline": 50.42,
+          "score": 50.42,
+          "method": "historical",
+          "history": [
+            {
+              "year": 2025,
+              "score": 50.42,
+              "sample": 48,
+              "unit": "AB",
+              "source": "https://santaclarabroncos.com/sports/baseball/stats/2025"
+            }
+          ]
+        },
+        {
+          "id": "55cb37f8aaeb9202e0303250",
+          "name": "Payton Lambert",
+          "position": "OF",
+          "role": "batting",
+          "baseline": 49.64,
+          "score": 49.64,
+          "method": "historical",
+          "history": [
+            {
+              "year": 2025,
+              "score": 51.0,
+              "sample": 33,
+              "unit": "AB",
+              "source": "https://santaclarabroncos.com/sports/baseball/stats/2025"
+            },
+            {
+              "year": 2026,
+              "score": 48.91,
+              "sample": 86,
+              "unit": "AB",
+              "source": "https://santaclarabroncos.com/sports/baseball/stats/2026"
+            }
+          ]
+        },
+        {
+          "id": "5d877d4dcc5d55f99d7b0772",
+          "name": "Luke DeVine",
+          "position": "OF",
+          "role": "batting",
+          "baseline": 49.3,
+          "score": 49.3,
+          "method": "historical",
+          "history": [
+            {
+              "year": 2025,
+              "score": 47.49,
+              "sample": 110,
+              "unit": "AB",
+              "source": "https://santaclarabroncos.com/sports/baseball/stats/2025"
+            },
+            {
+              "year": 2026,
+              "score": 50.27,
+              "sample": 156,
+              "unit": "AB",
+              "source": "https://santaclarabroncos.com/sports/baseball/stats/2026"
+            }
+          ]
+        },
+        {
+          "id": "eb9a1987cc8e1acad9defbfe",
+          "name": "Tate Medicoff",
+          "position": "INF/OF",
+          "role": "batting",
+          "baseline": 49.19,
+          "score": 49.19,
+          "method": "historical",
+          "history": [
+            {
+              "year": 2025,
+              "score": 50.39,
+              "sample": 100,
+              "unit": "AB",
+              "source": "https://santaclarabroncos.com/sports/baseball/stats/2025"
+            },
+            {
+              "year": 2026,
+              "score": 48.55,
+              "sample": 76,
+              "unit": "AB",
+              "source": "https://santaclarabroncos.com/sports/baseball/stats/2026"
+            }
+          ]
+        },
+        {
+          "id": "98a1e404d8086d9d229dacd5",
+          "name": "Mace Wheeler",
+          "position": "C",
+          "role": "batting",
+          "baseline": 45.48,
+          "score": 45.48,
+          "method": "historical",
+          "history": [
+            {
+              "year": 2026,
+              "score": 45.48,
+              "sample": 35,
+              "unit": "AB",
+              "source": "https://santaclarabroncos.com/sports/baseball/stats/2026"
+            }
+          ]
+        },
+        {
+          "id": "d21e577768f75c4820f5c50a",
+          "name": "Andrew Rayment",
+          "position": "OF",
+          "role": "batting",
+          "baseline": 43.47,
+          "score": 43.47,
+          "method": "historical",
+          "history": [
+            {
+              "year": 2025,
+              "score": 41.06,
+              "sample": 81,
+              "unit": "AB",
+              "source": "https://santaclarabroncos.com/sports/baseball/stats/2025"
+            },
+            {
+              "year": 2026,
+              "score": 44.76,
+              "sample": 132,
+              "unit": "AB",
+              "source": "https://santaclarabroncos.com/sports/baseball/stats/2026"
+            }
+          ]
+        },
+        {
+          "id": "4d13a5815fcd29e612b7fb52",
+          "name": "Waylon Walsh",
+          "position": "INF",
+          "role": "batting",
+          "baseline": 42.96,
+          "score": 42.96,
+          "method": "historical",
+          "history": [
+            {
+              "year": 2026,
+              "score": 42.96,
+              "sample": 106,
+              "unit": "AB",
+              "source": "https://santaclarabroncos.com/sports/baseball/stats/2026"
+            }
+          ]
+        },
+        {
+          "id": "51748264557390971a15bd84",
+          "name": "James Bose",
+          "position": "INF",
+          "role": "batting",
+          "baseline": 37.13,
+          "score": 37.13,
+          "method": "historical",
+          "history": [
+            {
+              "year": 2025,
+              "score": 37.13,
+              "sample": 70,
+              "unit": "AB",
+              "source": "https://lmulions.com/sports/baseball/stats/season/2025"
+            }
+          ]
+        },
+        {
+          "id": "9c2b75a0a8271fe149d0f49e",
+          "name": "Camden Sos",
+          "position": "INF",
+          "role": "batting",
+          "baseline": 32.22,
+          "score": 32.22,
+          "method": "historical",
+          "history": [
+            {
+              "year": 2026,
+              "score": 32.22,
+              "sample": 96,
+              "unit": "AB",
+              "source": "https://santaclarabroncos.com/sports/baseball/stats/2026"
+            }
+          ]
+        },
+        {
+          "id": "2fbbb70ddbc3e20fbffd7a2e",
+          "name": "Bryant Viskovich",
+          "position": "OF",
+          "role": "batting",
+          "baseline": null,
+          "score": null,
+          "method": "unranked",
+          "history": []
+        },
+        {
+          "id": "fe0f10bd547be8f98273a621",
+          "name": "Cameron Davidson",
+          "position": "INF",
+          "role": "batting",
+          "baseline": null,
+          "score": null,
+          "method": "unranked",
+          "history": []
+        },
+        {
+          "id": "9c51c8911b84b07d9df7815b",
+          "name": "Ethan Price",
+          "position": "OF",
+          "role": "batting",
+          "baseline": null,
+          "score": null,
+          "method": "unranked",
+          "history": []
+        },
+        {
+          "id": "8dddea15795f11bee9903650",
+          "name": "Gilbert Roth",
+          "position": "C",
+          "role": "batting",
+          "baseline": null,
+          "score": null,
+          "method": "unranked",
+          "history": []
+        },
+        {
+          "id": "332480322896a343938f6a22",
+          "name": "Gino Cappellazzo",
+          "position": "C/UTIL",
+          "role": "batting",
+          "baseline": null,
+          "score": null,
+          "method": "unranked",
+          "history": []
+        },
+        {
+          "id": "e0930395c3f10a4795d60dec",
+          "name": "Hunter Fujimoto",
+          "position": "OF",
+          "role": "batting",
+          "baseline": null,
+          "score": null,
+          "method": "unranked",
+          "history": []
+        },
+        {
+          "id": "0c4de7a00de7e028a25bc67c",
+          "name": "Jacob Freer",
+          "position": "INF",
+          "role": "batting",
+          "baseline": null,
+          "score": null,
+          "method": "unranked",
+          "history": []
+        },
+        {
+          "id": "c5dda3099bf6df082f7c5d67",
+          "name": "Joaquin Scholer",
+          "position": "INF/OF",
+          "role": "batting",
+          "baseline": null,
+          "score": null,
+          "method": "unranked",
+          "history": []
+        },
+        {
+          "id": "b333845f35c696a9b3818d90",
+          "name": "Nico Pollioni",
+          "position": "C/UTIL",
+          "role": "batting",
+          "baseline": null,
+          "score": null,
+          "method": "unranked",
+          "history": []
+        },
+        {
+          "id": "c4a4052651921cb842ee0c65",
+          "name": "Russ Filter",
+          "position": "INF/C",
+          "role": "batting",
+          "baseline": null,
+          "score": null,
+          "method": "unranked",
+          "history": []
+        },
+        {
+          "id": "2d01b48cd9a900c85c83a947",
+          "name": "Ryan Hubbard",
+          "position": "C/UTIL",
+          "role": "batting",
+          "baseline": null,
+          "score": null,
+          "method": "unranked",
+          "history": []
+        },
+        {
+          "id": "47925ea75f99c7a4bfadfa2f",
+          "name": "Trevor Banning",
+          "position": "RHP/INF",
+          "role": "batting",
+          "baseline": null,
+          "score": null,
+          "method": "unranked",
+          "history": []
+        },
+        {
+          "id": "47925ea75f99c7a4bfadfa2f",
+          "name": "Trevor Banning",
+          "position": "RHP/INF",
+          "role": "pitching",
+          "baseline": 54.94,
+          "score": 54.94,
+          "method": "historical",
+          "history": [
+            {
+              "year": 2026,
+              "score": 54.94,
+              "sample": 47,
+              "unit": "outs",
+              "source": "https://santaclarabroncos.com/sports/baseball/stats/2026"
+            }
+          ]
+        },
+        {
+          "id": "a114164669907a4e56717679",
+          "name": "Garret Plata",
+          "position": "LHP",
+          "role": "pitching",
+          "baseline": 54.41,
+          "score": 54.41,
+          "method": "historical",
+          "history": [
+            {
+              "year": 2025,
+              "score": 48.29,
+              "sample": 114,
+              "unit": "outs",
+              "source": "https://smcgaels.com/sports/baseball/stats/2025"
+            },
+            {
+              "year": 2026,
+              "score": 57.7,
+              "sample": 228,
+              "unit": "outs",
+              "source": "https://pacifictigers.com/sports/baseball/stats/2026"
+            }
+          ]
+        },
+        {
+          "id": "ed74c28ea3a3894004a18173",
+          "name": "Jace Gillmore",
+          "position": "RHP",
+          "role": "pitching",
+          "baseline": 51.71,
+          "score": 51.71,
+          "method": "historical",
+          "history": [
+            {
+              "year": 2025,
+              "score": 42.98,
+              "sample": 67,
+              "unit": "outs",
+              "source": "https://santaclarabroncos.com/sports/baseball/stats/2025"
+            },
+            {
+              "year": 2026,
+              "score": 56.41,
+              "sample": 197,
+              "unit": "outs",
+              "source": "https://santaclarabroncos.com/sports/baseball/stats/2026"
+            }
+          ]
+        },
+        {
+          "id": "9b91f0de28d8ba666071e845",
+          "name": "Vincent Braga",
+          "position": "RHP",
+          "role": "pitching",
+          "baseline": 50.71,
+          "score": 50.71,
+          "method": "historical",
+          "history": [
+            {
+              "year": 2026,
+              "score": 50.71,
+              "sample": 58,
+              "unit": "outs",
+              "source": "https://santaclarabroncos.com/sports/baseball/stats/2026"
+            }
+          ]
+        },
+        {
+          "id": "218488796314b1f87685696d",
+          "name": "RJ Meyn",
+          "position": "LHP",
+          "role": "pitching",
+          "baseline": 50.18,
+          "score": 50.18,
+          "method": "historical",
+          "history": [
+            {
+              "year": 2025,
+              "score": 46.78,
+              "sample": 80,
+              "unit": "outs",
+              "source": "https://santaclarabroncos.com/sports/baseball/stats/2025"
+            },
+            {
+              "year": 2026,
+              "score": 52.01,
+              "sample": 130,
+              "unit": "outs",
+              "source": "https://santaclarabroncos.com/sports/baseball/stats/2026"
+            }
+          ]
+        },
+        {
+          "id": "f1da64375076454dfcc18e06",
+          "name": "Nick Chow",
+          "position": "RHP",
+          "role": "pitching",
+          "baseline": 50.03,
+          "score": 50.03,
+          "method": "historical",
+          "history": [
+            {
+              "year": 2026,
+              "score": 50.03,
+              "sample": 71,
+              "unit": "outs",
+              "source": "https://santaclarabroncos.com/sports/baseball/stats/2026"
+            }
+          ]
+        },
+        {
+          "id": "a994a00f4e959bea8a2a25c5",
+          "name": "Tyler Alleman",
+          "position": "RHP",
+          "role": "pitching",
+          "baseline": 44.79,
+          "score": 44.79,
+          "method": "historical",
+          "history": [
+            {
+              "year": 2025,
+              "score": 32.48,
+              "sample": 57,
+              "unit": "outs",
+              "source": "https://santaclarabroncos.com/sports/baseball/stats/2025"
+            },
+            {
+              "year": 2026,
+              "score": 51.42,
+              "sample": 105,
+              "unit": "outs",
+              "source": "https://santaclarabroncos.com/sports/baseball/stats/2026"
+            }
+          ]
+        },
+        {
+          "id": "4f9d66d56fa559a59e0560f7",
+          "name": "Andrew Habermann",
+          "position": "RHP",
+          "role": "pitching",
+          "baseline": 40.44,
+          "score": 40.44,
+          "method": "historical",
+          "history": [
+            {
+              "year": 2025,
+              "score": 47.77,
+              "sample": 78,
+              "unit": "outs",
+              "source": "https://santaclarabroncos.com/sports/baseball/stats/2025"
+            },
+            {
+              "year": 2026,
+              "score": 36.49,
+              "sample": 49,
+              "unit": "outs",
+              "source": "https://santaclarabroncos.com/sports/baseball/stats/2026"
+            }
+          ]
+        },
+        {
+          "id": "04c6093d69c2f5355f8e2d90",
+          "name": "Jackson Cook",
+          "position": "RHP",
+          "role": "pitching",
+          "baseline": 40.4,
+          "score": 40.4,
+          "method": "historical",
+          "history": [
+            {
+              "year": 2026,
+              "score": 40.4,
+              "sample": 86,
+              "unit": "outs",
+              "source": "https://santaclarabroncos.com/sports/baseball/stats/2026"
+            }
+          ]
+        },
+        {
+          "id": "d79b77e52248736fa0191478",
+          "name": "Brody Edmonds",
+          "position": "RHP",
+          "role": "pitching",
+          "baseline": null,
+          "score": null,
+          "method": "unranked",
+          "history": []
+        },
+        {
+          "id": "cb90b2bd31a8d810ca7e8a3a",
+          "name": "Chase Ruden",
+          "position": "RHP",
+          "role": "pitching",
+          "baseline": null,
+          "score": null,
+          "method": "unranked",
+          "history": []
+        },
+        {
+          "id": "607406327362982f3b149a60",
+          "name": "Christian Duarte",
+          "position": "LHP",
+          "role": "pitching",
+          "baseline": null,
+          "score": null,
+          "method": "unranked",
+          "history": []
+        },
+        {
+          "id": "5eee9be7c229ac9f4ba17313",
+          "name": "Dashiell Story",
+          "position": "LHP",
+          "role": "pitching",
+          "baseline": null,
+          "score": null,
+          "method": "unranked",
+          "history": []
+        },
+        {
+          "id": "22b5b960a0d0f8df4d85c403",
+          "name": "Jack Lazark",
+          "position": "RHP",
+          "role": "pitching",
+          "baseline": null,
+          "score": null,
+          "method": "unranked",
+          "history": []
+        },
+        {
+          "id": "18dcdfefa699769e7a16ce17",
+          "name": "Jack Moseley",
+          "position": "RHP",
+          "role": "pitching",
+          "baseline": null,
+          "score": null,
+          "method": "unranked",
+          "history": []
+        },
+        {
+          "id": "a67d8b7fc879e002f64473f3",
+          "name": "Jimmy Gunn",
+          "position": "LHP",
+          "role": "pitching",
+          "baseline": null,
+          "score": null,
+          "method": "unranked",
+          "history": []
+        },
+        {
+          "id": "8981bab21c6199b6337a7f23",
+          "name": "Joey Halter",
+          "position": "RHP",
+          "role": "pitching",
+          "baseline": null,
+          "score": null,
+          "method": "unranked",
+          "history": []
+        },
+        {
+          "id": "fc6e5ac525e5dfe7972bc005",
+          "name": "Matthew Anderson",
+          "position": "RHP",
+          "role": "pitching",
+          "baseline": null,
+          "score": null,
+          "method": "unranked",
+          "history": []
+        },
+        {
+          "id": "a8b2f11879094b6b096cce32",
+          "name": "Max Reimers",
+          "position": "RHP",
+          "role": "pitching",
+          "baseline": null,
+          "score": null,
+          "method": "unranked",
+          "history": []
+        },
+        {
+          "id": "1e5590fffee1154e67e9ead3",
+          "name": "Max Snakenborg",
+          "position": "RHP",
+          "role": "pitching",
+          "baseline": null,
+          "score": null,
+          "method": "unranked",
+          "history": []
+        },
+        {
+          "id": "3c61bcfbf1673a28ac9b1b32",
+          "name": "Nathan Huy",
+          "position": "LHP",
+          "role": "pitching",
+          "baseline": null,
+          "score": null,
+          "method": "unranked",
+          "history": []
+        },
+        {
+          "id": "4e23bbe403b3c90cf32844d7",
+          "name": "Robert Aivazian",
+          "position": "RHP",
+          "role": "pitching",
+          "baseline": null,
+          "score": null,
+          "method": "unranked",
+          "history": []
+        },
+        {
+          "id": "213bffe0df00583821726c26",
+          "name": "Tate Gargasz",
+          "position": "RHP",
+          "role": "pitching",
+          "baseline": null,
+          "score": null,
+          "method": "unranked",
+          "history": []
+        },
+        {
+          "id": "35b8c5081e0d9bd3cd932098",
+          "name": "Tyler Rogers",
+          "position": "RHP",
+          "role": "pitching",
+          "baseline": null,
+          "score": null,
+          "method": "unranked",
+          "history": []
+        }
+      ]
+    },
+    {
+      "id": "usd",
+      "name": "San Diego",
+      "baseline": 44.37,
+      "score": 44.37,
+      "method": "historical",
+      "history": [
+        {
+          "year": 2025,
+          "games": 58,
+          "wins": 28,
+          "losses": 30,
+          "ties": 0,
+          "score": 48.54,
+          "source": "https://wccsports.com/stats.aspx?path=baseball&year=2025"
+        },
+        {
+          "year": 2026,
+          "games": 51,
+          "wins": 20,
+          "losses": 30,
+          "ties": 1,
+          "score": 42.13,
+          "source": "https://wccsports.com/stats.aspx?path=baseball&year=2026"
+        }
+      ],
+      "roster_available": true,
+      "players": [
+        {
+          "id": "052b4339460cec7af8b92872",
+          "name": "CJ Moran",
+          "position": "UTIL",
+          "role": "batting",
+          "baseline": 58.72,
+          "score": 58.72,
+          "method": "historical",
+          "history": [
+            {
+              "year": 2026,
+              "score": 58.72,
+              "sample": 209,
+              "unit": "AB",
+              "source": "https://usdtoreros.com/sports/baseball/stats/2026"
+            }
+          ]
+        },
+        {
+          "id": "04d072e3a2c789ba7426d134",
+          "name": "Adrian Beltre Jr.",
+          "position": "INF/RHP",
+          "role": "batting",
+          "baseline": 51.94,
+          "score": 51.94,
+          "method": "historical",
+          "history": [
+            {
+              "year": 2025,
+              "score": 51.94,
+              "sample": 144,
+              "unit": "AB",
+              "source": "https://usdtoreros.com/sports/baseball/stats/2025"
+            }
+          ]
+        },
+        {
+          "id": "37f01a51d59496908c753e2f",
+          "name": "Phoenix Brant",
+          "position": "OF/RHP",
+          "role": "batting",
+          "baseline": 51.14,
+          "score": 51.14,
+          "method": "historical",
+          "history": [
+            {
+              "year": 2026,
+              "score": 51.14,
+              "sample": 93,
+              "unit": "AB",
+              "source": "https://usdtoreros.com/sports/baseball/stats/2026"
+            }
+          ]
+        },
+        {
+          "id": "b4207fd2d9f23b8121dbaaf8",
+          "name": "Diego Gonzalez",
+          "position": "INF",
+          "role": "batting",
+          "baseline": 49.86,
+          "score": 49.86,
+          "method": "historical",
+          "history": [
+            {
+              "year": 2026,
+              "score": 49.86,
+              "sample": 127,
+              "unit": "AB",
+              "source": "https://usdtoreros.com/sports/baseball/stats/2026"
+            }
+          ]
+        },
+        {
+          "id": "2dcd2c84122ee5a941628c19",
+          "name": "Akanni Owodunni",
+          "position": "C",
+          "role": "batting",
+          "baseline": null,
+          "score": null,
+          "method": "unranked",
+          "history": []
+        },
+        {
+          "id": "2a41b90ae0ea6375a92bc301",
+          "name": "Beau Friesen",
+          "position": "OF/RHP",
+          "role": "batting",
+          "baseline": null,
+          "score": null,
+          "method": "unranked",
+          "history": []
+        },
+        {
+          "id": "33d73f0c6feeb923e030ee84",
+          "name": "Charlie Rogan",
+          "position": "1B",
+          "role": "batting",
+          "baseline": null,
+          "score": null,
+          "method": "unranked",
+          "history": []
+        },
+        {
+          "id": "f3781a53013515bba18e9620",
+          "name": "Chase Marlow",
+          "position": "UTIL",
+          "role": "batting",
+          "baseline": null,
+          "score": null,
+          "method": "unranked",
+          "history": []
+        },
+        {
+          "id": "6e7260395f4a866882a16d6d",
+          "name": "Colton Christman",
+          "position": "LHP/OF",
+          "role": "batting",
+          "baseline": null,
+          "score": null,
+          "method": "unranked",
+          "history": []
+        },
+        {
+          "id": "a8576e63640d98d588ff6cc0",
+          "name": "David Mysza",
+          "position": "INF",
+          "role": "batting",
+          "baseline": null,
+          "score": null,
+          "method": "unranked",
+          "history": []
+        },
+        {
+          "id": "01db3c99526bbf24260c8556",
+          "name": "Devin Simonton",
+          "position": "INF",
+          "role": "batting",
+          "baseline": null,
+          "score": null,
+          "method": "unranked",
+          "history": []
+        },
+        {
+          "id": "6220c48e563232aeb29793f3",
+          "name": "Gabe Miranda",
+          "position": "OF",
+          "role": "batting",
+          "baseline": null,
+          "score": null,
+          "method": "unranked",
+          "history": []
+        },
+        {
+          "id": "61f20fd7d5663ca16ace8c1e",
+          "name": "Hudson Hall",
+          "position": "C",
+          "role": "batting",
+          "baseline": null,
+          "score": null,
+          "method": "unranked",
+          "history": []
+        },
+        {
+          "id": "9880cd8d90696450a131f685",
+          "name": "Jackson Forbes",
+          "position": "INF",
+          "role": "batting",
+          "baseline": null,
+          "score": null,
+          "method": "unranked",
+          "history": []
+        },
+        {
+          "id": "f79899a746b4a5a49d7b7a6c",
+          "name": "Jordan Walczykowski",
+          "position": "OF",
+          "role": "batting",
+          "baseline": null,
+          "score": null,
+          "method": "unranked",
+          "history": []
+        },
+        {
+          "id": "c8ae8a216421566d585fe1ab",
+          "name": "Justin Heffler",
+          "position": "OF",
+          "role": "batting",
+          "baseline": null,
+          "score": null,
+          "method": "unranked",
+          "history": []
+        },
+        {
+          "id": "a0133de8b2c0ad35d9f505ab",
+          "name": "Kyle Becker",
+          "position": "OF",
+          "role": "batting",
+          "baseline": null,
+          "score": null,
+          "method": "unranked",
+          "history": []
+        },
+        {
+          "id": "c32e50063a0535181c357036",
+          "name": "Logan Brooks",
+          "position": "UTIL",
+          "role": "batting",
+          "baseline": null,
+          "score": null,
+          "method": "unranked",
+          "history": []
+        },
+        {
+          "id": "0b08252cc329bf683dac79e0",
+          "name": "Maddox Ponsford",
+          "position": "INF",
+          "role": "batting",
+          "baseline": null,
+          "score": null,
+          "method": "unranked",
+          "history": []
+        },
+        {
+          "id": "2f5fa07a3f33272b85d07a04",
+          "name": "Owen Rodgers",
+          "position": "C",
+          "role": "batting",
+          "baseline": null,
+          "score": null,
+          "method": "unranked",
+          "history": []
+        },
+        {
+          "id": "10742d2dd2aae270c3338b6d",
+          "name": "Porter Rovin",
+          "position": "LHP",
+          "role": "pitching",
+          "baseline": 49.4,
+          "score": 49.4,
+          "method": "historical",
+          "history": [
+            {
+              "year": 2025,
+              "score": 48.54,
+              "sample": 145,
+              "unit": "outs",
+              "source": "https://usdtoreros.com/sports/baseball/stats/2025"
+            },
+            {
+              "year": 2026,
+              "score": 49.86,
+              "sample": 76,
+              "unit": "outs",
+              "source": "https://usdtoreros.com/sports/baseball/stats/2026"
+            }
+          ]
+        },
+        {
+          "id": "ea0626c14a8318210935c56b",
+          "name": "Chaz McRoberts",
+          "position": "RHP",
+          "role": "pitching",
+          "baseline": 45.84,
+          "score": 45.84,
+          "method": "historical",
+          "history": [
+            {
+              "year": 2026,
+              "score": 45.84,
+              "sample": 68,
+              "unit": "outs",
+              "source": "https://usdtoreros.com/sports/baseball/stats/2026"
+            }
+          ]
+        },
+        {
+          "id": "9e21681f58787e0a136888de",
+          "name": "Caleb Sebek",
+          "position": "RHP",
+          "role": "pitching",
+          "baseline": 36.77,
+          "score": 36.77,
+          "method": "historical",
+          "history": [
+            {
+              "year": 2026,
+              "score": 36.77,
+              "sample": 96,
+              "unit": "outs",
+              "source": "https://usdtoreros.com/sports/baseball/stats/2026"
+            }
+          ]
+        },
+        {
+          "id": "e2bbfd567a8bc2cdea5b64a6",
+          "name": "Kyle Bade",
+          "position": "LHP",
+          "role": "pitching",
+          "baseline": 32.31,
+          "score": 32.31,
+          "method": "historical",
+          "history": [
+            {
+              "year": 2026,
+              "score": 32.31,
+              "sample": 111,
+              "unit": "outs",
+              "source": "https://usdtoreros.com/sports/baseball/stats/2026"
+            }
+          ]
+        },
+        {
+          "id": "04d072e3a2c789ba7426d134",
+          "name": "Adrian Beltre Jr.",
+          "position": "INF/RHP",
+          "role": "pitching",
+          "baseline": null,
+          "score": null,
+          "method": "unranked",
+          "history": []
+        },
+        {
+          "id": "908e041689e7ec5b9ace9153",
+          "name": "Alessandro Castro",
+          "position": "LHP",
+          "role": "pitching",
+          "baseline": null,
+          "score": null,
+          "method": "unranked",
+          "history": []
+        },
+        {
+          "id": "7815b40e3a3e29d83713c2f1",
+          "name": "Andrew Padova",
+          "position": "RHP",
+          "role": "pitching",
+          "baseline": null,
+          "score": null,
+          "method": "unranked",
+          "history": []
+        },
+        {
+          "id": "2a41b90ae0ea6375a92bc301",
+          "name": "Beau Friesen",
+          "position": "OF/RHP",
+          "role": "pitching",
+          "baseline": null,
+          "score": null,
+          "method": "unranked",
+          "history": []
+        },
+        {
+          "id": "6e7260395f4a866882a16d6d",
+          "name": "Colton Christman",
+          "position": "LHP/OF",
+          "role": "pitching",
+          "baseline": null,
+          "score": null,
+          "method": "unranked",
+          "history": []
+        },
+        {
+          "id": "82bd95caa7b0e15f3868b759",
+          "name": "Dane Leblanc",
+          "position": "RHP",
+          "role": "pitching",
+          "baseline": null,
+          "score": null,
+          "method": "unranked",
+          "history": []
+        },
+        {
+          "id": "a23e12fc505a2f18e66facf0",
+          "name": "Hunter Weller",
+          "position": "RHP",
+          "role": "pitching",
+          "baseline": null,
+          "score": null,
+          "method": "unranked",
+          "history": []
+        },
+        {
+          "id": "d7d81056f4f2eb0b3920ace7",
+          "name": "Jack McGuire",
+          "position": "RHP",
+          "role": "pitching",
+          "baseline": null,
+          "score": null,
+          "method": "unranked",
+          "history": []
+        },
+        {
+          "id": "7794f2f00555f4fc4c3b887b",
+          "name": "Jake Robbins",
+          "position": "RHP",
+          "role": "pitching",
+          "baseline": null,
+          "score": null,
+          "method": "unranked",
+          "history": []
+        },
+        {
+          "id": "2aa0f92f48a8f72844e26d00",
+          "name": "John Lisec",
+          "position": "RHP",
+          "role": "pitching",
+          "baseline": null,
+          "score": null,
+          "method": "unranked",
+          "history": []
+        },
+        {
+          "id": "cdf5d597fb6a70477ceeb4da",
+          "name": "Lucas Shannon",
+          "position": "RHP",
+          "role": "pitching",
+          "baseline": null,
+          "score": null,
+          "method": "unranked",
+          "history": []
+        },
+        {
+          "id": "850bc320e5906dc11442a0eb",
+          "name": "Luke Ulrich",
+          "position": "RHP",
+          "role": "pitching",
+          "baseline": null,
+          "score": null,
+          "method": "unranked",
+          "history": []
+        },
+        {
+          "id": "3ca606a2340397d7114fc0f1",
+          "name": "Max Tello",
+          "position": "RHP",
+          "role": "pitching",
+          "baseline": null,
+          "score": null,
+          "method": "unranked",
+          "history": []
+        },
+        {
+          "id": "71520383fef85984bb9e55ce",
+          "name": "Murdoch Taylor",
+          "position": "RHP",
+          "role": "pitching",
+          "baseline": null,
+          "score": null,
+          "method": "unranked",
+          "history": []
+        },
+        {
+          "id": "37f01a51d59496908c753e2f",
+          "name": "Phoenix Brant",
+          "position": "OF/RHP",
+          "role": "pitching",
+          "baseline": null,
+          "score": null,
+          "method": "unranked",
+          "history": []
+        },
+        {
+          "id": "15d49713c11b4ad4731c9cbc",
+          "name": "Ryan Hughes",
+          "position": "RHP",
+          "role": "pitching",
+          "baseline": null,
+          "score": null,
+          "method": "unranked",
+          "history": []
+        },
+        {
+          "id": "323366db6d4c2d0ac4f97166",
+          "name": "Wade Thewes",
+          "position": "RHP",
+          "role": "pitching",
+          "baseline": null,
+          "score": null,
+          "method": "unranked",
+          "history": []
+        }
+      ]
+    },
+    {
+      "id": "pac",
+      "name": "Pacific",
+      "baseline": 42.81,
+      "score": 42.81,
+      "method": "historical",
+      "history": [
+        {
+          "year": 2025,
+          "games": 56,
+          "wins": 20,
+          "losses": 36,
+          "ties": 0,
+          "score": 37.38,
+          "source": "https://wccsports.com/stats.aspx?path=baseball&year=2025"
+        },
+        {
+          "year": 2026,
+          "games": 55,
+          "wins": 24,
+          "losses": 30,
+          "ties": 1,
+          "score": 45.74,
+          "source": "https://wccsports.com/stats.aspx?path=baseball&year=2026"
+        }
+      ],
+      "roster_available": true,
+      "players": [
+        {
+          "id": "6f5d8dd492792b1ca8b37757",
+          "name": "JT Shank",
+          "position": "OF",
+          "role": "batting",
+          "baseline": 56.07,
+          "score": 56.07,
+          "method": "historical",
+          "history": [
+            {
+              "year": 2026,
+              "score": 56.07,
+              "sample": 170,
+              "unit": "AB",
+              "source": "https://pacifictigers.com/sports/baseball/stats/2026"
+            }
+          ]
+        },
+        {
+          "id": "2d022bdcf5ffbc49d30830c9",
+          "name": "Diego Davis",
+          "position": "C/UT",
+          "role": "batting",
+          "baseline": 51.58,
+          "score": 51.58,
+          "method": "historical",
+          "history": [
+            {
+              "year": 2025,
+              "score": 53.36,
+              "sample": 143,
+              "unit": "AB",
+              "source": "https://pacifictigers.com/sports/baseball/stats/2025"
+            },
+            {
+              "year": 2026,
+              "score": 50.62,
+              "sample": 129,
+              "unit": "AB",
+              "source": "https://pacifictigers.com/sports/baseball/stats/2026"
+            }
+          ]
+        },
+        {
+          "id": "5f8f723df5cfbdba1403f7fd",
+          "name": "Derek Bartram",
+          "position": "RF",
+          "role": "batting",
+          "baseline": 47.9,
+          "score": 47.9,
+          "method": "historical",
+          "history": [
+            {
+              "year": 2026,
+              "score": 47.9,
+              "sample": 71,
+              "unit": "AB",
+              "source": "https://pacifictigers.com/sports/baseball/stats/2026"
+            }
+          ]
+        },
+        {
+          "id": "65342b96b86c879ea0915762",
+          "name": "Andrew Sloan",
+          "position": "C",
+          "role": "batting",
+          "baseline": 47.22,
+          "score": 47.22,
+          "method": "historical",
+          "history": [
+            {
+              "year": 2025,
+              "score": 51.26,
+              "sample": 130,
+              "unit": "AB",
+              "source": "https://pacifictigers.com/sports/baseball/stats/2025"
+            },
+            {
+              "year": 2026,
+              "score": 45.05,
+              "sample": 41,
+              "unit": "AB",
+              "source": "https://pacifictigers.com/sports/baseball/stats/2026"
+            }
+          ]
+        },
+        {
+          "id": "fb2eaf5d94eac2d393e22a0f",
+          "name": "Peyton Richards",
+          "position": "OF",
+          "role": "batting",
+          "baseline": 42.42,
+          "score": 42.42,
+          "method": "historical",
+          "history": [
+            {
+              "year": 2026,
+              "score": 42.42,
+              "sample": 37,
+              "unit": "AB",
+              "source": "https://pacifictigers.com/sports/baseball/stats/2026"
+            }
+          ]
+        },
+        {
+          "id": "745f444420f5178c1f21e838",
+          "name": "Dylan Westbrook",
+          "position": "OF/RHP",
+          "role": "batting",
+          "baseline": null,
+          "score": null,
+          "method": "unranked",
+          "history": []
+        },
+        {
+          "id": "6ba15f27b7cc4160ae16fabf",
+          "name": "Hank Hansen",
+          "position": "UTL",
+          "role": "batting",
+          "baseline": null,
+          "score": null,
+          "method": "unranked",
+          "history": []
+        },
+        {
+          "id": "99f20852dd5bf86743957810",
+          "name": "Logan Drummond",
+          "position": "LHP",
+          "role": "batting",
+          "baseline": null,
+          "score": null,
+          "method": "unranked",
+          "history": []
+        },
+        {
+          "id": "af86a51b27095d532c3313a8",
+          "name": "Luke Haney",
+          "position": "UTL",
+          "role": "batting",
+          "baseline": null,
+          "score": null,
+          "method": "unranked",
+          "history": []
+        },
+        {
+          "id": "9bf1350ca672f2cb0b453058",
+          "name": "Mike Santos-LaPlaca",
+          "position": "INF/C",
+          "role": "batting",
+          "baseline": null,
+          "score": null,
+          "method": "unranked",
+          "history": []
+        },
+        {
+          "id": "7f9850bed8d83362c6458dcc",
+          "name": "Nico Rodriguez",
+          "position": "INF",
+          "role": "batting",
+          "baseline": null,
+          "score": null,
+          "method": "unranked",
+          "history": []
+        },
+        {
+          "id": "b917ca944cb2776621979e97",
+          "name": "Yariel Rodriguez",
+          "position": "INF",
+          "role": "batting",
+          "baseline": null,
+          "score": null,
+          "method": "unranked",
+          "history": []
+        },
+        {
+          "id": "b92cf34e034f7fc8c9ed3d8c",
+          "name": "Zach Todd",
+          "position": "RHP",
+          "role": "pitching",
+          "baseline": 56.9,
+          "score": 56.9,
+          "method": "historical",
+          "history": [
+            {
+              "year": 2026,
+              "score": 56.9,
+              "sample": 245,
+              "unit": "outs",
+              "source": "https://pacifictigers.com/sports/baseball/stats/2026"
+            }
+          ]
+        },
+        {
+          "id": "cff053077454023a50635bac",
+          "name": "Connor Raridan",
+          "position": "RHP",
+          "role": "pitching",
+          "baseline": 42.9,
+          "score": 42.9,
+          "method": "historical",
+          "history": [
+            {
+              "year": 2026,
+              "score": 42.9,
+              "sample": 113,
+              "unit": "outs",
+              "source": "https://pacifictigers.com/sports/baseball/stats/2026"
+            }
+          ]
+        },
+        {
+          "id": "4879cc475e7a70f6236843a3",
+          "name": "Justin Iglesias",
+          "position": "RHP",
+          "role": "pitching",
+          "baseline": 42.45,
+          "score": 42.45,
+          "method": "historical",
+          "history": [
+            {
+              "year": 2025,
+              "score": 42.45,
+              "sample": 75,
+              "unit": "outs",
+              "source": "https://pacifictigers.com/sports/baseball/stats/2025"
+            }
+          ]
+        },
+        {
+          "id": "df9f3ef2860d5e4593594ba6",
+          "name": "Regan Carter",
+          "position": "RHP",
+          "role": "pitching",
+          "baseline": 42.12,
+          "score": 42.12,
+          "method": "historical",
+          "history": [
+            {
+              "year": 2025,
+              "score": 47.18,
+              "sample": 145,
+              "unit": "outs",
+              "source": "https://pacifictigers.com/sports/baseball/stats/2025"
+            },
+            {
+              "year": 2026,
+              "score": 39.4,
+              "sample": 105,
+              "unit": "outs",
+              "source": "https://pacifictigers.com/sports/baseball/stats/2026"
+            }
+          ]
+        },
+        {
+          "id": "b9acecdee9193a6b9ff658d9",
+          "name": "Bryce Cruz",
+          "position": "RHP",
+          "role": "pitching",
+          "baseline": 39.57,
+          "score": 39.57,
+          "method": "historical",
+          "history": [
+            {
+              "year": 2025,
+              "score": 39.57,
+              "sample": 58,
+              "unit": "outs",
+              "source": "https://pacifictigers.com/sports/baseball/stats/2025"
+            }
+          ]
+        },
+        {
+          "id": "ef85d8bc2ea348fb38e0dba7",
+          "name": "Liam Smith",
+          "position": "RHP",
+          "role": "pitching",
+          "baseline": 35.25,
+          "score": 35.25,
+          "method": "historical",
+          "history": [
+            {
+              "year": 2026,
+              "score": 35.25,
+              "sample": 137,
+              "unit": "outs",
+              "source": "https://pacifictigers.com/sports/baseball/stats/2026"
+            }
+          ]
+        },
+        {
+          "id": "8dcba39bebd545b3d577ea18",
+          "name": "Dylan McShane",
+          "position": "RHP",
+          "role": "pitching",
+          "baseline": null,
+          "score": null,
+          "method": "unranked",
+          "history": []
+        },
+        {
+          "id": "745f444420f5178c1f21e838",
+          "name": "Dylan Westbrook",
+          "position": "OF/RHP",
+          "role": "pitching",
+          "baseline": null,
+          "score": null,
+          "method": "unranked",
+          "history": []
+        },
+        {
+          "id": "05f08f9ab9e21f5e304da34b",
+          "name": "Elias Valdez",
+          "position": "RHP",
+          "role": "pitching",
+          "baseline": null,
+          "score": null,
+          "method": "unranked",
+          "history": []
+        },
+        {
+          "id": "b612024a376892b37197c332",
+          "name": "Jaren Ekkelboom",
+          "position": "RHP",
+          "role": "pitching",
+          "baseline": null,
+          "score": null,
+          "method": "unranked",
+          "history": []
+        },
+        {
+          "id": "99f20852dd5bf86743957810",
+          "name": "Logan Drummond",
+          "position": "LHP",
+          "role": "pitching",
+          "baseline": null,
+          "score": null,
+          "method": "unranked",
+          "history": []
+        },
+        {
+          "id": "fb77091fd697cb151f1a057d",
+          "name": "Matt Ludeman",
+          "position": "RHP",
+          "role": "pitching",
+          "baseline": null,
+          "score": null,
+          "method": "unranked",
+          "history": []
+        },
+        {
+          "id": "9bbb99cc655fdfe251427648",
+          "name": "Max Goldberg",
+          "position": "LHP",
+          "role": "pitching",
+          "baseline": null,
+          "score": null,
+          "method": "unranked",
+          "history": []
+        }
+      ]
+    },
+    {
+      "id": "sea",
+      "name": "Seattle U",
+      "baseline": 40.06,
+      "score": 40.06,
+      "method": "historical",
+      "history": [
+        {
+          "year": 2026,
+          "games": 48,
+          "wins": 18,
+          "losses": 30,
+          "ties": 0,
+          "score": 40.06,
+          "source": "https://wccsports.com/stats.aspx?path=baseball&year=2026"
+        }
+      ],
+      "roster_available": true,
+      "players": [
+        {
+          "id": "8c8595b6ddb483eca396e694",
+          "name": "Cash Erdman",
+          "position": "Outfielder",
+          "role": "batting",
+          "baseline": 49.89,
+          "score": 49.89,
+          "method": "historical",
+          "history": [
+            {
+              "year": 2026,
+              "score": 49.89,
+              "sample": 46,
+              "unit": "AB",
+              "source": "https://goseattleu.com/sports/baseball/stats/season/2026"
+            }
+          ]
+        },
+        {
+          "id": "d99f66a1c65c197c493438e0",
+          "name": "Josh Cunnigan",
+          "position": "Catcher",
+          "role": "batting",
+          "baseline": 48.11,
+          "score": 48.11,
+          "method": "historical",
+          "history": [
+            {
+              "year": 2025,
+              "score": 53.03,
+              "sample": 48,
+              "unit": "AB",
+              "source": "https://goseattleu.com/sports/baseball/stats/season/2025"
+            },
+            {
+              "year": 2026,
+              "score": 45.46,
+              "sample": 89,
+              "unit": "AB",
+              "source": "https://goseattleu.com/sports/baseball/stats/season/2026"
+            }
+          ]
+        },
+        {
+          "id": "e3b596ea1b2956cd6063e331",
+          "name": "Brandon Stinnett",
+          "position": "Infielder",
+          "role": "batting",
+          "baseline": 46.49,
+          "score": 46.49,
+          "method": "historical",
+          "history": [
+            {
+              "year": 2025,
+              "score": 46.89,
+              "sample": 56,
+              "unit": "AB",
+              "source": "https://goseattleu.com/sports/baseball/stats/season/2025"
+            },
+            {
+              "year": 2026,
+              "score": 46.27,
+              "sample": 158,
+              "unit": "AB",
+              "source": "https://goseattleu.com/sports/baseball/stats/season/2026"
+            }
+          ]
+        },
+        {
+          "id": "6a4fd4e8907eb7c4a37b4b61",
+          "name": "Tyler Jackson",
+          "position": "Utility",
+          "role": "batting",
+          "baseline": 42.06,
+          "score": 42.06,
+          "method": "historical",
+          "history": [
+            {
+              "year": 2026,
+              "score": 42.06,
+              "sample": 72,
+              "unit": "AB",
+              "source": "https://goseattleu.com/sports/baseball/stats/season/2026"
+            }
+          ]
+        },
+        {
+          "id": "2e92571467798205513fff37",
+          "name": "Austin Cupic",
+          "position": "Utility",
+          "role": "batting",
+          "baseline": null,
+          "score": null,
+          "method": "unranked",
+          "history": []
+        },
+        {
+          "id": "9fb1ea85035b224331ca59b6",
+          "name": "Baird Brewer",
+          "position": "Infielder",
+          "role": "batting",
+          "baseline": null,
+          "score": null,
+          "method": "unranked",
+          "history": []
+        },
+        {
+          "id": "e19b7cc28f675fc55a7dc228",
+          "name": "Bobby Trigg",
+          "position": "Utility",
+          "role": "batting",
+          "baseline": null,
+          "score": null,
+          "method": "unranked",
+          "history": []
+        },
+        {
+          "id": "619daf39f3f814717b73a902",
+          "name": "Brendan Comerford",
+          "position": "Infielder",
+          "role": "batting",
+          "baseline": null,
+          "score": null,
+          "method": "unranked",
+          "history": []
+        },
+        {
+          "id": "1b049a315d858d81599a19e8",
+          "name": "Brock Silvers",
+          "position": "Utility",
+          "role": "batting",
+          "baseline": null,
+          "score": null,
+          "method": "unranked",
+          "history": []
+        },
+        {
+          "id": "8e4bf8b52547239e936b03de",
+          "name": "CJ Snowden",
+          "position": "Outfielder",
+          "role": "batting",
+          "baseline": null,
+          "score": null,
+          "method": "unranked",
+          "history": []
+        },
+        {
+          "id": "ea4126bd35964a6dd60d52c9",
+          "name": "Cole Leschak",
+          "position": "Infielder",
+          "role": "batting",
+          "baseline": null,
+          "score": null,
+          "method": "unranked",
+          "history": []
+        },
+        {
+          "id": "85e6247d73ead7e702149119",
+          "name": "Daichi Furuhata",
+          "position": "Infielder",
+          "role": "batting",
+          "baseline": null,
+          "score": null,
+          "method": "unranked",
+          "history": []
+        },
+        {
+          "id": "a00a155cd1c04ab45ab34260",
+          "name": "Jack Meissner",
+          "position": "Infielder",
+          "role": "batting",
+          "baseline": null,
+          "score": null,
+          "method": "unranked",
+          "history": []
+        },
+        {
+          "id": "5854dc957632abe4a7a794e8",
+          "name": "Jackson Rankin",
+          "position": "Catcher",
+          "role": "batting",
+          "baseline": null,
+          "score": null,
+          "method": "unranked",
+          "history": []
+        },
+        {
+          "id": "83c3a5f10c39d944c6358908",
+          "name": "James Colella",
+          "position": "Utility",
+          "role": "batting",
+          "baseline": null,
+          "score": null,
+          "method": "unranked",
+          "history": []
+        },
+        {
+          "id": "2074080a1c9741973ae5cb42",
+          "name": "Joaquin Stuart",
+          "position": "Infielder",
+          "role": "batting",
+          "baseline": null,
+          "score": null,
+          "method": "unranked",
+          "history": []
+        },
+        {
+          "id": "6f7c8f20458dcadcea778253",
+          "name": "Kenneth Rhein",
+          "position": "Infielder",
+          "role": "batting",
+          "baseline": null,
+          "score": null,
+          "method": "unranked",
+          "history": []
+        },
+        {
+          "id": "16e0cbfce8d82b5a6f98df7e",
+          "name": "Lucas Coma",
+          "position": "Infielder",
+          "role": "batting",
+          "baseline": null,
+          "score": null,
+          "method": "unranked",
+          "history": []
+        },
+        {
+          "id": "d2b21eb996f340c91b21c5ea",
+          "name": "Nicholas Cucchi",
+          "position": "Utility",
+          "role": "batting",
+          "baseline": null,
+          "score": null,
+          "method": "unranked",
+          "history": []
+        },
+        {
+          "id": "fe89b87529f314e42ac6f8e2",
+          "name": "Noah Everly",
+          "position": "Utility",
+          "role": "batting",
+          "baseline": null,
+          "score": null,
+          "method": "unranked",
+          "history": []
+        },
+        {
+          "id": "568d2c139b29b2db86d77574",
+          "name": "Preston Armstrong",
+          "position": "Catcher",
+          "role": "batting",
+          "baseline": null,
+          "score": null,
+          "method": "unranked",
+          "history": []
+        },
+        {
+          "id": "654abeccab255de428de0d29",
+          "name": "Will Cahill",
+          "position": "Outfielder",
+          "role": "batting",
+          "baseline": null,
+          "score": null,
+          "method": "unranked",
+          "history": []
+        },
+        {
+          "id": "ea07f2a09da38dda0818442b",
+          "name": "Micah Hagler",
+          "position": "Right Handed Pitcher",
+          "role": "pitching",
+          "baseline": 45.94,
+          "score": 45.94,
+          "method": "historical",
+          "history": [
+            {
+              "year": 2025,
+              "score": 53.78,
+              "sample": 177,
+              "unit": "outs",
+              "source": "https://goseattleu.com/sports/baseball/stats/season/2025"
+            },
+            {
+              "year": 2026,
+              "score": 41.72,
+              "sample": 200,
+              "unit": "outs",
+              "source": "https://goseattleu.com/sports/baseball/stats/season/2026"
+            }
+          ]
+        },
+        {
+          "id": "fb100efe1b0d85d6260dbf9f",
+          "name": "Patrick Galvin",
+          "position": "Right-Handed Pitcher",
+          "role": "pitching",
+          "baseline": 37.09,
+          "score": 37.09,
+          "method": "historical",
+          "history": [
+            {
+              "year": 2025,
+              "score": 37.09,
+              "sample": 67,
+              "unit": "outs",
+              "source": "https://goseattleu.com/sports/baseball/stats/season/2025"
+            }
+          ]
+        },
+        {
+          "id": "9287c09bc3a015fbcfd84737",
+          "name": "Brandon Brust",
+          "position": "Right Handed Pitcher",
+          "role": "pitching",
+          "baseline": null,
+          "score": null,
+          "method": "unranked",
+          "history": []
+        },
+        {
+          "id": "df2ae4ec1474f89ef54c47f8",
+          "name": "Caden Klouda",
+          "position": "Right-Handed Pitcher",
+          "role": "pitching",
+          "baseline": null,
+          "score": null,
+          "method": "unranked",
+          "history": []
+        },
+        {
+          "id": "e03c00315f6bf0f19d8d7adf",
+          "name": "Colin Fraser",
+          "position": "Left-Handed Pitcher",
+          "role": "pitching",
+          "baseline": null,
+          "score": null,
+          "method": "unranked",
+          "history": []
+        },
+        {
+          "id": "801f18a026e679bc4e49ccee",
+          "name": "Duncan Bos",
+          "position": "Left-Handed Pitcher",
+          "role": "pitching",
+          "baseline": null,
+          "score": null,
+          "method": "unranked",
+          "history": []
+        },
+        {
+          "id": "81d141d5440f6a2ab2d33e15",
+          "name": "Harley Eschliman",
+          "position": "Right-Handed Pitcher",
+          "role": "pitching",
+          "baseline": null,
+          "score": null,
+          "method": "unranked",
+          "history": []
+        },
+        {
+          "id": "930a91b40b3530eab1a88700",
+          "name": "Harrison Hoffarth",
+          "position": "Left-Handed Pitcher",
+          "role": "pitching",
+          "baseline": null,
+          "score": null,
+          "method": "unranked",
+          "history": []
+        },
+        {
+          "id": "6f1574536ea7e3f9c5e014e5",
+          "name": "Jack Gripentrog",
+          "position": "Right-Handed Pitcher",
+          "role": "pitching",
+          "baseline": null,
+          "score": null,
+          "method": "unranked",
+          "history": []
+        },
+        {
+          "id": "c9202029758b498b3a86fe97",
+          "name": "Joseph Perillo",
+          "position": "Left-Handed Pitcher",
+          "role": "pitching",
+          "baseline": null,
+          "score": null,
+          "method": "unranked",
+          "history": []
+        },
+        {
+          "id": "aff24895fc7e9bdd59db2fc7",
+          "name": "Luke McGuire",
+          "position": "Left-Handed Pitcher",
+          "role": "pitching",
+          "baseline": null,
+          "score": null,
+          "method": "unranked",
+          "history": []
+        },
+        {
+          "id": "98b6be44101788d7fb9cf441",
+          "name": "Luke Sterkel",
+          "position": "Right-Handed Pitcher",
+          "role": "pitching",
+          "baseline": null,
+          "score": null,
+          "method": "unranked",
+          "history": []
+        },
+        {
+          "id": "686b4828cc408eaff7f590a0",
+          "name": "Quade Gonzalez",
+          "position": "Right-Handed Pitcher",
+          "role": "pitching",
+          "baseline": null,
+          "score": null,
+          "method": "unranked",
+          "history": []
+        }
+      ]
+    },
+    {
+      "id": "pep",
+      "name": "Pepperdine",
+      "baseline": 36.26,
+      "score": 36.26,
+      "method": "historical",
+      "history": [
+        {
+          "year": 2025,
+          "games": 54,
+          "wins": 12,
+          "losses": 42,
+          "ties": 0,
+          "score": 27.74,
+          "source": "https://wccsports.com/stats.aspx?path=baseball&year=2025"
+        },
+        {
+          "year": 2026,
+          "games": 54,
+          "wins": 21,
+          "losses": 33,
+          "ties": 0,
+          "score": 40.84,
+          "source": "https://wccsports.com/stats.aspx?path=baseball&year=2026"
+        }
+      ],
+      "roster_available": true,
+      "players": [
+        {
+          "id": "3e10138cd90f40231a142eae",
+          "name": "Kai Laxa",
+          "position": "INF",
+          "role": "batting",
+          "baseline": 56.7,
+          "score": 56.7,
+          "method": "historical",
+          "history": [
+            {
+              "year": 2026,
+              "score": 56.7,
+              "sample": 183,
+              "unit": "AB",
+              "source": "https://pepperdinewaves.com/sports/baseball/stats/2026"
+            }
+          ]
+        },
+        {
+          "id": "c54a628c668decfe51423ef7",
+          "name": "Hunter Komine",
+          "position": "OF",
+          "role": "batting",
+          "baseline": 55.08,
+          "score": 55.08,
+          "method": "historical",
+          "history": [
+            {
+              "year": 2025,
+              "score": 48.53,
+              "sample": 65,
+              "unit": "AB",
+              "source": "https://goseattleu.com/sports/baseball/stats/season/2025"
+            },
+            {
+              "year": 2026,
+              "score": 58.6,
+              "sample": 46,
+              "unit": "AB",
+              "source": "https://goseattleu.com/sports/baseball/stats/season/2026"
+            }
+          ]
+        },
+        {
+          "id": "352c1d405c61b47b66fc66e7",
+          "name": "Finley Buckner",
+          "position": "INF",
+          "role": "batting",
+          "baseline": 49.48,
+          "score": 49.48,
+          "method": "historical",
+          "history": [
+            {
+              "year": 2026,
+              "score": 49.48,
+              "sample": 97,
+              "unit": "AB",
+              "source": "https://pepperdinewaves.com/sports/baseball/stats/2026"
+            }
+          ]
+        },
+        {
+          "id": "7dc6d84b4d2d6dca1504e2e7",
+          "name": "James Dell'Amico",
+          "position": "1B/OF",
+          "role": "batting",
+          "baseline": 48.74,
+          "score": 48.74,
+          "method": "historical",
+          "history": [
+            {
+              "year": 2026,
+              "score": 48.74,
+              "sample": 187,
+              "unit": "AB",
+              "source": "https://pepperdinewaves.com/sports/baseball/stats/2026"
+            }
+          ]
+        },
+        {
+          "id": "809614b6ae3eddd688309527",
+          "name": "Aidan Camberg",
+          "position": "C/OF",
+          "role": "batting",
+          "baseline": 48.21,
+          "score": 48.21,
+          "method": "historical",
+          "history": [
+            {
+              "year": 2026,
+              "score": 48.21,
+              "sample": 43,
+              "unit": "AB",
+              "source": "https://pepperdinewaves.com/sports/baseball/stats/2026"
+            }
+          ]
+        },
+        {
+          "id": "ce677301f38516288abb2833",
+          "name": "Joshua Woodworth",
+          "position": "INF/RHP",
+          "role": "batting",
+          "baseline": 47.75,
+          "score": 47.75,
+          "method": "historical",
+          "history": [
+            {
+              "year": 2026,
+              "score": 47.75,
+              "sample": 178,
+              "unit": "AB",
+              "source": "https://pepperdinewaves.com/sports/baseball/stats/2026"
+            }
+          ]
+        },
+        {
+          "id": "f24ba627c025990841537cb8",
+          "name": "Danny Cook",
+          "position": "OF",
+          "role": "batting",
+          "baseline": 47.72,
+          "score": 47.72,
+          "method": "historical",
+          "history": [
+            {
+              "year": 2025,
+              "score": 50.75,
+              "sample": 132,
+              "unit": "AB",
+              "source": "https://pepperdinewaves.com/sports/baseball/stats/2025"
+            },
+            {
+              "year": 2026,
+              "score": 46.09,
+              "sample": 128,
+              "unit": "AB",
+              "source": "https://pepperdinewaves.com/sports/baseball/stats/2026"
+            }
+          ]
+        },
+        {
+          "id": "efdfe19c8e4db25dea08bf30",
+          "name": "Nash Horton",
+          "position": "C/OF",
+          "role": "batting",
+          "baseline": 47.39,
+          "score": 47.39,
+          "method": "historical",
+          "history": [
+            {
+              "year": 2026,
+              "score": 47.39,
+              "sample": 87,
+              "unit": "AB",
+              "source": "https://pepperdinewaves.com/sports/baseball/stats/2026"
+            }
+          ]
+        },
+        {
+          "id": "4e3af8d30911981322404a91",
+          "name": "Joe Cardinale",
+          "position": "OF",
+          "role": "batting",
+          "baseline": 46.09,
+          "score": 46.09,
+          "method": "historical",
+          "history": [
+            {
+              "year": 2025,
+              "score": 49.69,
+              "sample": 180,
+              "unit": "AB",
+              "source": "https://pepperdinewaves.com/sports/baseball/stats/2025"
+            },
+            {
+              "year": 2026,
+              "score": 44.15,
+              "sample": 88,
+              "unit": "AB",
+              "source": "https://pepperdinewaves.com/sports/baseball/stats/2026"
+            }
+          ]
+        },
+        {
+          "id": "fbeceece1d3e4717602835a8",
+          "name": "Zach Woodson",
+          "position": "1B/OF",
+          "role": "batting",
+          "baseline": 42.89,
+          "score": 42.89,
+          "method": "historical",
+          "history": [
+            {
+              "year": 2025,
+              "score": 46.66,
+              "sample": 77,
+              "unit": "AB",
+              "source": "https://pepperdinewaves.com/sports/baseball/stats/2025"
+            },
+            {
+              "year": 2026,
+              "score": 40.86,
+              "sample": 47,
+              "unit": "AB",
+              "source": "https://pepperdinewaves.com/sports/baseball/stats/2026"
+            }
+          ]
+        },
+        {
+          "id": "ccaaa3b9c3520d146a879a1f",
+          "name": "AJ Bianchina",
+          "position": "UTL",
+          "role": "batting",
+          "baseline": null,
+          "score": null,
+          "method": "unranked",
+          "history": []
+        },
+        {
+          "id": "2b995ba3a6a0f2ee89ccaabb",
+          "name": "Aidan Martinez",
+          "position": "OF",
+          "role": "batting",
+          "baseline": null,
+          "score": null,
+          "method": "unranked",
+          "history": []
+        },
+        {
+          "id": "7f614b25cb67cca3ee9cec6c",
+          "name": "Braydon Boop",
+          "position": "C",
+          "role": "batting",
+          "baseline": null,
+          "score": null,
+          "method": "unranked",
+          "history": []
+        },
+        {
+          "id": "28127a060e6ffb2b85be4536",
+          "name": "Dylan Osborne",
+          "position": "OF/LHP",
+          "role": "batting",
+          "baseline": null,
+          "score": null,
+          "method": "unranked",
+          "history": []
+        },
+        {
+          "id": "9eba45476550aaa9ea3f43e3",
+          "name": "Jack Fowler",
+          "position": "OF/LHP",
+          "role": "batting",
+          "baseline": null,
+          "score": null,
+          "method": "unranked",
+          "history": []
+        },
+        {
+          "id": "66cfabeb1ddcd0972fdcb763",
+          "name": "Tanner Wall",
+          "position": "INF",
+          "role": "batting",
+          "baseline": null,
+          "score": null,
+          "method": "unranked",
+          "history": []
+        },
+        {
+          "id": "571c6351cd5c9ef14eb90e0c",
+          "name": "Will Goodman",
+          "position": "INF",
+          "role": "batting",
+          "baseline": null,
+          "score": null,
+          "method": "unranked",
+          "history": []
+        },
+        {
+          "id": "bc819de22dcead436d555783",
+          "name": "Will Kraemer",
+          "position": "INF",
+          "role": "batting",
+          "baseline": null,
+          "score": null,
+          "method": "unranked",
+          "history": []
+        },
+        {
+          "id": "7799e33d0cbc644ba04bb7b4",
+          "name": "Wyatt Denton",
+          "position": "C",
+          "role": "batting",
+          "baseline": null,
+          "score": null,
+          "method": "unranked",
+          "history": []
+        },
+        {
+          "id": "b45ed0495a372bddd9fb5a55",
+          "name": "Zach Durben",
+          "position": "INF/C",
+          "role": "batting",
+          "baseline": null,
+          "score": null,
+          "method": "unranked",
+          "history": []
+        },
+        {
+          "id": "ff281b940d2ec60fb5b7b25a",
+          "name": "Casey Euper",
+          "position": "LHP",
+          "role": "pitching",
+          "baseline": 58.07,
+          "score": 58.07,
+          "method": "historical",
+          "history": [
+            {
+              "year": 2026,
+              "score": 58.07,
+              "sample": 226,
+              "unit": "outs",
+              "source": "https://pepperdinewaves.com/sports/baseball/stats/2026"
+            }
+          ]
+        },
+        {
+          "id": "ab0449c4c9ab51f55fad8b55",
+          "name": "Jordan Cole",
+          "position": "RHP",
+          "role": "pitching",
+          "baseline": 48.79,
+          "score": 48.79,
+          "method": "historical",
+          "history": [
+            {
+              "year": 2025,
+              "score": 48.79,
+              "sample": 49,
+              "unit": "outs",
+              "source": "https://pepperdinewaves.com/sports/baseball/stats/2025"
+            }
+          ]
+        },
+        {
+          "id": "66f5b8cf3f473dafb7f0a29f",
+          "name": "Collin Valentine",
+          "position": "LHP",
+          "role": "pitching",
+          "baseline": 48.15,
+          "score": 48.15,
+          "method": "historical",
+          "history": [
+            {
+              "year": 2025,
+              "score": 43.96,
+              "sample": 123,
+              "unit": "outs",
+              "source": "https://pepperdinewaves.com/sports/baseball/stats/2025"
+            },
+            {
+              "year": 2026,
+              "score": 50.41,
+              "sample": 203,
+              "unit": "outs",
+              "source": "https://pepperdinewaves.com/sports/baseball/stats/2026"
+            }
+          ]
+        },
+        {
+          "id": "9eba45476550aaa9ea3f43e3",
+          "name": "Jack Fowler",
+          "position": "OF/LHP",
+          "role": "pitching",
+          "baseline": 44.44,
+          "score": 44.44,
+          "method": "historical",
+          "history": [
+            {
+              "year": 2026,
+              "score": 44.44,
+              "sample": 114,
+              "unit": "outs",
+              "source": "https://pepperdinewaves.com/sports/baseball/stats/2026"
+            }
+          ]
+        },
+        {
+          "id": "b18cbba6ad5a3944eb6da1ea",
+          "name": "Kam Croghan",
+          "position": "RHP",
+          "role": "pitching",
+          "baseline": 41.91,
+          "score": 41.91,
+          "method": "historical",
+          "history": [
+            {
+              "year": 2025,
+              "score": 33.21,
+              "sample": 62,
+              "unit": "outs",
+              "source": "https://pepperdinewaves.com/sports/baseball/stats/2025"
+            },
+            {
+              "year": 2026,
+              "score": 46.6,
+              "sample": 58,
+              "unit": "outs",
+              "source": "https://pepperdinewaves.com/sports/baseball/stats/2026"
+            }
+          ]
+        },
+        {
+          "id": "1b259a3830765eb194f97f30",
+          "name": "Arnold Wu",
+          "position": "RHP",
+          "role": "pitching",
+          "baseline": 40.61,
+          "score": 40.61,
+          "method": "historical",
+          "history": [
+            {
+              "year": 2026,
+              "score": 40.61,
+              "sample": 61,
+              "unit": "outs",
+              "source": "https://pepperdinewaves.com/sports/baseball/stats/2026"
+            }
+          ]
+        },
+        {
+          "id": "958d00f256c93846593807cf",
+          "name": "Matt Queen",
+          "position": "RHP",
+          "role": "pitching",
+          "baseline": 40.48,
+          "score": 40.48,
+          "method": "historical",
+          "history": [
+            {
+              "year": 2025,
+              "score": 40.48,
+              "sample": 66,
+              "unit": "outs",
+              "source": "https://pepperdinewaves.com/sports/baseball/stats/2025"
+            }
+          ]
+        },
+        {
+          "id": "a1a87d9f4d075b13d296c2d2",
+          "name": "Pierson Howe",
+          "position": "RHP",
+          "role": "pitching",
+          "baseline": 35.68,
+          "score": 35.68,
+          "method": "historical",
+          "history": [
+            {
+              "year": 2026,
+              "score": 35.68,
+              "sample": 48,
+              "unit": "outs",
+              "source": "https://pepperdinewaves.com/sports/baseball/stats/2026"
+            }
+          ]
+        },
+        {
+          "id": "3abffb108973f499f0ffa6f3",
+          "name": "Drew Van Court",
+          "position": "RHP",
+          "role": "pitching",
+          "baseline": null,
+          "score": null,
+          "method": "unranked",
+          "history": []
+        },
+        {
+          "id": "28127a060e6ffb2b85be4536",
+          "name": "Dylan Osborne",
+          "position": "OF/LHP",
+          "role": "pitching",
+          "baseline": null,
+          "score": null,
+          "method": "unranked",
+          "history": []
+        },
+        {
+          "id": "fb7654383576d984d011081b",
+          "name": "Eric Nelson",
+          "position": "RHP",
+          "role": "pitching",
+          "baseline": null,
+          "score": null,
+          "method": "unranked",
+          "history": []
+        },
+        {
+          "id": "b075cb5afd496c1bc234554d",
+          "name": "Gabriel Felix",
+          "position": "LHP",
+          "role": "pitching",
+          "baseline": null,
+          "score": null,
+          "method": "unranked",
+          "history": []
+        },
+        {
+          "id": "279d0abecb0edd80e198317c",
+          "name": "Jameson Berigan",
+          "position": "RHP",
+          "role": "pitching",
+          "baseline": null,
+          "score": null,
+          "method": "unranked",
+          "history": []
+        },
+        {
+          "id": "024a321784ab10e428b2b039",
+          "name": "Jonah Sidel",
+          "position": "RHP",
+          "role": "pitching",
+          "baseline": null,
+          "score": null,
+          "method": "unranked",
+          "history": []
+        },
+        {
+          "id": "ce677301f38516288abb2833",
+          "name": "Joshua Woodworth",
+          "position": "INF/RHP",
+          "role": "pitching",
+          "baseline": null,
+          "score": null,
+          "method": "unranked",
+          "history": []
+        },
+        {
+          "id": "ed8ea0e2792bf71d47acd988",
+          "name": "Jude Abbadessa",
+          "position": "RHP",
+          "role": "pitching",
+          "baseline": null,
+          "score": null,
+          "method": "unranked",
+          "history": []
+        },
+        {
+          "id": "145cb627a5ecabe3a9d806ed",
+          "name": "Luke Casarez",
+          "position": "RHP",
+          "role": "pitching",
+          "baseline": null,
+          "score": null,
+          "method": "unranked",
+          "history": []
+        },
+        {
+          "id": "bef430d3dd373372523b7547",
+          "name": "Ryan Wollschlager",
+          "position": "RHP",
+          "role": "pitching",
+          "baseline": null,
+          "score": null,
+          "method": "unranked",
+          "history": []
+        },
+        {
+          "id": "6a884167ede6dae544acd7c4",
+          "name": "Trevor Stowe",
+          "position": "RHP",
+          "role": "pitching",
+          "baseline": null,
+          "score": null,
+          "method": "unranked",
+          "history": []
+        },
+        {
+          "id": "bea57db0139d37ca038087d9",
+          "name": "Winston Peterson",
+          "position": "RHP",
+          "role": "pitching",
+          "baseline": null,
+          "score": null,
+          "method": "unranked",
+          "history": []
+        }
+      ]
+    },
+    {
+      "id": "lmu",
+      "name": "LMU",
+      "baseline": 35.25,
+      "score": 35.25,
+      "method": "historical",
+      "history": [
+        {
+          "year": 2025,
+          "games": 58,
+          "wins": 29,
+          "losses": 29,
+          "ties": 0,
+          "score": 50.37,
+          "source": "https://wccsports.com/stats.aspx?path=baseball&year=2025"
+        },
+        {
+          "year": 2026,
+          "games": 56,
+          "wins": 12,
+          "losses": 44,
+          "ties": 0,
+          "score": 27.11,
+          "source": "https://wccsports.com/stats.aspx?path=baseball&year=2026"
+        }
+      ],
+      "roster_available": true,
+      "players": [
+        {
+          "id": "aca251ff32ac7fe36a8cf688",
+          "name": "Andrew Mhoon",
+          "position": "INF",
+          "role": "batting",
+          "baseline": 49.39,
+          "score": 49.39,
+          "method": "historical",
+          "history": [
+            {
+              "year": 2026,
+              "score": 49.39,
+              "sample": 155,
+              "unit": "AB",
+              "source": "https://lmulions.com/sports/baseball/stats/season/2026"
+            }
+          ]
+        },
+        {
+          "id": "983a05fafc13dc128146f8ff",
+          "name": "Alex Gamboa",
+          "position": "INF",
+          "role": "batting",
+          "baseline": 49.35,
+          "score": 49.35,
+          "method": "historical",
+          "history": [
+            {
+              "year": 2026,
+              "score": 49.35,
+              "sample": 60,
+              "unit": "AB",
+              "source": "https://lmulions.com/sports/baseball/stats/season/2026"
+            }
+          ]
+        },
+        {
+          "id": "5d102799a1245c655f0a88f6",
+          "name": "Zach Wadas",
+          "position": "OF/1B",
+          "role": "batting",
+          "baseline": 47.88,
+          "score": 47.88,
+          "method": "historical",
+          "history": [
+            {
+              "year": 2026,
+              "score": 47.88,
+              "sample": 190,
+              "unit": "AB",
+              "source": "https://lmulions.com/sports/baseball/stats/season/2026"
+            }
+          ]
+        },
+        {
+          "id": "f1e4e891b82300630f6c5bca",
+          "name": "Noah Malone",
+          "position": "OF",
+          "role": "batting",
+          "baseline": 47.87,
+          "score": 47.87,
+          "method": "historical",
+          "history": [
+            {
+              "year": 2025,
+              "score": 41.92,
+              "sample": 74,
+              "unit": "AB",
+              "source": "https://lmulions.com/sports/baseball/stats/season/2025"
+            },
+            {
+              "year": 2026,
+              "score": 51.08,
+              "sample": 86,
+              "unit": "AB",
+              "source": "https://lmulions.com/sports/baseball/stats/season/2026"
+            }
+          ]
+        },
+        {
+          "id": "f1dfc7b72b6ad24e56c1e24b",
+          "name": "Matt Moreno",
+          "position": "INF/RHP",
+          "role": "batting",
+          "baseline": 45.82,
+          "score": 45.82,
+          "method": "historical",
+          "history": [
+            {
+              "year": 2026,
+              "score": 45.82,
+              "sample": 51,
+              "unit": "AB",
+              "source": "https://lmulions.com/sports/baseball/stats/season/2026"
+            }
+          ]
+        },
+        {
+          "id": "1fabefe09985242d08d69901",
+          "name": "Richie Klosek",
+          "position": "OF/1B",
+          "role": "batting",
+          "baseline": 42.75,
+          "score": 42.75,
+          "method": "historical",
+          "history": [
+            {
+              "year": 2026,
+              "score": 42.75,
+              "sample": 103,
+              "unit": "AB",
+              "source": "https://lmulions.com/sports/baseball/stats/season/2026"
+            }
+          ]
+        },
+        {
+          "id": "e956f4c0fcda1ef480c386b8",
+          "name": "JD Dunn",
+          "position": "OF",
+          "role": "batting",
+          "baseline": 42.73,
+          "score": 42.73,
+          "method": "historical",
+          "history": [
+            {
+              "year": 2025,
+              "score": 43.03,
+              "sample": 55,
+              "unit": "AB",
+              "source": "https://lmulions.com/sports/baseball/stats/season/2025"
+            },
+            {
+              "year": 2026,
+              "score": 42.57,
+              "sample": 55,
+              "unit": "AB",
+              "source": "https://lmulions.com/sports/baseball/stats/season/2026"
+            }
+          ]
+        },
+        {
+          "id": "535612c7a79e49a12f16dfee",
+          "name": "Jake Lyall",
+          "position": "C",
+          "role": "batting",
+          "baseline": 42.34,
+          "score": 42.34,
+          "method": "historical",
+          "history": [
+            {
+              "year": 2026,
+              "score": 42.34,
+              "sample": 96,
+              "unit": "AB",
+              "source": "https://lmulions.com/sports/baseball/stats/season/2026"
+            }
+          ]
+        },
+        {
+          "id": "cf1b5460d40d55341a904e81",
+          "name": "Jordan Ortiz",
+          "position": "C",
+          "role": "batting",
+          "baseline": 41.57,
+          "score": 41.57,
+          "method": "historical",
+          "history": [
+            {
+              "year": 2026,
+              "score": 41.57,
+              "sample": 82,
+              "unit": "AB",
+              "source": "https://lmulions.com/sports/baseball/stats/season/2026"
+            }
+          ]
+        },
+        {
+          "id": "cc69ed37589a1895885105d6",
+          "name": "Nate Stiveson",
+          "position": "UTIL",
+          "role": "batting",
+          "baseline": 38.8,
+          "score": 38.8,
+          "method": "historical",
+          "history": [
+            {
+              "year": 2026,
+              "score": 38.8,
+              "sample": 42,
+              "unit": "AB",
+              "source": "https://lmulions.com/sports/baseball/stats/season/2026"
+            }
+          ]
+        },
+        {
+          "id": "78cb802fddd69b291a75ecea",
+          "name": "Travis Friend",
+          "position": "OF",
+          "role": "batting",
+          "baseline": 34.25,
+          "score": 34.25,
+          "method": "historical",
+          "history": [
+            {
+              "year": 2026,
+              "score": 34.25,
+              "sample": 145,
+              "unit": "AB",
+              "source": "https://lmulions.com/sports/baseball/stats/season/2026"
+            }
+          ]
+        },
+        {
+          "id": "416810b8cd103266930c5a89",
+          "name": "Andrew Estrella",
+          "position": "IF",
+          "role": "batting",
+          "baseline": null,
+          "score": null,
+          "method": "unranked",
+          "history": []
+        },
+        {
+          "id": "1cb5128f2f1a0c3a2c758d56",
+          "name": "Brayden Flores",
+          "position": "INF",
+          "role": "batting",
+          "baseline": null,
+          "score": null,
+          "method": "unranked",
+          "history": []
+        },
+        {
+          "id": "2fb355a468dd9e6e382b773b",
+          "name": "Brock Leitgeb",
+          "position": "C",
+          "role": "batting",
+          "baseline": null,
+          "score": null,
+          "method": "unranked",
+          "history": []
+        },
+        {
+          "id": "79a9dc7f0acb86a69bdd4263",
+          "name": "Cam Casado",
+          "position": "1B",
+          "role": "batting",
+          "baseline": null,
+          "score": null,
+          "method": "unranked",
+          "history": []
+        },
+        {
+          "id": "03be72f1428f359449af0808",
+          "name": "Donnie Morgan",
+          "position": "OF /LHP",
+          "role": "batting",
+          "baseline": null,
+          "score": null,
+          "method": "unranked",
+          "history": []
+        },
+        {
+          "id": "4dec1df0d5d33fc5aff8cc8d",
+          "name": "Eric Erdmann",
+          "position": "1B/RHP",
+          "role": "batting",
+          "baseline": null,
+          "score": null,
+          "method": "unranked",
+          "history": []
+        },
+        {
+          "id": "41b08efc1a134691461f5272",
+          "name": "Johnny Casale",
+          "position": "OF/LHP",
+          "role": "batting",
+          "baseline": null,
+          "score": null,
+          "method": "unranked",
+          "history": []
+        },
+        {
+          "id": "795baae65ded55ba7c26d5f0",
+          "name": "Luca Marucci",
+          "position": "C",
+          "role": "batting",
+          "baseline": null,
+          "score": null,
+          "method": "unranked",
+          "history": []
+        },
+        {
+          "id": "bcef75b41d467a0eeed17901",
+          "name": "Lucas Gabay",
+          "position": "INF",
+          "role": "batting",
+          "baseline": null,
+          "score": null,
+          "method": "unranked",
+          "history": []
+        },
+        {
+          "id": "cd3b8d4d72b4f434f6eae9dd",
+          "name": "Matt Champion",
+          "position": "INF/RHP",
+          "role": "batting",
+          "baseline": null,
+          "score": null,
+          "method": "unranked",
+          "history": []
+        },
+        {
+          "id": "25195ff993a75f44f3733914",
+          "name": "Sawyer Nelson",
+          "position": "INF",
+          "role": "batting",
+          "baseline": null,
+          "score": null,
+          "method": "unranked",
+          "history": []
+        },
+        {
+          "id": "8b668704833247bcb6537605",
+          "name": "Shaw Jenkins",
+          "position": "INF",
+          "role": "batting",
+          "baseline": null,
+          "score": null,
+          "method": "unranked",
+          "history": []
+        },
+        {
+          "id": "2891f036594f1c1df76e64b8",
+          "name": "Theo Kim",
+          "position": "INF",
+          "role": "batting",
+          "baseline": null,
+          "score": null,
+          "method": "unranked",
+          "history": []
+        },
+        {
+          "id": "1f70fa8737097f8df0a640a0",
+          "name": "Win Gurney",
+          "position": "OF/1B",
+          "role": "batting",
+          "baseline": null,
+          "score": null,
+          "method": "unranked",
+          "history": []
+        },
+        {
+          "id": "b7ce7892a50cdf601e767e52",
+          "name": "Cole Stucky",
+          "position": "RHP",
+          "role": "pitching",
+          "baseline": 58.99,
+          "score": 58.99,
+          "method": "historical",
+          "history": [
+            {
+              "year": 2025,
+              "score": 58.99,
+              "sample": 62,
+              "unit": "outs",
+              "source": "https://lmulions.com/sports/baseball/stats/season/2025"
+            }
+          ]
+        },
+        {
+          "id": "f1dfc7b72b6ad24e56c1e24b",
+          "name": "Matt Moreno",
+          "position": "INF/RHP",
+          "role": "pitching",
+          "baseline": 46.23,
+          "score": 46.23,
+          "method": "historical",
+          "history": [
+            {
+              "year": 2026,
+              "score": 46.23,
+              "sample": 54,
+              "unit": "outs",
+              "source": "https://lmulions.com/sports/baseball/stats/season/2026"
+            }
+          ]
+        },
+        {
+          "id": "a531fbd9e9887233fbe9faa2",
+          "name": "Alec Johnson",
+          "position": "LHP",
+          "role": "pitching",
+          "baseline": 39.47,
+          "score": 39.47,
+          "method": "historical",
+          "history": [
+            {
+              "year": 2026,
+              "score": 39.47,
+              "sample": 158,
+              "unit": "outs",
+              "source": "https://lmulions.com/sports/baseball/stats/season/2026"
+            }
+          ]
+        },
+        {
+          "id": "d37cd0923568cb6cc7e327d6",
+          "name": "Adam Behrens",
+          "position": "RHP",
+          "role": "pitching",
+          "baseline": 39.17,
+          "score": 39.17,
+          "method": "historical",
+          "history": [
+            {
+              "year": 2026,
+              "score": 39.17,
+              "sample": 203,
+              "unit": "outs",
+              "source": "https://lmulions.com/sports/baseball/stats/season/2026"
+            }
+          ]
+        },
+        {
+          "id": "41b08efc1a134691461f5272",
+          "name": "Johnny Casale",
+          "position": "OF/LHP",
+          "role": "pitching",
+          "baseline": 37.28,
+          "score": 37.28,
+          "method": "historical",
+          "history": [
+            {
+              "year": 2025,
+              "score": 37.28,
+              "sample": 78,
+              "unit": "outs",
+              "source": "https://lmulions.com/sports/baseball/stats/season/2025"
+            }
+          ]
+        },
+        {
+          "id": "0f213c5c10419037ff4d500d",
+          "name": "Caleb Sweeney",
+          "position": "LHP",
+          "role": "pitching",
+          "baseline": 36.91,
+          "score": 36.91,
+          "method": "historical",
+          "history": [
+            {
+              "year": 2026,
+              "score": 36.91,
+              "sample": 65,
+              "unit": "outs",
+              "source": "https://lmulions.com/sports/baseball/stats/season/2026"
+            }
+          ]
+        },
+        {
+          "id": "d754ff1b15c8917afac9be21",
+          "name": "Niko Riera",
+          "position": "RHP",
+          "role": "pitching",
+          "baseline": 36.57,
+          "score": 36.57,
+          "method": "historical",
+          "history": [
+            {
+              "year": 2026,
+              "score": 36.57,
+              "sample": 52,
+              "unit": "outs",
+              "source": "https://lmulions.com/sports/baseball/stats/season/2026"
+            }
+          ]
+        },
+        {
+          "id": "8975a405a09e2a199b0858f4",
+          "name": "Andrew Phillips",
+          "position": "RHP",
+          "role": "pitching",
+          "baseline": null,
+          "score": null,
+          "method": "unranked",
+          "history": []
+        },
+        {
+          "id": "f37c1345bb56430a8f2360ed",
+          "name": "Ari Silva",
+          "position": "LHP",
+          "role": "pitching",
+          "baseline": null,
+          "score": null,
+          "method": "unranked",
+          "history": []
+        },
+        {
+          "id": "f7aed7c06c54d388187f45d7",
+          "name": "Blake Killinger",
+          "position": "RHP",
+          "role": "pitching",
+          "baseline": null,
+          "score": null,
+          "method": "unranked",
+          "history": []
+        },
+        {
+          "id": "26548b005140d651f3f31df5",
+          "name": "Braden Burness",
+          "position": "RHP",
+          "role": "pitching",
+          "baseline": null,
+          "score": null,
+          "method": "unranked",
+          "history": []
+        },
+        {
+          "id": "3c3b8686596150f411f4fca9",
+          "name": "Branson Wade",
+          "position": "RHP",
+          "role": "pitching",
+          "baseline": null,
+          "score": null,
+          "method": "unranked",
+          "history": []
+        },
+        {
+          "id": "65c3f72838e30bb5ff66be1d",
+          "name": "Charlie Ushijima",
+          "position": "RHP",
+          "role": "pitching",
+          "baseline": null,
+          "score": null,
+          "method": "unranked",
+          "history": []
+        },
+        {
+          "id": "9099d247ffb1b75151391d78",
+          "name": "Colten Landen",
+          "position": "RHP",
+          "role": "pitching",
+          "baseline": null,
+          "score": null,
+          "method": "unranked",
+          "history": []
+        },
+        {
+          "id": "5155b0e42a913994ca36c6ec",
+          "name": "Corbin Giesen",
+          "position": "RHP",
+          "role": "pitching",
+          "baseline": null,
+          "score": null,
+          "method": "unranked",
+          "history": []
+        },
+        {
+          "id": "03be72f1428f359449af0808",
+          "name": "Donnie Morgan",
+          "position": "OF /LHP",
+          "role": "pitching",
+          "baseline": null,
+          "score": null,
+          "method": "unranked",
+          "history": []
+        },
+        {
+          "id": "4dec1df0d5d33fc5aff8cc8d",
+          "name": "Eric Erdmann",
+          "position": "1B/RHP",
+          "role": "pitching",
+          "baseline": null,
+          "score": null,
+          "method": "unranked",
+          "history": []
+        },
+        {
+          "id": "058ffd0f9b0ac41fa40bb120",
+          "name": "Gavin Jacobsen",
+          "position": "LHP",
+          "role": "pitching",
+          "baseline": null,
+          "score": null,
+          "method": "unranked",
+          "history": []
+        },
+        {
+          "id": "7fb58bd31e68b251cd8c5dd5",
+          "name": "Holden Newhouse",
+          "position": "RHP",
+          "role": "pitching",
+          "baseline": null,
+          "score": null,
+          "method": "unranked",
+          "history": []
+        },
+        {
+          "id": "f40e21c2cfc2b1ddba5daeec",
+          "name": "Lucas Geren",
+          "position": "RHP",
+          "role": "pitching",
+          "baseline": null,
+          "score": null,
+          "method": "unranked",
+          "history": []
+        },
+        {
+          "id": "cd3b8d4d72b4f434f6eae9dd",
+          "name": "Matt Champion",
+          "position": "INF/RHP",
+          "role": "pitching",
+          "baseline": null,
+          "score": null,
+          "method": "unranked",
+          "history": []
+        },
+        {
+          "id": "8c39f77f6162d3a7c8b484f1",
+          "name": "Max Schneider",
+          "position": "RHP",
+          "role": "pitching",
+          "baseline": null,
+          "score": null,
+          "method": "unranked",
+          "history": []
+        },
+        {
+          "id": "f1e4e891b82300630f6c5bca",
+          "name": "Noah Malone",
+          "position": "OF",
+          "role": "pitching",
+          "baseline": null,
+          "score": null,
+          "method": "unranked",
+          "history": []
+        },
+        {
+          "id": "2ec6c4a4617e2b8bd9369db7",
+          "name": "Ryan Bresaw",
+          "position": "RHP",
+          "role": "pitching",
+          "baseline": null,
+          "score": null,
+          "method": "unranked",
+          "history": []
+        },
+        {
+          "id": "a4f9d2e7d2760cf8ddea1358",
+          "name": "Will Kaczynski",
+          "position": "RHP",
+          "role": "pitching",
+          "baseline": null,
+          "score": null,
+          "method": "unranked",
+          "history": []
+        }
+      ]
+    }
+  ]
+}
