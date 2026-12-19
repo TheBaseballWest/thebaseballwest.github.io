@@ -27,6 +27,7 @@ jobs:
           python test-refresh-results.py
           python test-refresh-all-games.py
           python test-launch-public.py
+          node test-observed-model.cjs
       - name: Refresh official facts only
         run: |
           python refresh-results.py
