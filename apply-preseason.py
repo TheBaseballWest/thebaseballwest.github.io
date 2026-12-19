@@ -80,6 +80,39 @@ def archive(d):
         out.append('</details>')
     out.append('<p><a href="#rankings">2027 live power rankings</a></p></section>')
     return ''.join(out)
+def install_social(index):
+    """Responsive public account sidebar; no API credentials or paid reads."""
+    if '<!-- baseball-west-social:v1 -->' in index:
+        return index
+    css = """<style id="baseball-west-social-style">
+main,header>div{max-width:1260px}
+.rankings-layout{display:grid;grid-template-columns:minmax(0,1fr);gap:20px;align-items:start}
+.rankings-layout>#rankings{min-width:0}
+.x-panel{background:#fff;border:1px solid var(--line);border-radius:14px;padding:17px;min-width:0;overflow:hidden}
+.x-panel h2{font-size:20px;margin:0 0 5px}.x-account{margin:0 0 14px;font-size:13px}
+.x-follow{display:flex;align-items:center;justify-content:center;min-height:44px;background:var(--nav);color:#fff;border-radius:9px;text-decoration:none;font-size:14px;font-weight:750;padding:10px 12px;gap:8px}
+.x-timeline-frame{margin-top:16px;min-width:0;overflow:hidden}.x-timeline-frame iframe{max-width:100%!important}
+.x-timeline-frame>a{display:block;padding:12px 0;font-size:13px;color:var(--green)}
+.x-note{font-size:12px;margin:12px 0 0}.x-nav{color:#a4e5bc;font-weight:750}
+@media(min-width:940px){.rankings-layout{grid-template-columns:minmax(0,1fr) minmax(280px,340px);gap:26px}.x-panel{position:sticky;top:18px;margin-top:2px}}
+@media(max-width:600px){header>div{flex-wrap:wrap;gap:10px}nav{flex-wrap:wrap;align-items:center;row-gap:8px}.x-panel{padding:15px}}
+</style>"""
+    sidebar = """<!-- baseball-west-social:v1 --><aside id="latest-x" class="x-panel" aria-labelledby="latest-x-heading">
+<h2 id="latest-x-heading">Latest from X</h2>
+<p class="x-account">The Baseball West · @TheBaseballWest</p>
+<a class="x-follow" href="https://x.com/TheBaseballWest" target="_blank" rel="noopener noreferrer">Follow on X <span aria-hidden="true">↗</span></a>
+<div class="x-timeline-frame"><a class="twitter-timeline" data-height="720" data-dnt="true" data-theme="light" href="https://twitter.com/TheBaseballWest">View the latest posts from @TheBaseballWest on X</a></div>
+<p class="x-note">If posts do not appear here, open our profile on X.</p>
+</aside><!-- /baseball-west-social:v1 -->"""
+    if index.count('<section id="rankings">') != 1 or index.count('<section id="preseasonRankings"') != 1:
+        raise ValueError('Public rankings layout anchors unavailable')
+    index = index.replace('</head>', css + '</head>', 1)
+    index = index.replace('</nav>', '<a class="x-nav" href="https://x.com/TheBaseballWest" target="_blank" rel="noopener noreferrer">Follow on X</a></nav>',1)
+    index = index.replace('<section id="rankings">','<div class="rankings-layout"><section id="rankings">',1)
+    index = index.replace('<section id="preseasonRankings"',sidebar+'</div><section id="preseasonRankings"',1)
+    index = index.replace('</body>','<script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script></body>',1)
+    return index
+
 def install(index,d):
     d=sanitize(d)
     team={t['id']:t['score'] for t in d['teams']}
@@ -99,6 +132,6 @@ def install(index,d):
     index=index.replace('View preseason baseline','View preseason rankings')
     index=index.replace('+" · experimental","forecast-label"', ',"forecast-label"')
     index=index.replace(' · projected ratings from prior evidence and qualified 2027 stats.', ' · team and player rankings.')
-    return index
+    return install_social(index)
 if __name__=='__main__':
     p=Path('index.html');data=json.loads(Path('preseason-public.json').read_text());p.write_text(install(p.read_text(),data))
