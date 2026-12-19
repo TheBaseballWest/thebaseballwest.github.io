@@ -4,6 +4,7 @@ on:
   schedule:
     - cron: '37 15 * * *'
     - cron: '37 6 * * *'
+    - cron: '37 2,10,18,22 * 2-6 *' # Extra in-season refreshes (UTC)
 concurrency:
   group: pages
   cancel-in-progress: false
@@ -28,6 +29,7 @@ jobs:
           python test-refresh-all-games.py
           python test-launch-public.py
           node test-observed-model.cjs
+          node test-projections.cjs
           python test-clean-public-urls.py
       - name: Refresh official facts only
         run: |
