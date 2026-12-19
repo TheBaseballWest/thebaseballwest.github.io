@@ -69,7 +69,7 @@ def archive(d):
         for i,r in enumerate(rows):
             rank='—' if r['score'] is None else str(next(j+1 for j,x in enumerate(rows) if x['score']==r['score']))
             yield rank,r
-    out=['<section id="preseasonRankings" class="preseason"><div class="over">2027 SEASON · NCAA DIVISION I</div><h2>2027 preseason baseline archive</h2><span class="pill">Preliminary · historical and editorial baseline</span><p>Archived conference and non-conference results may differ from final published totals. These are not 2027 results or win probabilities.</p><p><small>2026: 65%, 2025: 35%; available qualifying seasons reweighted. No evidence means unranked unless editorially assessed. Updated '+e(d['as_of'])+'.</small></p>']
+    out=['<section id="preseasonRankings" class="preseason"><div class="over">2027 SEASON · NCAA DIVISION I</div><h2>2027 preseason rankings</h2><span class="pill">Preseason rankings</span><p>Based on past performance and future predictions.</p><p><small>Updated '+e(d['as_of'])+'.</small></p>']
     for rank,t in ranks(d['teams']):
         out.append(f'<details><summary><strong>{rank}. {e(t["name"])}</strong>{row(t)}{history(t)}</summary>')
         if not t['roster_available']:out.append('<p>2027 roster not yet verified.</p>')
@@ -78,7 +78,7 @@ def archive(d):
             if ps:out.append(f'<h3>{title}</h3>')
             for rank,p in ranks(ps):out.append(f'<details><summary>{rank}. {e(p["name"])} · {e(p["position"])} {row(p)}</summary>{history(p)}</details>')
         out.append('</details>')
-    out.append('<details><summary>Preseason methodology</summary><p>Team scores combine 70% win percentage and 30% capped run differential, moderated for small samples (20 game minimum). Batting uses reach rate and strikeouts (25 AB minimum); pitching uses ERA, WHIP and strikeout-minus-walk rate (15 innings minimum). Editorial scores are identified; private research notes are not published.</p></details><p><a href="#rankings">2027 live power rankings</a></p></section>')
+    out.append('<p><a href="#rankings">2027 live power rankings</a></p></section>')
     return ''.join(out)
 def install(index,d):
     d=sanitize(d)
@@ -89,6 +89,16 @@ def install(index,d):
     if n!=1:raise ValueError('Projection marker missing or ambiguous')
     index,n=re.subn(r'<section id="preseasonRankings" class="preseason">.*?</section>',lambda m:archive(d),index,flags=re.S)
     if n!=1:raise ValueError('Archive marker missing or ambiguous')
+    # Keep public-facing labels and score explanations concise. Numerical
+    # calculations and current/projected indicators are unchanged.
+    index=re.sub(r'<p class="forecast-copy">.*?</p>', '', index, count=1, flags=re.S)
+    index=re.sub(r'<p id="seasonCopy">.*?</p>', '<p id="seasonCopy">Rankings are based on past performance and future predictions. Predictions are not actual results.</p>', index, count=1, flags=re.S)
+    index=re.sub(r'<span class="muted">Outline = .*?</span>', '', index, count=1, flags=re.S)
+    index=re.sub(r'(<section class="box" id="method">).*?(<p class="muted">Team identification artwork:)', r'\1<h2>Sources and acknowledgments</h2>\2', index, count=1, flags=re.S)
+    index=index.replace('href="#method">Methodology</a>','href="#method">Sources</a>')
+    index=index.replace('View preseason baseline','View preseason rankings')
+    index=index.replace('+" · experimental","forecast-label"', ',"forecast-label"')
+    index=index.replace(' · projected ratings from prior evidence and qualified 2027 stats.', ' · team and player rankings.')
     return index
 if __name__=='__main__':
     p=Path('index.html');data=json.loads(Path('preseason-public.json').read_text());p.write_text(install(p.read_text(),data))
