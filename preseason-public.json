@@ -4781,6 +4781,24 @@
           "history": []
         },
         {
+          "id": "f40e21c2cfc2b1ddba5daeec",
+          "name": "Lucas Geren",
+          "position": "RHP",
+          "role": "pitching",
+          "baseline": 62.45,
+          "score": 62.45,
+          "method": "historical",
+          "history": [
+            {
+              "year": 2025,
+              "score": 62.45,
+              "sample": 197,
+              "unit": "outs",
+              "source": "https://lmulions.com/sports/baseball/roster/player/lucas-geren"
+            }
+          ]
+        },
+        {
           "id": "b7ce7892a50cdf601e767e52",
           "name": "Cole Stucky",
           "position": "RHP",
@@ -5041,16 +5059,6 @@
         {
           "id": "7fb58bd31e68b251cd8c5dd5",
           "name": "Holden Newhouse",
-          "position": "RHP",
-          "role": "pitching",
-          "baseline": null,
-          "score": null,
-          "method": "unranked",
-          "history": []
-        },
-        {
-          "id": "f40e21c2cfc2b1ddba5daeec",
-          "name": "Lucas Geren",
           "position": "RHP",
           "role": "pitching",
           "baseline": null,
