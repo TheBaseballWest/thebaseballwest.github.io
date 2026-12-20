@@ -519,6 +519,31 @@
           ]
         },
         {
+          "id": "f68d0cdb750e0e675898311f",
+          "name": "Diego Lovesy",
+          "position": "RHP",
+          "role": "pitching",
+          "baseline": 40.05,
+          "score": 40.05,
+          "method": "historical",
+          "history": [
+            {
+              "year": 2025,
+              "score": 31.97,
+              "sample": 118,
+              "unit": "outs",
+              "source": "https://www.njcaa.org/sports/teams/413081324371314618/statistics?sport=bsb&season=2024-25&tenant=405079646846060049&division=div2"
+            },
+            {
+              "year": 2026,
+              "score": 44.4,
+              "sample": 97,
+              "unit": "outs",
+              "source": "https://www.njcaa.org/sports/teams/412187644462630790/statistics?sport=bsb&season=2025-26&tenant=405079646846060049&division=div2"
+            }
+          ]
+        },
+        {
           "id": "80770ccd006f8fe823fc284c",
           "name": "Aidan Harty",
           "position": "RHP",
@@ -562,16 +587,6 @@
           "id": "e98fe57ce04cba49de33938d",
           "name": "Damian Catano",
           "position": "LHP/UTL",
-          "role": "pitching",
-          "baseline": null,
-          "score": null,
-          "method": "unranked",
-          "history": []
-        },
-        {
-          "id": "f68d0cdb750e0e675898311f",
-          "name": "Diego Lovesy",
-          "position": "RHP",
           "role": "pitching",
           "baseline": null,
           "score": null,
@@ -742,6 +757,31 @@
               "sample": 210,
               "unit": "AB",
               "source": "https://minesathletics.com/sports/baseball/stats"
+            }
+          ]
+        },
+        {
+          "id": "0e1c4ff9f6588ba9ebf6df9c",
+          "name": "Matt Carrano",
+          "position": "C/INF",
+          "role": "batting",
+          "baseline": 60.43,
+          "score": 60.43,
+          "method": "historical",
+          "history": [
+            {
+              "year": 2025,
+              "score": 55.37,
+              "sample": 83,
+              "unit": "AB",
+              "source": "https://www.njcaa.org/sports/teams/414532036875781792/statistics?sport=bsb&season=2024-25&tenant=405079646963500584&division=div2"
+            },
+            {
+              "year": 2026,
+              "score": 63.15,
+              "sample": 191,
+              "unit": "AB",
+              "source": "https://www.njcaa.org/sports/teams/412187546777290533/statistics?sport=bsb&season=2025-26&tenant=405079646963500584&division=div2"
             }
           ]
         },
@@ -1005,16 +1045,6 @@
           "history": []
         },
         {
-          "id": "0e1c4ff9f6588ba9ebf6df9c",
-          "name": "Matt Carrano",
-          "position": "C/INF",
-          "role": "batting",
-          "baseline": null,
-          "score": null,
-          "method": "unranked",
-          "history": []
-        },
-        {
           "id": "951dbf069052278ad6c89cc1",
           "name": "Trevor Busby",
           "position": "INF/RHP",
@@ -1158,6 +1188,24 @@
           ]
         },
         {
+          "id": "4a233b386e1b05b850f27436",
+          "name": "Lorent Hoti",
+          "position": "LHP",
+          "role": "pitching",
+          "baseline": 43.11,
+          "score": 43.11,
+          "method": "historical",
+          "history": [
+            {
+              "year": 2026,
+              "score": 43.11,
+              "sample": 77,
+              "unit": "outs",
+              "source": "https://eccsports.org/teamstats.aspx?path=baseball&year=2026&school=st.thomasaquinas"
+            }
+          ]
+        },
+        {
           "id": "daed8fa370598388cb6728dc",
           "name": "Patrick Fernandez",
           "position": "RHP",
@@ -1227,16 +1275,6 @@
           "id": "2806bbac0a1ef8d39a8f1cee",
           "name": "Gino Rossi",
           "position": "RHP",
-          "role": "pitching",
-          "baseline": null,
-          "score": null,
-          "method": "unranked",
-          "history": []
-        },
-        {
-          "id": "4a233b386e1b05b850f27436",
-          "name": "Lorent Hoti",
-          "position": "LHP",
           "role": "pitching",
           "baseline": null,
           "score": null,
@@ -3249,6 +3287,24 @@
           ]
         },
         {
+          "id": "d2b21eb996f340c91b21c5ea",
+          "name": "Nicholas Cucchi",
+          "position": "Utility",
+          "role": "batting",
+          "baseline": 47.75,
+          "score": 47.75,
+          "method": "historical",
+          "history": [
+            {
+              "year": 2025,
+              "score": 47.75,
+              "sample": 66,
+              "unit": "AB",
+              "source": "https://www.njcaa.org/sports/teams/414532150725969748/statistics?sport=bsb&season=2024-25&tenant=405079646862837271&division=div2"
+            }
+          ]
+        },
+        {
           "id": "e3b596ea1b2956cd6063e331",
           "name": "Brandon Stinnett",
           "position": "Infielder",
@@ -3365,16 +3421,6 @@
           "id": "16e0cbfce8d82b5a6f98df7e",
           "name": "Lucas Coma",
           "position": "Infielder",
-          "role": "batting",
-          "baseline": null,
-          "score": null,
-          "method": "unranked",
-          "history": []
-        },
-        {
-          "id": "d2b21eb996f340c91b21c5ea",
-          "name": "Nicholas Cucchi",
-          "position": "Utility",
           "role": "batting",
           "baseline": null,
           "score": null,
@@ -4293,6 +4339,31 @@
           ]
         },
         {
+          "id": "1cb5128f2f1a0c3a2c758d56",
+          "name": "Brayden Flores",
+          "position": "INF",
+          "role": "batting",
+          "baseline": 65.78,
+          "score": 65.78,
+          "method": "historical",
+          "history": [
+            {
+              "year": 2025,
+              "score": 62.32,
+              "sample": 124,
+              "unit": "AB",
+              "source": "https://www.njcaa.org/sports/teams/413081324371314625/statistics?sport=bsb&season=2024-25&tenant=405079646846060050&division=div2"
+            },
+            {
+              "year": 2026,
+              "score": 67.64,
+              "sample": 170,
+              "unit": "AB",
+              "source": "https://www.njcaa.org/sports/teams/412187410101700151/statistics?sport=bsb&season=2025-26&tenant=405079646846060050&division=div2"
+            }
+          ]
+        },
+        {
           "id": "aca251ff32ac7fe36a8cf688",
           "name": "Andrew Mhoon",
           "position": "INF",
@@ -4368,6 +4439,24 @@
               "sample": 86,
               "unit": "AB",
               "source": "https://lmulions.com/sports/baseball/stats/season/2026"
+            }
+          ]
+        },
+        {
+          "id": "26548b005140d651f3f31df5",
+          "name": "Braden Burness",
+          "position": "RHP",
+          "role": "batting",
+          "baseline": 46.33,
+          "score": 46.33,
+          "method": "historical",
+          "history": [
+            {
+              "year": 2026,
+              "score": 46.33,
+              "sample": 80,
+              "unit": "AB",
+              "source": "https://www.njcaa.org/sports/teams/418346465925006972/statistics?season=2025-26&sport=bsb&tenant=405079646854448659"
             }
           ]
         },
@@ -4543,16 +4632,6 @@
           "history": []
         },
         {
-          "id": "1cb5128f2f1a0c3a2c758d56",
-          "name": "Brayden Flores",
-          "position": "INF",
-          "role": "batting",
-          "baseline": null,
-          "score": null,
-          "method": "unranked",
-          "history": []
-        },
-        {
           "id": "2fb355a468dd9e6e382b773b",
           "name": "Brock Leitgeb",
           "position": "C",
@@ -4667,6 +4746,31 @@
               "sample": 62,
               "unit": "outs",
               "source": "https://lmulions.com/sports/baseball/stats/season/2025"
+            }
+          ]
+        },
+        {
+          "id": "26548b005140d651f3f31df5",
+          "name": "Braden Burness",
+          "position": "RHP",
+          "role": "pitching",
+          "baseline": 50.61,
+          "score": 50.61,
+          "method": "historical",
+          "history": [
+            {
+              "year": 2025,
+              "score": 47.71,
+              "sample": 174,
+              "unit": "outs",
+              "source": "https://www.njcaa.org/sports/teams/413081324413257685/statistics?sport=bsb&season=2024-25&tenant=405079646854448659&division=div2"
+            },
+            {
+              "year": 2026,
+              "score": 52.17,
+              "sample": 203,
+              "unit": "outs",
+              "source": "https://www.njcaa.org/sports/teams/418346465925006972/statistics?season=2025-26&sport=bsb&tenant=405079646854448659"
             }
           ]
         },
@@ -4808,16 +4912,6 @@
         {
           "id": "f7aed7c06c54d388187f45d7",
           "name": "Blake Killinger",
-          "position": "RHP",
-          "role": "pitching",
-          "baseline": null,
-          "score": null,
-          "method": "unranked",
-          "history": []
-        },
-        {
-          "id": "26548b005140d651f3f31df5",
-          "name": "Braden Burness",
           "position": "RHP",
           "role": "pitching",
           "baseline": null,
