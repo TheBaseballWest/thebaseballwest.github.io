@@ -254,6 +254,24 @@
           ]
         },
         {
+          "id": "6d321488e72ea4c8988adc57",
+          "name": "Malachi Bosschart",
+          "position": "RHP",
+          "role": "batting",
+          "baseline": 44.23,
+          "score": 44.23,
+          "method": "historical",
+          "history": [
+            {
+              "year": 2025,
+              "score": 44.23,
+              "sample": 65,
+              "unit": "AB",
+              "source": "https://www.cccaastats.org/sports/bsb/2024-25/players?pos=h&r=1&sort=sf&view="
+            }
+          ]
+        },
+        {
           "id": "f5fe1cd98c81c56874c1a0ad",
           "name": "Aiden Simpson",
           "position": "UTL",
@@ -1362,6 +1380,24 @@
       "roster_available": true,
       "players": [
         {
+          "id": "8dddea15795f11bee9903650",
+          "name": "Gilbert Roth",
+          "position": "C",
+          "role": "batting",
+          "baseline": 60.31,
+          "score": 60.31,
+          "method": "historical",
+          "history": [
+            {
+              "year": 2026,
+              "score": 60.31,
+              "sample": 159,
+              "unit": "AB",
+              "source": "https://www.cccaastats.org/sports/bsb/2025-26/Conference/All/players?pos=h&r=0&sort=hr&view="
+            }
+          ]
+        },
+        {
           "id": "0c4de7a00de7e028a25bc67c",
           "name": "Jacob Freer",
           "position": "INF",
@@ -1643,16 +1679,6 @@
           "id": "9c51c8911b84b07d9df7815b",
           "name": "Ethan Price",
           "position": "OF",
-          "role": "batting",
-          "baseline": null,
-          "score": null,
-          "method": "unranked",
-          "history": []
-        },
-        {
-          "id": "8dddea15795f11bee9903650",
-          "name": "Gilbert Roth",
-          "position": "C",
           "role": "batting",
           "baseline": null,
           "score": null,
@@ -2151,6 +2177,31 @@
           ]
         },
         {
+          "id": "2f5fa07a3f33272b85d07a04",
+          "name": "Owen Rodgers",
+          "position": "C",
+          "role": "batting",
+          "baseline": 58.11,
+          "score": 58.11,
+          "method": "historical",
+          "history": [
+            {
+              "year": 2025,
+              "score": 50.11,
+              "sample": 93,
+              "unit": "AB",
+              "source": "https://www.cccaastats.org/sports/bsb/2024-25/players?pos=f&r=1&sort=pb&view="
+            },
+            {
+              "year": 2026,
+              "score": 62.42,
+              "sample": 179,
+              "unit": "AB",
+              "source": "https://www.cccaastats.org/sports/bsb/2025-26/Conference/All/players?pos=h&r=0&sort=gp&view="
+            }
+          ]
+        },
+        {
           "id": "33d73f0c6feeb923e030ee84",
           "name": "Charlie Rogan",
           "position": "1B",
@@ -2369,16 +2420,6 @@
           "id": "0b08252cc329bf683dac79e0",
           "name": "Maddox Ponsford",
           "position": "INF",
-          "role": "batting",
-          "baseline": null,
-          "score": null,
-          "method": "unranked",
-          "history": []
-        },
-        {
-          "id": "2f5fa07a3f33272b85d07a04",
-          "name": "Owen Rodgers",
-          "position": "C",
           "role": "batting",
           "baseline": null,
           "score": null,
@@ -4364,6 +4405,24 @@
           ]
         },
         {
+          "id": "bcef75b41d467a0eeed17901",
+          "name": "Lucas Gabay",
+          "position": "INF",
+          "role": "batting",
+          "baseline": 57.42,
+          "score": 57.42,
+          "method": "historical",
+          "history": [
+            {
+              "year": 2025,
+              "score": 57.42,
+              "sample": 125,
+              "unit": "AB",
+              "source": "https://www.cccaastats.org/sports/bsb/2024-25/players?pos=f&r=0&sort=a&view="
+            }
+          ]
+        },
+        {
           "id": "aca251ff32ac7fe36a8cf688",
           "name": "Andrew Mhoon",
           "position": "INF",
@@ -4675,16 +4734,6 @@
           "id": "795baae65ded55ba7c26d5f0",
           "name": "Luca Marucci",
           "position": "C",
-          "role": "batting",
-          "baseline": null,
-          "score": null,
-          "method": "unranked",
-          "history": []
-        },
-        {
-          "id": "bcef75b41d467a0eeed17901",
-          "name": "Lucas Gabay",
-          "position": "INF",
           "role": "batting",
           "baseline": null,
           "score": null,
