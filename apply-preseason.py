@@ -4,7 +4,7 @@ from pathlib import Path
 from urllib.parse import urlparse
 TEAMS={'smc':"Saint Mary's",'usd':'San Diego','scu':'Santa Clara','lmu':'LMU','pep':'Pepperdine','usf':'San Francisco','pac':'Pacific','sea':'Seattle U','por':'Portland'}
 HOSTS={'wccsports.com','smcgaels.com','usdtoreros.com','santaclarabroncos.com','lmulions.com','pepperdinewaves.com','usfdons.com','pacifictigers.com','goseattleu.com','portlandpilots.com','seattleu.edu'}
-HOSTS.update(['arizonawildcats.com', 'goducks.com', 'gousfbulls.com', 'lmulions.com', 'mgoblue.com', 'nevadawolfpack.com', 'nnusports.com', 'pacifictigers.com', 'smcgaels.com', 'towsontigers.com', 'usdtoreros.com', 'wccsports.com'])
+HOSTS.update(['arizonawildcats.com', 'athletics.apu.edu', 'cuigoldeneagles.com', 'goducks.com', 'gohighlanders.com', 'gousfbulls.com', 'gwsports.com', 'lmulions.com', 'loggerathletics.com', 'mgoblue.com', 'minesathletics.com', 'nmstatesports.com', 'nnusports.com', 'pacifictigers.com', 'pepperdinewaves.com', 'smcgaels.com', 'towsontigers.com', 'tulanegreenwave.com', 'uafortsmithlions.com', 'ucasports.com', 'ucirvinesports.com', 'ucsdtritons.com', 'usdtoreros.com', 'usfdons.com', 'uwwsports.com', 'vanguardlions.com', 'wccsports.com', 'wildcatsports.com'])
 def safe_source(v):
     if not isinstance(v,str) or len(v)>700:raise ValueError('Invalid archived source')
     u=urlparse(v)
