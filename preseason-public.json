@@ -1061,6 +1061,24 @@
           ]
         },
         {
+          "id": "0bc734c0ed835d45f88a1073",
+          "name": "Isaac Hallam",
+          "position": "RHP",
+          "role": "pitching",
+          "baseline": 47.38,
+          "score": 47.38,
+          "method": "historical",
+          "history": [
+            {
+              "year": 2026,
+              "score": 47.38,
+              "sample": 94,
+              "unit": "outs",
+              "source": "https://wccsports.com/teamstats.aspx?path=baseball&school=seattle+u&year=2026"
+            }
+          ]
+        },
+        {
           "id": "75603078f9ba72ba5fa2e72a",
           "name": "Nate Tichy",
           "position": "RHP",
@@ -1208,16 +1226,6 @@
         {
           "id": "2806bbac0a1ef8d39a8f1cee",
           "name": "Gino Rossi",
-          "position": "RHP",
-          "role": "pitching",
-          "baseline": null,
-          "score": null,
-          "method": "unranked",
-          "history": []
-        },
-        {
-          "id": "0bc734c0ed835d45f88a1073",
-          "name": "Isaac Hallam",
           "position": "RHP",
           "role": "pitching",
           "baseline": null,
