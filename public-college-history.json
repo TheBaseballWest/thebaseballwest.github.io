@@ -5839,6 +5839,41 @@
       },
       "source": "https://www.cccaastats.org/sports/bsb/2024-25/players?pos=f&r=0&sort=a&view=",
       "partial": false
+    },
+    {
+      "name": "Trevor Busby",
+      "id": "951dbf069052278ad6c89cc1",
+      "current_team": "usf",
+      "previous_team": "usf",
+      "season": 2026,
+      "role": "pitching",
+      "stats": {
+        "ERA": "11.12",
+        "WHIP": "2.47",
+        "W": "0",
+        "L": "2",
+        "APP": "6",
+        "GS": "2",
+        "CG": "0",
+        "SV": "0",
+        "IP": "5.2",
+        "H": "9",
+        "R": "8",
+        "ER": "7",
+        "BB": "5",
+        "SO": "3",
+        "2B": "4",
+        "3B": "0",
+        "HR": "2",
+        "B/AVG": ".409",
+        "WP": "1",
+        "HBP": "1",
+        "BK": "0",
+        "SFA": "2",
+        "SHA": "0"
+      },
+      "source": "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/usfca.sidearmsports.com/stats/baseball/2026/pdf/cume.pdf",
+      "partial": false
     }
   ]
 }
