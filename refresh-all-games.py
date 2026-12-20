@@ -108,7 +108,7 @@ def main():
     if '2026-12-01'<=today<='2027-07-01':
         def run(t):
             k=t['team'];old=[r for r in d['schedule'] if r['team']==k and r['scope']!='wcc']
-            url=old[0]['source'] if old else urls(k)[0]
+            url=next((r['source'] for r in old if urllib.parse.urlsplit(r['source']).hostname==SCHOOLS[k][1]),urls(k)[0])
             try:return k,reconcile(k,old,fetch(url,k),url,conf,series,today),None
             except Exception as e:return k,old,str(e)[:160]
         with ThreadPoolExecutor(max_workers=9) as pool:
