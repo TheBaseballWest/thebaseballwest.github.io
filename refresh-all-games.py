@@ -62,9 +62,44 @@ def reconcile(k,old,new,url,conf,series,today):
         matches=[r for r in rows if (r['date'],r['opponent_key'])==(a['date'],a['opponent_key'])]
         if a['site']!='unknown' and not any(b['site']==a['site'] for b in matches):raise ValueError('venue change needs review')
     # Keep stable IDs for unchanged entries including source-listed doubleheaders.
-    old_keys={(r['date'],r['opponent_key'],r['game_label']):r['id'] for r in old}
-    for r in rows:r['id']=old_keys.get((r['date'],r['opponent_key'],r['game_label']),r['id'])
+    identity=lambda r:(r['date'],r['opponent_key'],r['game_label'])
+    old_counts=Counter(map(identity,old));new_counts=Counter(map(identity,rows));old_ids=Counter(r['id'] for r in old)
+    old_keys={identity(r):r['id'] for r in old if old_counts[identity(r)]==1 and old_ids[r['id']]==1}
+    for r in rows:
+        if new_counts[identity(r)]==1:r['id']=old_keys.get(identity(r),r['id'])
+    if len({r['id'] for r in rows})!=len(rows):raise ValueError('duplicate schedule IDs')
     return rows
+# Reviewed official data, retained when a refresh omits game times.
+REVIEWED_DOUBLEHEADERS = {
+    ("scu","2027-02-20","other:ucdavis"): [{"id":"7cde5b173c4da82de60f2c34","game_label":"13:00 (source-listed time)"},{"id":"c35ca1b86124f12ba9231413","game_label":"16:30 (source-listed time)"}],
+    ("pac","2027-03-06","other:ucriverside"): [{"id":"d1a5b46cec240ffbf254d1eb","game_label":"13:00 (source-listed time)"},{"id":"cde601abb72de1e9620addbe","game_label":"17:00 (source-listed time)"}],
+    ("por","2027-03-20","other:utahtech"): [{"id":"a00a976ef1d11610091a5ce2","game_label":"13:00 (source-listed time)"},{"id":"5aa884403ef2283efa10f302","game_label":"16:00 (source-listed time)"}],
+}
+WASHINGTON_SCHEDULE_SOURCE='https://gohuskies.com/sports/baseball/schedule/2027'
+def retain_reviewed_schedule(d):
+    rows=d['schedule']
+    sea=next(t for t in d['teams'] if t['team']=='sea')
+    if not sea.get('schedule_source_verified'):
+        for date in ('2027-04-13','2027-04-27'):
+            if not any(r['team']=='sea' and r['date']==date and r['opponent_key']=='other:washington' for r in rows):
+                rows.append({'id':digest(['sea',date,'other:washington','']),'team':'sea','date':date,'opponent':'Washington',
+                    'opponent_key':'other:washington','site':'home','scope':'nonconference','source':WASHINGTON_SCHEDULE_SOURCE,
+                    'game_label':'16:00 (source-listed time)','status':'scheduled'})
+    for key,entries in REVIEWED_DOUBLEHEADERS.items():
+        found=[r for r in rows if (r['team'],r['date'],r['opponent_key'])==key]
+        if not found:continue
+        if len(found)!=len(entries):raise ValueError('reviewed doubleheader count changed')
+        expected={e['game_label'] for e in entries}
+        labels=[r['game_label'] for r in found if r.get('game_label')]
+        if any(l not in expected for l in labels) or len(labels)!=len(set(labels)):
+            raise ValueError('reviewed doubleheader time changed')
+        unused=[e for e in entries if e['game_label'] not in labels]
+        for r in found:
+            entry=next((e for e in entries if e['game_label']==r.get('game_label')),None)
+            if entry is None:entry=unused.pop(0)
+            r.update(entry)
+    if len({r['id'] for r in rows})!=len(rows):raise ValueError('duplicate schedule IDs; publication held')
+
 def sync_conference(d,g,series):
     conf={}
     for r in d['schedule']:
@@ -104,6 +139,7 @@ def main():
     gpath=Path('public-games.json');g=json.loads(gpath.read_text())
     series=json.loads(Path('public-feed.json').read_text())['conference_series']
     today=dt.datetime.now(ZoneInfo('America/Los_Angeles')).date().isoformat()
+    retain_reviewed_schedule(d)
     conf=sync_conference(d,g,series)
     if '2026-12-01'<=today<='2027-07-01':
         def run(t):
@@ -122,6 +158,7 @@ def main():
         if f.exists():d['results']=merge_finals(d['results'],json.loads(f.read_text()),conf,series)
         else:d['results']=merge_finals(d['results'],g['recent_results'],conf,series)
         d['as_of']=today
+    retain_reviewed_schedule(d)
     summarize(d,today)
     d['schedule'].sort(key=lambda r:(r['date'],r['team'],r['game_label'] or '',r['id']))
     new=page[:i]+json.dumps(d,ensure_ascii=True,separators=(',',':')).replace('<','\\u003c')+page[j:]
