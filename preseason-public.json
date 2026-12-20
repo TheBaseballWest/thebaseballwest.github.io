@@ -1,6 +1,6 @@
 {
   "season": 2027,
-  "as_of": "2026-12-19",
+  "as_of": "2026-12-20",
   "model": "historical-editorial-preseason-v1",
   "teams": [
     {
@@ -1346,7 +1346,7 @@
           "wins": 20,
           "losses": 30,
           "ties": 0,
-          "score": 43,
+          "score": 43.0,
           "source": "https://wccsports.com/stats.aspx?path=baseball&year=2025"
         },
         {
@@ -1458,7 +1458,7 @@
           "history": [
             {
               "year": 2025,
-              "score": 51,
+              "score": 51.0,
               "sample": 33,
               "unit": "AB",
               "source": "https://santaclarabroncos.com/sports/baseball/stats/2025"
