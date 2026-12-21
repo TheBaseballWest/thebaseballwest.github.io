@@ -1364,7 +1364,7 @@
           "wins": 20,
           "losses": 30,
           "ties": 0,
-          "score": 43.0,
+          "score": 43,
           "source": "https://wccsports.com/stats.aspx?path=baseball&year=2025"
         },
         {
@@ -1494,7 +1494,7 @@
           "history": [
             {
               "year": 2025,
-              "score": 51.0,
+              "score": 51,
               "sample": 33,
               "unit": "AB",
               "source": "https://santaclarabroncos.com/sports/baseball/stats/2025"
@@ -3403,10 +3403,25 @@
           "name": "Bobby Trigg",
           "position": "Utility",
           "role": "batting",
-          "baseline": null,
-          "score": null,
-          "method": "unranked",
-          "history": []
+          "baseline": 53.51,
+          "score": 53.51,
+          "method": "historical",
+          "history": [
+            {
+              "year": 2025,
+              "score": 55.13,
+              "sample": 89,
+              "unit": "AB",
+              "source": "https://nwacstats.org/sports/bsb/2024-25/players/bobbytriggt55r"
+            },
+            {
+              "year": 2026,
+              "score": 52.64,
+              "sample": 94,
+              "unit": "AB",
+              "source": "https://nwacstats.org/sports/bsb/2025-26/players/bobbytriggp4bx"
+            }
+          ]
         },
         {
           "id": "1b049a315d858d81599a19e8",
@@ -3423,10 +3438,25 @@
           "name": "Daichi Furuhata",
           "position": "Infielder",
           "role": "batting",
-          "baseline": null,
-          "score": null,
-          "method": "unranked",
-          "history": []
+          "baseline": 61.18,
+          "score": 61.18,
+          "method": "historical",
+          "history": [
+            {
+              "year": 2025,
+              "score": 55.84,
+              "sample": 164,
+              "unit": "AB",
+              "source": "https://nwacstats.org/sports/bsb/2024-25/players/daichifuruhataj3fy"
+            },
+            {
+              "year": 2026,
+              "score": 64.06,
+              "sample": 168,
+              "unit": "AB",
+              "source": "https://nwacstats.org/sports/bsb/2025-26/players/daichifuruhatanq5u"
+            }
+          ]
         },
         {
           "id": "a00a155cd1c04ab45ab34260",
@@ -3463,10 +3493,18 @@
           "name": "Lucas Coma",
           "position": "Infielder",
           "role": "batting",
-          "baseline": null,
-          "score": null,
-          "method": "unranked",
-          "history": []
+          "baseline": 64.39,
+          "score": 64.39,
+          "method": "historical",
+          "history": [
+            {
+              "year": 2026,
+              "score": 64.39,
+              "sample": 161,
+              "unit": "AB",
+              "source": "https://nwacstats.org/sports/bsb/2025-26/players/lucascomaojss"
+            }
+          ]
         },
         {
           "id": "fe89b87529f314e42ac6f8e2",
@@ -3610,10 +3648,25 @@
           "name": "Colin Fraser",
           "position": "Left-Handed Pitcher",
           "role": "pitching",
-          "baseline": null,
-          "score": null,
-          "method": "unranked",
-          "history": []
+          "baseline": 49.61,
+          "score": 49.61,
+          "method": "historical",
+          "history": [
+            {
+              "year": 2025,
+              "score": 48.88,
+              "sample": 115,
+              "unit": "outs",
+              "source": "https://nwacstats.org/sports/bsb/2024-25/players/colinfraserugbn"
+            },
+            {
+              "year": 2026,
+              "score": 50,
+              "sample": 90,
+              "unit": "outs",
+              "source": "https://nwacstats.org/sports/bsb/2025-26/players/colinfraserrvgt"
+            }
+          ]
         },
         {
           "id": "801f18a026e679bc4e49ccee",
@@ -3660,20 +3713,43 @@
           "name": "Luke McGuire",
           "position": "Left-Handed Pitcher",
           "role": "pitching",
-          "baseline": null,
-          "score": null,
-          "method": "unranked",
-          "history": []
+          "baseline": 62.73,
+          "score": 62.73,
+          "method": "historical",
+          "history": [
+            {
+              "year": 2026,
+              "score": 62.73,
+              "sample": 124,
+              "unit": "outs",
+              "source": "https://nwacstats.org/sports/bsb/2025-26/players/lukemcguirelacg"
+            }
+          ]
         },
         {
           "id": "98b6be44101788d7fb9cf441",
           "name": "Luke Sterkel",
           "position": "Right-Handed Pitcher",
           "role": "pitching",
-          "baseline": null,
-          "score": null,
-          "method": "unranked",
-          "history": []
+          "baseline": 54.58,
+          "score": 54.58,
+          "method": "historical",
+          "history": [
+            {
+              "year": 2025,
+              "score": 52.36,
+              "sample": 144,
+              "unit": "outs",
+              "source": "https://nwacstats.org/sports/bsb/2024-25/players/lukesterkeljqb7"
+            },
+            {
+              "year": 2026,
+              "score": 55.77,
+              "sample": 171,
+              "unit": "outs",
+              "source": "https://nwacstats.org/sports/bsb/2025-26/players/lukesterkelap1j"
+            }
+          ]
         },
         {
           "id": "686b4828cc408eaff7f590a0",
@@ -3684,6 +3760,31 @@
           "score": null,
           "method": "unranked",
           "history": []
+        },
+        {
+          "id": "85e6247d73ead7e702149119",
+          "name": "Daichi Furuhata",
+          "position": "Infielder",
+          "role": "pitching",
+          "baseline": 49.13,
+          "score": 49.13,
+          "method": "historical",
+          "history": [
+            {
+              "year": 2025,
+              "score": 49.12,
+              "sample": 67,
+              "unit": "outs",
+              "source": "https://nwacstats.org/sports/bsb/2024-25/players/daichifuruhataj3fy"
+            },
+            {
+              "year": 2026,
+              "score": 49.14,
+              "sample": 134,
+              "unit": "outs",
+              "source": "https://nwacstats.org/sports/bsb/2025-26/players/daichifuruhatanq5u"
+            }
+          ]
         }
       ]
     },
@@ -4705,10 +4806,25 @@
           "name": "Donnie Morgan",
           "position": "OF /LHP",
           "role": "batting",
-          "baseline": null,
-          "score": null,
-          "method": "unranked",
-          "history": []
+          "baseline": 61.38,
+          "score": 61.38,
+          "method": "historical",
+          "history": [
+            {
+              "year": 2025,
+              "score": 55.96,
+              "sample": 42,
+              "unit": "AB",
+              "source": "https://nwacstats.org/sports/bsb/2024-25/players/donniemorgan9ufg"
+            },
+            {
+              "year": 2026,
+              "score": 64.3,
+              "sample": 173,
+              "unit": "AB",
+              "source": "https://nwacstats.org/sports/bsb/2025-26/players/donniemorganfqu7"
+            }
+          ]
         },
         {
           "id": "4dec1df0d5d33fc5aff8cc8d",
