@@ -40,6 +40,13 @@ def clean_history(rows,team):
     return out
 def ratings(x,team):
     base,score=number(x['baseline']),number(x['score']);method=x['method']
+    basis=x.get('basis')
+    if basis is not None or method in ('precollege','neutral'):
+        if (team or basis not in ('precollege','neutral') or method not in (basis,'editorial')
+            or base is None or score is None or (method==basis and score!=base)
+            or (basis=='neutral')!=(base==50) or x['history']!=[]):
+            raise ValueError('Invalid provisional player rating')
+        return dict(baseline=base,score=score,method=method,basis=basis,history=[])
     if method not in ('historical','editorial','unranked') or (method=='unranked' and (score is not None or base is not None)) or (method=='historical' and (score is None or score!=base)) or (method=='editorial' and score is None):raise ValueError('Invalid rating method')
     return dict(baseline=base,score=score,method=method,history=clean_history(x['history'],team))
 def plain(s,limit):
@@ -66,10 +73,12 @@ def archive(d):
     def row(r):
         s=r['score']
         if s is None:return '<span>Not ranked · insufficient evidence</span>'
-        label='Editorial' if r['method']=='editorial' else 'Historical'
+        label={'editorial':'Editorial','neutral':'Provisional Baseline','precollege':'Pre-College Rating','historical':'Historical' if 'players' in r else 'Collegiate Projection'}[r['method']]
         if r['method']=='editorial' and r['baseline'] is not None:label+=f" · baseline {r['baseline']:g}"
         return f'<span><strong>{s:g}</strong>/100 · {e(label)}</span><div class="pre-bar" role="img" aria-label="Preseason score {s:g} out of 100"><i style="left:{s}%"></i></div>'
     def history(r):
+        if r.get('basis')=='precollege':return '<small>Pre-College Rating — Provisional estimate based on available high school, recruiting and showcase data.</small>'
+        if r.get('basis')=='neutral':return '<small>Provisional Baseline — Limited verified pre-college evidence. No qualifying collegiate performance yet.</small>'
         if not r['history']:return '<small>Qualifying official historical statistics unavailable.</small>'
         return '<small>'+' · '.join(f'<a href="{e(h["source"],quote=True)}">{h["year"]}</a>: '+(f'{h["wins"]}–{h["losses"]} ({h["games"]} archived games)' if 'games' in h else f'{h["sample"]} {h["unit"]}') for h in r['history'])+'</small>'
     def ranks(rows):
@@ -140,6 +149,11 @@ def install(index,d):
     d=sanitize(d)
     team={t['id']:t['score'] for t in d['teams']}
     players={t['id']+':'+p['id']+':'+p['role']:p['score'] for t in d['teams'] for p in t['players'] if p['score'] is not None}
+    origins={t['id']+':'+p['id']+':'+p['role']:p['method'] for t in d['teams'] for p in t['players'] if p['method'] in ('precollege','neutral','editorial')}
+    marker='// BEGIN PROJECTION MODEL'
+    index=re.sub(r'(?m)^const playerOrigins=\{[^\n]*\};\n','',index)
+    if index.count(marker)!=1:raise ValueError('Missing rating model')
+    index=index.replace(marker,marker+'\nconst playerOrigins='+json.dumps(origins,separators=(',',':'))+';')
     line='const preseasonTeam='+json.dumps(team,separators=(',',':'))+',preseasonPlayer='+json.dumps(players,separators=(',',':'))+';'
     index,n=re.subn(r'(?m)^const preseasonTeam=\{[^\n]*\},preseasonPlayer=\{[^\n]*\};$',lambda m:line,index)
     if n!=1:raise ValueError('Projection marker missing or ambiguous')
