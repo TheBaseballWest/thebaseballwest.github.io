@@ -1,6 +1,6 @@
 {
   "season": 2027,
-  "as_of": "2026-12-22",
+  "as_of": "2026-12-25",
   "model": "historical-editorial-preseason-v1",
   "teams": [
     {
@@ -421,6 +421,17 @@
           "history": []
         },
         {
+          "id": "94057a4d3d2b9e5596b6c80e",
+          "name": "Vincent De Marcos",
+          "position": "RHP",
+          "role": "pitching",
+          "baseline": 56,
+          "score": 56,
+          "method": "precollege",
+          "basis": "precollege",
+          "history": []
+        },
+        {
           "id": "12cc3a0fb83c1fb6c6e12e53",
           "name": "Calvin Johnson",
           "position": "RHP",
@@ -595,6 +606,31 @@
           ]
         },
         {
+          "id": "5d5481433f87b08b6b87247b",
+          "name": "Jack Soares",
+          "position": "RHP",
+          "role": "pitching",
+          "baseline": 43.88,
+          "score": 43.88,
+          "method": "historical",
+          "history": [
+            {
+              "year": 2025,
+              "score": 51.46,
+              "source": "https://www.deltacollegeathletics.com/sports/bsb/2024-25/bios/soares_jack_ejr2",
+              "sample": 249,
+              "unit": "outs"
+            },
+            {
+              "year": 2026,
+              "score": 39.8,
+              "source": "https://www.sccpanthers.com/sports/bsb/2025-26/bios/soares_jack_oa32",
+              "sample": 193,
+              "unit": "outs"
+            }
+          ]
+        },
+        {
           "id": "a074f2e5d18b188bcf506d25",
           "name": "Max Johnson",
           "position": "RHP",
@@ -658,16 +694,6 @@
           "history": []
         },
         {
-          "id": "5d5481433f87b08b6b87247b",
-          "name": "Jack Soares",
-          "position": "RHP",
-          "role": "pitching",
-          "baseline": null,
-          "score": null,
-          "method": "unranked",
-          "history": []
-        },
-        {
           "id": "cedfc59bedb13747053a9000",
           "name": "Jake Sekany",
           "position": "RHP",
@@ -680,16 +706,6 @@
         {
           "id": "6d321488e72ea4c8988adc57",
           "name": "Malachi Bosschart",
-          "position": "RHP",
-          "role": "pitching",
-          "baseline": null,
-          "score": null,
-          "method": "unranked",
-          "history": []
-        },
-        {
-          "id": "94057a4d3d2b9e5596b6c80e",
-          "name": "Vincent De Marcos",
           "position": "RHP",
           "role": "pitching",
           "baseline": null,
@@ -1764,6 +1780,24 @@
           "history": []
         },
         {
+          "id": "fc6e5ac525e5dfe7972bc005",
+          "name": "Matthew Anderson",
+          "position": "RHP",
+          "role": "pitching",
+          "baseline": 62.21,
+          "score": 62.21,
+          "method": "historical",
+          "history": [
+            {
+              "year": 2026,
+              "score": 62.21,
+              "source": "https://www.ohloneathletics.com/sports/bsb/2025-26/bios/anderson_matthew_swvq",
+              "sample": 320,
+              "unit": "outs"
+            }
+          ]
+        },
+        {
           "id": "3c61bcfbf1673a28ac9b1b32",
           "name": "Nathan Huy",
           "position": "LHP",
@@ -1777,6 +1811,31 @@
               "score": 57.43,
               "source": "https://ucsdtritons.com/sports/baseball/stats/2026",
               "sample": 52,
+              "unit": "outs"
+            }
+          ]
+        },
+        {
+          "id": "8981bab21c6199b6337a7f23",
+          "name": "Joey Halter",
+          "position": "RHP",
+          "role": "pitching",
+          "baseline": 57.05,
+          "score": 57.05,
+          "method": "historical",
+          "history": [
+            {
+              "year": 2025,
+              "score": 54.67,
+              "source": "https://palomarathletics.com/sports/bsb/2024-25/bios/halter_joey_3jio",
+              "sample": 74,
+              "unit": "outs"
+            },
+            {
+              "year": 2026,
+              "score": 58.33,
+              "source": "https://palomarathletics.com/sports/bsb/2025-26/bios/halter_joey_fjt6",
+              "sample": 114,
               "unit": "outs"
             }
           ]
@@ -2068,26 +2127,6 @@
         {
           "id": "22b5b960a0d0f8df4d85c403",
           "name": "Jack Lazark",
-          "position": "RHP",
-          "role": "pitching",
-          "baseline": null,
-          "score": null,
-          "method": "unranked",
-          "history": []
-        },
-        {
-          "id": "8981bab21c6199b6337a7f23",
-          "name": "Joey Halter",
-          "position": "RHP",
-          "role": "pitching",
-          "baseline": null,
-          "score": null,
-          "method": "unranked",
-          "history": []
-        },
-        {
-          "id": "fc6e5ac525e5dfe7972bc005",
-          "name": "Matthew Anderson",
           "position": "RHP",
           "role": "pitching",
           "baseline": null,
@@ -2451,6 +2490,49 @@
           "history": []
         },
         {
+          "id": "71520383fef85984bb9e55ce",
+          "name": "Murdoch Taylor",
+          "position": "RHP",
+          "role": "pitching",
+          "baseline": 57.69,
+          "score": 57.69,
+          "method": "historical",
+          "history": [
+            {
+              "year": 2026,
+              "score": 57.69,
+              "source": "https://www.fchornets.com/sports/bsb/2025-26/bios/taylor_murdoch_rd4k",
+              "sample": 82,
+              "unit": "outs"
+            }
+          ]
+        },
+        {
+          "id": "82bd95caa7b0e15f3868b759",
+          "name": "Dane Leblanc",
+          "position": "RHP",
+          "role": "pitching",
+          "baseline": 54.64,
+          "score": 54.64,
+          "method": "historical",
+          "history": [
+            {
+              "year": 2025,
+              "score": 54.09,
+              "source": "https://www.ohloneathletics.com/sports/bsb/2024-25/bios/leblanc_dane_819g",
+              "sample": 78,
+              "unit": "outs"
+            },
+            {
+              "year": 2026,
+              "score": 54.93,
+              "source": "https://www.ohloneathletics.com/sports/bsb/2025-26/bios/leblanc_dane_vdve",
+              "sample": 56,
+              "unit": "outs"
+            }
+          ]
+        },
+        {
           "id": "6e7260395f4a866882a16d6d",
           "name": "Colton Christman",
           "position": "LHP/OF",
@@ -2482,6 +2564,24 @@
               "score": 53.66,
               "source": "https://northcoast.org/teamstats.aspx?path=baseball&school=wit&year=2026",
               "sample": 218,
+              "unit": "outs"
+            }
+          ]
+        },
+        {
+          "id": "7815b40e3a3e29d83713c2f1",
+          "name": "Andrew Padova",
+          "position": "RHP",
+          "role": "pitching",
+          "baseline": 53.71,
+          "score": 53.71,
+          "method": "historical",
+          "history": [
+            {
+              "year": 2025,
+              "score": 53.71,
+              "source": "https://www.saddlebackbobcats.com/sports/bsb/2024-25/bios/padova_andrew_gwr3",
+              "sample": 65,
               "unit": "outs"
             }
           ]
@@ -2681,26 +2781,6 @@
           "history": []
         },
         {
-          "id": "7815b40e3a3e29d83713c2f1",
-          "name": "Andrew Padova",
-          "position": "RHP",
-          "role": "pitching",
-          "baseline": null,
-          "score": null,
-          "method": "unranked",
-          "history": []
-        },
-        {
-          "id": "82bd95caa7b0e15f3868b759",
-          "name": "Dane Leblanc",
-          "position": "RHP",
-          "role": "pitching",
-          "baseline": null,
-          "score": null,
-          "method": "unranked",
-          "history": []
-        },
-        {
           "id": "2aa0f92f48a8f72844e26d00",
           "name": "John Lisec",
           "position": "RHP",
@@ -2733,16 +2813,6 @@
         {
           "id": "850bc320e5906dc11442a0eb",
           "name": "Luke Ulrich",
-          "position": "RHP",
-          "role": "pitching",
-          "baseline": null,
-          "score": null,
-          "method": "unranked",
-          "history": []
-        },
-        {
-          "id": "71520383fef85984bb9e55ce",
-          "name": "Murdoch Taylor",
           "position": "RHP",
           "role": "pitching",
           "baseline": null,
@@ -3436,6 +3506,17 @@
           "history": []
         },
         {
+          "id": "654abeccab255de428de0d29",
+          "name": "Will Cahill",
+          "position": "Outfielder",
+          "role": "batting",
+          "baseline": 50,
+          "score": 50,
+          "method": "neutral",
+          "basis": "neutral",
+          "history": []
+        },
+        {
           "id": "8c8595b6ddb483eca396e694",
           "name": "Cash Erdman",
           "position": "Outfielder",
@@ -3570,16 +3651,6 @@
           "history": []
         },
         {
-          "id": "654abeccab255de428de0d29",
-          "name": "Will Cahill",
-          "position": "Outfielder",
-          "role": "batting",
-          "baseline": null,
-          "score": null,
-          "method": "unranked",
-          "history": []
-        },
-        {
           "id": "aff24895fc7e9bdd59db2fc7",
           "name": "Luke McGuire",
           "position": "Left-Handed Pitcher",
@@ -3668,6 +3739,17 @@
               "unit": "outs"
             }
           ]
+        },
+        {
+          "id": "c9202029758b498b3a86fe97",
+          "name": "Joseph Perillo",
+          "position": "Left-Handed Pitcher",
+          "role": "pitching",
+          "baseline": 52,
+          "score": 52,
+          "method": "precollege",
+          "basis": "precollege",
+          "history": []
         },
         {
           "id": "686b4828cc408eaff7f590a0",
@@ -3815,16 +3897,6 @@
         {
           "id": "930a91b40b3530eab1a88700",
           "name": "Harrison Hoffarth",
-          "position": "Left-Handed Pitcher",
-          "role": "pitching",
-          "baseline": null,
-          "score": null,
-          "method": "unranked",
-          "history": []
-        },
-        {
-          "id": "c9202029758b498b3a86fe97",
-          "name": "Joseph Perillo",
           "position": "Left-Handed Pitcher",
           "role": "pitching",
           "baseline": null,
