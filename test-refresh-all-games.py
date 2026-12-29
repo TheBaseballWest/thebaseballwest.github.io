@@ -3,6 +3,52 @@ from pathlib import Path
 from unittest.mock import patch
 spec=importlib.util.spec_from_file_location('refresh_all','refresh-all-games.py');m=importlib.util.module_from_spec(spec);spec.loader.exec_module(m)
 class Tests(unittest.TestCase):
+    def test_daily_opponents(self):
+        from opponent_check import reconcile_daily,urls
+        from copy import deepcopy
+        day='2027-03-12'
+        def run(data,home,away,stamp='2027-01-01'):
+            return reconcile_daily(data,stamp,[
+                ('sea',urls('sea')[0],[(day,'asu','away',time,state) for time,state in home]),
+                ('asu',urls('asu')[0],[(day,'sea','home',time,state) for time,state in away])])
+        data={'schedule':[]}
+        single=[('13:00 PT','')]
+        run(data,[],single)
+        self.assertFalse(data['schedule'])
+        run(data,[],single,'2027-01-02')
+        r=data['schedule'][0]
+        original=r['id']
+        moved=[('14:00 PT','')]
+        run(data,single,moved)
+        self.assertEqual(r['game_label'],'13:00 PT')
+        run(data,moved,moved)
+        self.assertEqual((r['game_label'],r['id']),('14:00 PT',original))
+        dh=moved+[('18:00 PT','')]
+        run(data,dh,dh)
+        run(data,dh,dh)
+        self.assertEqual(len(set(x['id'] for x in data['schedule'])),2)
+        before=deepcopy(data['schedule'])
+        run(data,[],[])
+        self.assertEqual(data['schedule'],before)
+        data['schedule']=[r]
+        cancelled=[(None,'cancelled')]
+        run(data,moved,cancelled)
+        self.assertEqual(r['status'],'scheduled')
+        run(data,cancelled,cancelled)
+        self.assertEqual(r['status'],'cancelled')
+        r['status']='final'
+        run(data,cancelled,cancelled)
+        self.assertEqual(r['status'],'final')
+
+    def test_opponent_identity_and_time(self):
+        from opponent_check import clock,identify,parse,html
+        self.assertNotEqual(identify('San Diego State'),'usd')
+        self.assertIsNone(identify('Seattle Pacific'))
+        self.assertEqual(clock('2027-03-12','6:30 PM MST'),'17:30 PT')
+        self.assertIsNone(clock('2027-03-25','3:00 pm PST'))
+        doc=html.fromstring('<title>2027 Baseball Schedule</title><table><tr><th>Date</th><th>At</th><th>Opponent</th><th>Time</th></tr><tr><td>March 12, 2027</td><td>Home</td><td>Seattle U</td><td>Canceled</td></tr></table>')
+        self.assertEqual(parse(doc,'asu'),[('2027-03-12','sea','home',None,'cancelled')])
+
     def test_reviewed_dates(self):
         from copy import deepcopy
         rows=[]

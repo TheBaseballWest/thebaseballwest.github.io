@@ -67,11 +67,21 @@ def reconcile(k,old,new,url,conf,series,today):
         matches=[r for r in rows if (r['date'],r['opponent_key'])==(a['date'],a['opponent_key'])]
         if a['site']!='unknown' and not any(b['site']==a['site'] for b in matches):raise ValueError('venue change needs review')
     # Keep stable IDs for unchanged entries including source-listed doubleheaders.
+    # A time is mutable. Preserve the single game's ID and keep DH slots distinct.
     identity=lambda r:(r['date'],r['opponent_key'],r['game_label'])
     old_counts=Counter(map(identity,old));new_counts=Counter(map(identity,rows));old_ids=Counter(r['id'] for r in old)
     old_keys={identity(r):r['id'] for r in old if old_counts[identity(r)]==1 and old_ids[r['id']]==1}
     for r in rows:
         if new_counts[identity(r)]==1:r['id']=old_keys.get(identity(r),r['id'])
+    for row in rows:
+        matches=[a for a in old if (a['date'],a['opponent_key'])==(row['date'],row['opponent_key'])]
+        if len(matches)==1 and counts(rows)[row['date'],row['opponent_key']]==1:
+            row['id']=matches[0]['id']
+        prior=next((a for a in matches if a['id']==row['id']),None)
+        if prior:
+            for field in ('verified_status','status_source','time_source','opponent_added'):
+                if field in prior:row[field]=prior[field]
+            if prior.get('time_source') or not row.get('game_label'):row['game_label']=prior['game_label']
     if len({r['id'] for r in rows})!=len(rows):raise ValueError('duplicate schedule IDs')
     return rows
 # Reviewed official data, retained when a refresh omits game times.
@@ -281,7 +291,7 @@ def apply_seattle_times(rows):
         entry=SEA_TIMES.get(r['date'])
         if not entry or r['team']!='sea' or [r['opponent_key'],r['site']]!=entry[:2]:continue
         if sum(x['date']==r['date'] and x['team']=='sea' for x in rows)!=1:continue
-        if r.get('game_label') and r.get('time_source') is None:continue
+        if r.get('game_label'):continue
         r.update(game_label=entry[2]+' PT',time_source=entry[3])
 
 # Dated opponent listings, checked December 29. Times converted from Phoenix to Pacific.
@@ -368,7 +378,11 @@ def summarize(d,today):
     sc=Counter((r['team'],r['date'],r['opponent_key']) for r in d['schedule'])
     for r in d['schedule']:
         k=(r['team'],r['date'],r['opponent_key'])
-        r['status']='final' if cnt[k] and cnt[k]==sc[k] else 'scheduled' if r['date']>=today else 'past schedule; check results'
+        if cnt[k] and cnt[k]==sc[k]:
+            r.pop('verified_status',None)
+            r.pop('status_source',None)
+            r['status']='final'
+        else:r['status']=r.get('verified_status') or ('scheduled' if r['date']>=today else 'past schedule; check results')
     def rec(rows):return {'games':len(rows),'wins':sum(r['runs']>r['allowed'] for r in rows),'losses':sum(r['runs']<r['allowed'] for r in rows),'ties':sum(r['runs']==r['allowed'] for r in rows)}
     for t in d['teams']:
         rows=[r for r in d['schedule'] if r['team']==t['team']]
@@ -400,6 +414,16 @@ def main():
         d['as_of']=today
     retain_reviewed_schedule(d)
     summarize(d,today)
+    # First UTC run precedes private research. Baseball dates remain Pacific.
+    cycle=dt.datetime.now(dt.timezone.utc).date().isoformat()
+    if '2026-12-29'<=today<='2027-05-22' and d.get('opponent_check',{}).get('cycle')!=cycle:
+        from opponent_check import reconcile_daily, scan
+        report=reconcile_daily(d,today,scan(),cycle)
+        print('Opponent check:',json.dumps(report,sort_keys=True))
+        if report['held'] or report['unavailable']:
+            print('::warning::Opponent schedule exceptions retained for review. See Opponent check.')
+        if report['parsed']==0:raise ValueError('No official schedules available')
+        summarize(d,today)
     d['schedule'].sort(key=lambda r:(r['date'],r['team'],r['game_label'] or '',r['id']))
     new=page[:i]+json.dumps(d,ensure_ascii=True,separators=(',',':')).replace('<','\\u003c')+page[j:]
     p.write_text(new);Path('public-all-games.json').write_text(json.dumps(d,ensure_ascii=False,separators=(',',':'))+'\n');gpath.write_text(json.dumps(g,indent=2,ensure_ascii=False)+'\n')
