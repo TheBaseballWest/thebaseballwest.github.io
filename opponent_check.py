@@ -55,6 +55,12 @@ def clock(day,text,stamp=None):
         return stamp.astimezone(PT).strftime('%H:%M PT')
 
 
+# Pacific home venues confirmed from the school schedule rows. Do not
+# infer local time for away/neutral dates or an entire missing schedule.
+HOST_ONLY={('pep','leh'),('smc','mon'),('smc','uv'),('scu','uv'),
+           ('usf','hc'),('pac','hc'),('usd','ucsd')}
+
+
 def parse(doc,code):
     title=doc.xpath('string(//title)')
     if not re.search(r'\b(?:2027|2026-27)\b',title) or 'baseball' not in title.lower():
@@ -66,11 +72,15 @@ def parse(doc,code):
         state=STATES.search(text)
         status=('cancelled' if state[0].lower().startswith('cancel') else 'postponed') if state else ''
         label=clock(d,text,stamp)
+        # Preserve the existing date-only LMU adapter outside the reviewed
+        # Fullerton matchup. Some other LMU rows disagree by five minutes.
+        if code=='lmu' and not (other=='csf' and v=='home'):label=None
         # Host wall-clock labels are Pacific for these California/Oregon doubleheaders.
         if (not state and not label and
                 ((v=='home' and code in ('pac','usf','smc','por','ucd') and
                   (d in ('2027-02-20','2027-02-27','2027-03-06','2027-03-20') or
                    (code,d) in {('pac','2027-05-15'),('por','2027-04-14'),('usf','2027-05-05')}))
+                 or (v=='home' and (code,other) in HOST_ONLY)
                  or (code,other,d)==('scu','ucd','2027-02-20'))):
             local=re.search(r'\b(1[0-2]|[1-9])(?::([0-5]\d))?\s*([ap])\.?m\.?(?!\s*[ECMP][SD]?T\b)',text,re.I)
             if local and not re.search(r'TBA|TBD',text,re.I):
@@ -109,9 +119,13 @@ def parse(doc,code):
                 heading=cells[1].xpath(".//*[contains(@class,'team__heading')]")
                 short=cells[1].xpath(".//*[contains(@class,'__opponent-name')]")
                 name=txt(heading[0]) if heading else txt(cells[1])
-                if code=='ark':
+                if code in ('ark','lmu'):
                     opp=cells[1].xpath(".//*[@class='schedule-default-event__name']")
                     side=cells[0].xpath(".//*[contains(@class,'__venue-type')]")
+                    if code=='lmu' and opp:
+                        markers=cells[0].xpath(".//*[contains(@class,'--venue-')]/@class")
+                        if markers and '--venue-home' in markers[0]:name='vs.'+txt(opp[0])
+                        if markers and '--venue-away' in markers[0]:name='at'+txt(opp[0])
                     if opp and side and txt(side[0]) in ('home','away'):
                         name=('vs.' if txt(side[0])=='home' else 'at')+txt(opp[0])
                 if short and re.match(r'^(at|vs\.?)',name,re.I):
@@ -234,6 +248,23 @@ def reconcile_daily(data,day,observations,cycle=None):
         a,b=sources.get(team,[]),sources.get(opp,[])
         def note(reason):reviewed.append([team,d,opp,reason])
         if not any(x[2] for x in a+b):
+            # A single host listing can fill a blank start on a reviewed date.
+            # Never use it to add another fixture, change a date or cancel one.
+            dates=decisions.get((team,opp))
+            host_date=dates and d==dates[0]
+            if (not b and len(a)==len(group)==1 and a[0][0]==group[0]['site']=='home'
+                    and (host_date or ((team,opp) in HOST_ONLY and opp not in pages))
+                    and not group[0].get('verified_status')):
+                current=group[0].get('game_label')
+                start=a[0][1]
+                if start and not current:
+                    group[0].update(game_label=start,time_source=pages[team])
+                    changes.append([team,d,opp,'time'])
+                elif current and current!=start:
+                    flag('host time changed or withdrawn')
+                if not host_date:
+                    note('home schedule only; visiting schedule unavailable')
+                    continue
             if series_ok and {team,opp}=={'pac','por'} and (d=='2027-04-29' or d=='2027-05-02'):
                 if d=='2027-04-29' and not group and not seen[item].get('pac'):
                     note('outside league series; not a fourth game')
@@ -257,6 +288,23 @@ def reconcile_daily(data,day,observations,cycle=None):
                 note('both list Hillsboro; Portland designated home on its schedule')
                 continue
         if not b:
+            # The league game has two team views. Only mirror a reviewed
+            # start when the listing belongs to this opponent and venue.
+            if (opp=='sea' and opp not in pages and len(a)==len(group)==1 and not a[0][2]
+                    and group[0].get('scope')=='wcc' and a[0][0]==group[0]['site']
+                    and not group[0].get('verified_status')):
+                reciprocal=by_slot.get((opp,d,team),[])
+                if len(reciprocal)==1:
+                    source=reciprocal[0]
+                    label=source.get('game_label')
+                    if (label and source.get('time_source') in urls(team)
+                            and source.get('scope')=='wcc' and source['site']==FLIP[a[0][0]]
+                            and source['status']=='scheduled' and group[0]['status']=='scheduled'):
+                        if (a[0][1] and a[0][1]!=label) or group[0].get('game_label') not in (None,label):
+                            flag('reciprocal time differs')
+                        elif not group[0].get('game_label'):
+                            group[0].update(game_label=label,time_source=source['time_source'])
+                            changes.append([team,d,opp,'reciprocal time'])
             if any(s for _,_,s in a):flag('program status needs second source')
             elif opp in pages:flag('opponent listing absent')
             continue

@@ -3,6 +3,35 @@ from pathlib import Path
 from unittest.mock import patch
 spec=importlib.util.spec_from_file_location('refresh_all','refresh-all-games.py');m=importlib.util.module_from_spec(spec);spec.loader.exec_module(m)
 class Tests(unittest.TestCase):
+    def test_reciprocal_view(self):
+        from opponent_check import reconcile_daily,urls
+        a=dict(id='a',team='usf',date='2027-05-07',opponent='Seattle U',site='away',status='scheduled',scope='wcc')
+        b=dict(a,id='b',team='sea',opponent='San Francisco',site='home',game_label='15:00 PT',time_source=urls('pac')[0])
+        data={'schedule':[a,b]}
+        def run():reconcile_daily(data,'2026-12-29',[('usf',urls('usf')[0],[(a['date'],'sea','away',None,'')])])
+        run()
+        self.assertNotIn('game_label',a)
+        b['time_source']=urls('usf')[0]
+        run()
+        self.assertEqual(a['game_label'],'15:00 PT')
+        self.assertEqual(len(data['schedule']),2)
+
+    def test_single_host_fill(self):
+        from opponent_check import reconcile_daily,urls
+        row=dict(team='usf',date='2027-03-06',opponent='Holy Cross',site='home',id='abc',status='scheduled')
+        def check(start,venue='home',state=''):
+            return reconcile_daily({'schedule':[row]},'2026-12-29',[
+                ('usf',urls('usf')[0],[(row['date'],'hc',venue,start,state)])])
+        check('11:00 PT','away')
+        self.assertNotIn('game_label',row)
+        check('13:00 PT')
+        self.assertEqual(row['game_label'],'13:00 PT')
+        self.assertEqual(row['time_source'],urls('usf')[0])
+        self.assertTrue(check('14:00 PT')['held'])
+        self.assertTrue(check(None)['held'])
+        self.assertTrue(check(None,state='cancelled')['held'])
+        self.assertEqual((row['game_label'],row['status']),('13:00 PT','scheduled'))
+
     def test_review_not_attached_to_different_opponent(self):
         from opponent_check import review_cards
         flag=['lmu','2027-04-06','csf','date disagreement']
