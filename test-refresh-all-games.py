@@ -3,6 +3,20 @@ from pathlib import Path
 from unittest.mock import patch
 spec=importlib.util.spec_from_file_location('refresh_all','refresh-all-games.py');m=importlib.util.module_from_spec(spec);spec.loader.exec_module(m)
 class Tests(unittest.TestCase):
+    def test_reviewed_dates(self):
+        from copy import deepcopy
+        rows=[]
+        m.reviewed_opponents(rows,'2026-12-29')
+        self.assertEqual(len(rows),8)
+        self.assertEqual([x['game_label'] for x in rows[:4]],['17:30 PT','12:00 PT','13:00 PT','13:00 PT'])
+        self.assertEqual(sum(x['team']=='sea' for x in rows),6)
+        rows.append(dict(rows[5],id='second',game_label='Game 2'))
+        before=deepcopy(rows)
+        m.reviewed_opponents(rows,'2026-12-29')
+        self.assertEqual(rows,before)
+        rows[0]['site']='home'
+        with self.assertRaises(ValueError):m.reviewed_opponents(rows,'2026-12-29')
+
     @classmethod
     def setUpClass(cls):
         cls.data=m.extract(Path('all-games.html').read_text())[0]

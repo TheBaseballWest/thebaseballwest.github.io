@@ -57,6 +57,11 @@ def reconcile(k,old,new,url,conf,series,today):
             label=sid[5:7]+':'+sid[7:]+' (source-listed time)' if len(rr)>1 and sid and re.fullmatch(r'time-[0-2][0-9][0-5][0-9]',sid) else None
             rows.append({'id':digest([k,d,o,sid if len(rr)>1 else '']),'team':k,'date':d,'opponent':re.sub(r'\s*\(DH\)\s*$','',r['opponent'],flags=re.I).strip('* '),'opponent_key':o,'site':r['site'],'scope':'nonconference','source':url,'game_label':label,'status':'scheduled' if d>=today else 'past schedule; check results'})
     def counts(x):return Counter((r['date'],r['opponent_key']) for r in x)
+    # Check completeness against the school's own rows. Retain reviewed opponent-only games.
+    if len(rows)>=20 and k in ('usd','sea'):
+        combined=list(rows)
+        reviewed_opponents(combined,today)
+        rows=[x for x in combined if x['team']==k]
     if len(rows)<20 or counts(old)-counts(rows):raise ValueError('incomplete or changed schedule; previous verified dates retained')
     for a in old:
         matches=[r for r in rows if (r['date'],r['opponent_key'])==(a['date'],a['opponent_key'])]
@@ -279,6 +284,36 @@ def apply_seattle_times(rows):
         if r.get('game_label') and r.get('time_source') is None:continue
         r.update(game_label=entry[2]+' PT',time_source=entry[3])
 
+# Dated opponent listings, checked December 29. Times converted from Phoenix to Pacific.
+# New Mexico announced three games but dated only two. Never infer a DH slot.
+OPPONENT_DATES = (
+    ('sea','Arizona State','away','https://thesundevils.com/sports/baseball/schedule',
+     [('03-12','17:30 PT'),('03-13','12:00 PT'),('03-14','13:00 PT'),('03-15','13:00 PT')]),
+    ('sea','New Mexico','home','https://golobos.com/sports/baseball/schedule',
+     [('03-19',None),('03-20',None)]),
+    ('usd','CSUN','home','https://gomatadors.com/sports/baseball/schedule/2027?grid=true',
+     [('02-27',None)]),
+    ('usd','UC Riverside','home','https://gohighlanders.com/sports/baseball/schedule/2027?grid=true',
+     [('02-28',None)]),
+)
+
+def reviewed_opponents(rows,day):
+    for team,name,site,url,slots in OPPONENT_DATES:
+        op=opkey(name)
+        for md,label in slots:
+            date='2027-'+md
+            same=[x for x in rows if x['team']==team and x['date']==date]
+            if same:
+                # Preserve school IDs, final states and every explicitly distinguished game.
+                matches=[x for x in same if x['opponent_key']==op and x['site']==site]
+                if not matches:raise ValueError('opponent schedule conflict: '+team+' '+date)
+                if len(same)==1 and label and not matches[0].get('game_label'):
+                    matches[0].update(game_label=label,time_source=url)
+                continue
+            rows.append(dict(id=digest([team,date,op,''])[:24],team=team,date=date,opponent=name,
+                             opponent_key=op,site=site,source=url,game_label=label,scope='nonconference',
+                             status='scheduled' if date>=day else 'past schedule; check results'))
+
 def retain_reviewed_schedule(d):
     rows=d['schedule']
     sea=next(t for t in d['teams'] if t['team']=='sea')
@@ -289,6 +324,7 @@ def retain_reviewed_schedule(d):
                     'opponent_key':'other:washington','site':'home','scope':'nonconference','source':WASHINGTON_SCHEDULE_SOURCE,
                     'game_label':'16:00 (source-listed time)','status':'scheduled'})
     if not sea.get("schedule_source_verified"):apply_seattle_times(rows)
+    reviewed_opponents(rows,d['as_of'])
     for key,entries in REVIEWED_DOUBLEHEADERS.items():
         found=[r for r in rows if (r['team'],r['date'],r['opponent_key'])==key]
         if not found:continue
