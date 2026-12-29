@@ -171,6 +171,11 @@ def scan():
     with ThreadPoolExecutor(max_workers=9) as pool:
         return list(pool.map(collect,SCHOOLS))
 
+def review_cards(rows,reviewed):
+    notes={tuple(entry[:3]):entry[3] for entry in reviewed}
+    return {r['id']:notes[slot(r)] for r in rows if slot(r) in notes}
+
+
 def reconcile_daily(data,day,observations,cycle=None):
     """Use exact day, school, venue and multiplicity. Never infer a cancellation."""
     rows=data['schedule']
@@ -349,5 +354,5 @@ def reconcile_daily(data,day,observations,cycle=None):
     if len({r['id'] for r in rows})!=len(rows):raise ValueError('duplicate schedule ID')
     data['opponent_check']=dict(day=day,cycle=cycle,schools=len(SCHOOLS),parsed=len(pages),
         unavailable=sorted(set(SCHOOLS)-set(pages)),matched=matched,changes=changes,
-        pending=sorted(pending),held=held,reviewed=reviewed,partial=sorted(partial))
+        pending=sorted(pending),held=held,reviewed=reviewed,review_cards=review_cards(rows,reviewed),partial=sorted(partial))
     return data['opponent_check']

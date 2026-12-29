@@ -3,6 +3,13 @@ from pathlib import Path
 from unittest.mock import patch
 spec=importlib.util.spec_from_file_location('refresh_all','refresh-all-games.py');m=importlib.util.module_from_spec(spec);spec.loader.exec_module(m)
 class Tests(unittest.TestCase):
+    def test_review_not_attached_to_different_opponent(self):
+        from opponent_check import review_cards
+        flag=['lmu','2027-04-06','csf','date disagreement']
+        game=dict(team='lmu',date='2027-04-06',opponent='CSU Bakersfield',id='bak')
+        self.assertEqual(review_cards([game],[flag]),{})
+        self.assertEqual(review_cards([dict(game,opponent='Cal State Fullerton',id='csf')],[flag]),{'csf':flag[-1]})
+
     def test_schedule_adapters(self):
         from opponent_check import parse,html
         for code,name,side,date,expected in [
