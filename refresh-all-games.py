@@ -45,6 +45,9 @@ def reconcile(k,old,new,url,conf,series,today):
         if not named(n):continue
         o=opkey(n);d=r['date']
         if o==k or o=='other:' or dt.date.fromisoformat(d).year!=2027:continue
+        if (k,d,o)==('por','2027-04-29','pac') and all(
+                ('2027-'+md,frozenset(('por','pac'))) in conf for md in ('04-30','05-01','05-02')):
+            continue # reviewed alternative league date
         scope=classify(k,o,d,conf,series)
         if scope=='wcc':continue
         if scope=='unclassified' or r.get('official_wcc'):raise ValueError('conference date requires review')

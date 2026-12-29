@@ -3,6 +3,40 @@ from pathlib import Path
 from unittest.mock import patch
 spec=importlib.util.spec_from_file_location('refresh_all','refresh-all-games.py');m=importlib.util.module_from_spec(spec);spec.loader.exec_module(m)
 class Tests(unittest.TestCase):
+    def test_schedule_adapters(self):
+        from opponent_check import parse,html
+        for code,name,side,date,expected in [
+                ('sj','vs.Nevada','','<span>Thu, Mar</span><span class="schedule-event-date__day">25</span>','nev'),
+                ('neb','atPepperdine','','<span class="schedule-event-date__label">Mar 4</span>','pep'),
+                ('ark','Arkansasvs. <span class="schedule-default-event__name">Santa Clara</span>',
+                 '<span class="schedule-event-date__venue-type">home</span>','<span class="schedule-event-date__day">Mar 5</span>','scu')]:
+            body=f'<table><tr><th>Date</th><th>Teams</th></tr><tr><th>{side}{date}</th><td>{name}</td><td>TBA</td></tr></table>'
+            self.assertEqual(parse(html.fromstring('<title>Baseball 2027</title>'+body),code)[0][1],expected)
+            self.assertFalse(parse(html.fromstring('<title>Baseball 2026</title>'+body),code))
+
+    def test_identity_and_venue(self):
+        from opponent_check import parse,html
+        for code,name,location,href,venue,opp in [('ore','Santa Clara','Eugene, Ore.','https://santaclarabroncos.com/','home','scu'),
+                ('az','San Diego','Tucson','https://ucsdtritons.com/','home','ucsd')]:
+            stamp='<span class="s-stamp__text">vs</span>' if code=='az' else ''
+            page=f"""<title>2027 Baseball Schedule</title><div data-test-id="s-game-card-standard__root">{stamp}
+            <a data-test-id="s-game-card-standard__header-team-opponent-link" href="{href}">{name}</a>
+            <div data-test-id="s-game-card-facility-and-location__standard-location-details">{location}</div>
+            <span data-test-id="s-game-card-standard__header-game-date">Mar 5 (Fri)</span></div>"""
+            self.assertEqual(parse(html.fromstring(page),code)[0][:3],('2027-03-05',opp,venue))
+
+    def test_time_disagreement_reopens(self):
+        from opponent_check import reconcile_daily,urls
+        r=dict(team='pep',date='2027-02-26',opponent='Fresno State',status='scheduled',site='home',id='a')
+        data=dict(schedule=[r])
+        def check(time):
+            return reconcile_daily(data,'2027-01-01',[
+                ('pep',urls('pep')[0],[(r['date'],'fres','home','13:30 PT','')]),
+                ('fres',urls('fres')[0],[(r['date'],'pep','away',time,'')])])
+        self.assertTrue(check('13:35 PT')['reviewed'])
+        self.assertEqual(r['game_label'],'13:30 PT')
+        self.assertTrue(check('14:00 PT')['held'])
+
     def test_daily_opponents(self):
         from opponent_check import reconcile_daily,urls
         from copy import deepcopy
