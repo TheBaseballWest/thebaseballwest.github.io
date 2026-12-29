@@ -76,6 +76,209 @@ REVIEWED_DOUBLEHEADERS = {
     ("por","2027-03-20","other:utahtech"): [{"id":"a00a976ef1d11610091a5ce2","game_label":"13:00 (source-listed time)"},{"id":"5aa884403ef2283efa10f302","game_label":"16:00 (source-listed time)"}],
 }
 WASHINGTON_SCHEDULE_SOURCE='https://gohuskies.com/sports/baseball/schedule/2027'
+# Opponent schedule times reviewed December 29, 2026. Penn State lists Eastern time.
+SEA_TIMES={
+  "2027-02-19": [
+    "other:fresnostate",
+    "away",
+    "18:05",
+    "https://gobulldogs.com/sports/baseball/schedule"
+  ],
+  "2027-02-20": [
+    "other:fresnostate",
+    "away",
+    "15:05",
+    "https://gobulldogs.com/sports/baseball/schedule"
+  ],
+  "2027-02-21": [
+    "other:fresnostate",
+    "away",
+    "13:05",
+    "https://gobulldogs.com/sports/baseball/schedule"
+  ],
+  "2027-03-04": [
+    "other:sacramentostate",
+    "away",
+    "18:00",
+    "https://hornetsports.com/sports/baseball/schedule/2027?grid=true"
+  ],
+  "2027-03-05": [
+    "other:sacramentostate",
+    "away",
+    "18:00",
+    "https://hornetsports.com/sports/baseball/schedule/2027?grid=true"
+  ],
+  "2027-03-06": [
+    "other:sacramentostate",
+    "away",
+    "14:00",
+    "https://hornetsports.com/sports/baseball/schedule/2027?grid=true"
+  ],
+  "2027-03-07": [
+    "other:sacramentostate",
+    "away",
+    "13:00",
+    "https://hornetsports.com/sports/baseball/schedule/2027?grid=true"
+  ],
+  "2027-03-09": [
+    "other:pennstate",
+    "home",
+    "14:00",
+    "https://gopsusports.com/sports/baseball/schedule"
+  ],
+  "2027-03-10": [
+    "other:pennstate",
+    "home",
+    "14:00",
+    "https://gopsusports.com/sports/baseball/schedule"
+  ],
+  "2027-03-25": [
+    "pep",
+    "away",
+    "15:00",
+    "https://pepperdinewaves.com/sports/baseball/schedule/2027?grid=true"
+  ],
+  "2027-03-26": [
+    "pep",
+    "away",
+    "15:00",
+    "https://pepperdinewaves.com/sports/baseball/schedule/2027?grid=true"
+  ],
+  "2027-03-27": [
+    "pep",
+    "away",
+    "12:00",
+    "https://pepperdinewaves.com/sports/baseball/schedule/2027?grid=true"
+  ],
+  "2027-03-30": [
+    "other:washingtonstate",
+    "away",
+    "16:00",
+    "https://wsucougars.com/sports/baseball/schedule"
+  ],
+  "2027-03-31": [
+    "other:washingtonstate",
+    "away",
+    "14:00",
+    "https://wsucougars.com/sports/baseball/schedule"
+  ],
+  "2027-04-02": [
+    "smc",
+    "home",
+    "15:00",
+    "https://smcgaels.com/sports/baseball/schedule/2027?grid=true"
+  ],
+  "2027-04-03": [
+    "smc",
+    "home",
+    "14:00",
+    "https://smcgaels.com/sports/baseball/schedule/2027?grid=true"
+  ],
+  "2027-04-04": [
+    "smc",
+    "home",
+    "13:00",
+    "https://smcgaels.com/sports/baseball/schedule/2027?grid=true"
+  ],
+  "2027-04-13": [
+    "other:washington",
+    "home",
+    "16:00",
+    "https://gohuskies.com/sports/baseball/schedule/2027"
+  ],
+  "2027-04-16": [
+    "por",
+    "away",
+    "18:00",
+    "https://portlandpilots.com/sports/baseball/schedule/2027?grid=true"
+  ],
+  "2027-04-17": [
+    "por",
+    "away",
+    "15:00",
+    "https://portlandpilots.com/sports/baseball/schedule/2027?grid=true"
+  ],
+  "2027-04-18": [
+    "por",
+    "away",
+    "12:00",
+    "https://portlandpilots.com/sports/baseball/schedule/2027?grid=true"
+  ],
+  "2027-04-27": [
+    "other:washington",
+    "home",
+    "16:00",
+    "https://gohuskies.com/sports/baseball/schedule/2027"
+  ],
+  "2027-04-30": [
+    "lmu",
+    "away",
+    "18:00",
+    "https://lmulions.com/sports/baseball/schedule/season/2027"
+  ],
+  "2027-05-01": [
+    "lmu",
+    "away",
+    "15:00",
+    "https://lmulions.com/sports/baseball/schedule/season/2027"
+  ],
+  "2027-05-02": [
+    "lmu",
+    "away",
+    "12:00",
+    "https://lmulions.com/sports/baseball/schedule/season/2027"
+  ],
+  "2027-05-03": [
+    "other:ucriverside",
+    "away",
+    "11:00",
+    "https://gohighlanders.com/sports/baseball/schedule/2027"
+  ],
+  "2027-05-07": [
+    "usf",
+    "home",
+    "15:00",
+    "https://usfdons.com/sports/baseball/schedule/2027?grid=true"
+  ],
+  "2027-05-08": [
+    "usf",
+    "home",
+    "14:00",
+    "https://usfdons.com/sports/baseball/schedule/2027?grid=true"
+  ],
+  "2027-05-09": [
+    "usf",
+    "home",
+    "12:00",
+    "https://usfdons.com/sports/baseball/schedule/2027?grid=true"
+  ],
+  "2027-05-14": [
+    "scu",
+    "away",
+    "18:05",
+    "https://santaclarabroncos.com/sports/baseball/schedule/2027?grid=true"
+  ],
+  "2027-05-15": [
+    "scu",
+    "away",
+    "13:05",
+    "https://santaclarabroncos.com/sports/baseball/schedule/2027?grid=true"
+  ],
+  "2027-05-16": [
+    "scu",
+    "away",
+    "12:05",
+    "https://santaclarabroncos.com/sports/baseball/schedule/2027?grid=true"
+  ]
+}
+def apply_seattle_times(rows):
+    for r in rows:
+        entry=SEA_TIMES.get(r['date'])
+        if not entry or r['team']!='sea' or [r['opponent_key'],r['site']]!=entry[:2]:continue
+        if sum(x['date']==r['date'] and x['team']=='sea' for x in rows)!=1:continue
+        if r.get('game_label') and r.get('time_source') is None:continue
+        r.update(game_label=entry[2]+' PT',time_source=entry[3])
+
 def retain_reviewed_schedule(d):
     rows=d['schedule']
     sea=next(t for t in d['teams'] if t['team']=='sea')
@@ -85,6 +288,7 @@ def retain_reviewed_schedule(d):
                 rows.append({'id':digest(['sea',date,'other:washington','']),'team':'sea','date':date,'opponent':'Washington',
                     'opponent_key':'other:washington','site':'home','scope':'nonconference','source':WASHINGTON_SCHEDULE_SOURCE,
                     'game_label':'16:00 (source-listed time)','status':'scheduled'})
+    if not sea.get("schedule_source_verified"):apply_seattle_times(rows)
     for key,entries in REVIEWED_DOUBLEHEADERS.items():
         found=[r for r in rows if (r['team'],r['date'],r['opponent_key'])==key]
         if not found:continue

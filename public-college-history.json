@@ -1,7 +1,7 @@
 {
   "schema": "baseball-west-public-college-history-v1",
   "season": 2027,
-  "as_of": "2026-12-25",
+  "as_of": "2026-12-29",
   "records": [
     {
       "name": "Alex Dolan",
@@ -1229,8 +1229,8 @@
       "partial": false
     },
     {
-      "name": "Joel Roberts",
       "id": "d3851ae35ce977c4bcd8abb4",
+      "name": "Joel Roberts",
       "current_team": "smc",
       "previous_team": "San Joaquin Delta College",
       "season": 2025,
@@ -1267,8 +1267,8 @@
       "partial": false
     },
     {
-      "name": "Alex Dolan",
       "id": "c2f40dc28fac368f858aaf66",
+      "name": "Alex Dolan",
       "current_team": "smc",
       "previous_team": "Glendale Community College",
       "season": 2025,
@@ -1304,8 +1304,8 @@
       "partial": false
     },
     {
-      "name": "Alex Gamboa",
       "id": "983a05fafc13dc128146f8ff",
+      "name": "Alex Gamboa",
       "current_team": "lmu",
       "previous_team": "lmu",
       "season": 2026,
@@ -1338,8 +1338,8 @@
       "partial": false
     },
     {
-      "name": "Matt Moreno",
       "id": "f1dfc7b72b6ad24e56c1e24b",
+      "name": "Matt Moreno",
       "current_team": "lmu",
       "previous_team": "lmu",
       "season": 2026,
@@ -1372,8 +1372,8 @@
       "partial": false
     },
     {
-      "name": "Matt Moreno",
       "id": "f1dfc7b72b6ad24e56c1e24b",
+      "name": "Matt Moreno",
       "current_team": "lmu",
       "previous_team": "lmu",
       "season": 2026,
@@ -1407,8 +1407,8 @@
       "partial": false
     },
     {
-      "name": "Matt Moreno",
       "id": "f1dfc7b72b6ad24e56c1e24b",
+      "name": "Matt Moreno",
       "current_team": "lmu",
       "previous_team": "lmu",
       "season": 2025,
@@ -1442,8 +1442,8 @@
       "partial": false
     },
     {
-      "name": "JD Dunn",
       "id": "e956f4c0fcda1ef480c386b8",
+      "name": "JD Dunn",
       "current_team": "lmu",
       "previous_team": "lmu",
       "season": 2026,
@@ -1476,8 +1476,8 @@
       "partial": false
     },
     {
-      "name": "JD Dunn",
       "id": "e956f4c0fcda1ef480c386b8",
+      "name": "JD Dunn",
       "current_team": "lmu",
       "previous_team": "lmu",
       "season": 2025,
@@ -1510,8 +1510,8 @@
       "partial": false
     },
     {
-      "name": "Max Schneider",
       "id": "8c39f77f6162d3a7c8b484f1",
+      "name": "Max Schneider",
       "current_team": "lmu",
       "previous_team": "lmu",
       "season": 2026,
@@ -1545,8 +1545,8 @@
       "partial": false
     },
     {
-      "name": "Jake Lyall",
       "id": "535612c7a79e49a12f16dfee",
+      "name": "Jake Lyall",
       "current_team": "lmu",
       "previous_team": "lmu",
       "season": 2026,
@@ -1579,8 +1579,8 @@
       "partial": false
     },
     {
-      "name": "Jake Lyall",
       "id": "535612c7a79e49a12f16dfee",
+      "name": "Jake Lyall",
       "current_team": "lmu",
       "previous_team": "lmu",
       "season": 2026,
@@ -1602,8 +1602,8 @@
       "partial": false
     },
     {
-      "name": "Noah Malone",
       "id": "f1e4e891b82300630f6c5bca",
+      "name": "Noah Malone",
       "current_team": "lmu",
       "previous_team": "lmu",
       "season": 2026,
@@ -1636,8 +1636,8 @@
       "partial": false
     },
     {
-      "name": "Niko Riera",
       "id": "d754ff1b15c8917afac9be21",
+      "name": "Niko Riera",
       "current_team": "lmu",
       "previous_team": "lmu",
       "season": 2026,
@@ -1671,26 +1671,8 @@
       "partial": false
     },
     {
-      "name": "Niko Riera",
-      "id": "d754ff1b15c8917afac9be21",
-      "current_team": "lmu",
-      "previous_team": "Long Beach City College",
-      "season": 2025,
-      "role": "pitching",
-      "stats": {
-        "APP": "13",
-        "W": "2",
-        "L": "1",
-        "SV": "4",
-        "SO": "29",
-        "IP": "17.2"
-      },
-      "source": "https://lmulions.com/sports/baseball/roster/player/niko-riera",
-      "partial": true
-    },
-    {
-      "name": "Nate Stiveson",
       "id": "cc69ed37589a1895885105d6",
+      "name": "Nate Stiveson",
       "current_team": "lmu",
       "previous_team": "lmu",
       "season": 2026,
@@ -1723,8 +1705,8 @@
       "partial": false
     },
     {
-      "name": "Alec Johnson",
       "id": "a531fbd9e9887233fbe9faa2",
+      "name": "Alec Johnson",
       "current_team": "lmu",
       "previous_team": "lmu",
       "season": 2026,
@@ -1758,28 +1740,8 @@
       "partial": false
     },
     {
-      "name": "Andrew Phillips",
-      "id": "8975a405a09e2a199b0858f4",
-      "current_team": "lmu",
-      "previous_team": "Santa Ana College",
-      "season": 2026,
-      "role": "pitching",
-      "stats": {
-        "APP": "19",
-        "GS": "12",
-        "W": "10",
-        "L": "0",
-        "ERA": "4.45",
-        "WHIP": "1.40",
-        "SO": "69",
-        "IP": "87.0"
-      },
-      "source": "https://lmulions.com/sports/baseball/roster/player/andrew-phillips",
-      "partial": true
-    },
-    {
-      "name": "Cam Casado",
       "id": "79a9dc7f0acb86a69bdd4263",
+      "name": "Cam Casado",
       "current_team": "lmu",
       "previous_team": "Citrus College",
       "season": 2026,
@@ -1816,8 +1778,8 @@
       "partial": false
     },
     {
-      "name": "Cam Casado",
       "id": "79a9dc7f0acb86a69bdd4263",
+      "name": "Cam Casado",
       "current_team": "lmu",
       "previous_team": "Chaffey College",
       "season": 2025,
@@ -1853,25 +1815,8 @@
       "partial": false
     },
     {
-      "name": "Will Kaczynski",
-      "id": "a4f9d2e7d2760cf8ddea1358",
-      "current_team": "lmu",
-      "previous_team": "Ventura College",
-      "season": 2026,
-      "role": "pitching",
-      "stats": {
-        "GS": "11",
-        "W": "5",
-        "ERA": "3.53",
-        "WHIP": "1.22",
-        "IP": "51.0"
-      },
-      "source": "https://lmulions.com/sports/baseball/roster/player/will-kaczynski",
-      "partial": true
-    },
-    {
-      "name": "Ryan Hughes",
       "id": "15d49713c11b4ad4731c9cbc",
+      "name": "Ryan Hughes",
       "current_team": "usd",
       "previous_team": "Toledo",
       "season": 2026,
@@ -1905,8 +1850,8 @@
       "partial": false
     },
     {
-      "name": "Ryan Hughes",
       "id": "15d49713c11b4ad4731c9cbc",
+      "name": "Ryan Hughes",
       "current_team": "usd",
       "previous_team": "Toledo",
       "season": 2025,
@@ -1940,8 +1885,8 @@
       "partial": false
     },
     {
-      "name": "Luke Haney",
       "id": "af86a51b27095d532c3313a8",
+      "name": "Luke Haney",
       "current_team": "pac",
       "previous_team": "American River College",
       "season": 2026,
@@ -1978,23 +1923,8 @@
       "partial": false
     },
     {
-      "name": "Dylan Westbrook",
-      "id": "745f444420f5178c1f21e838",
-      "current_team": "pac",
-      "previous_team": "American River College",
-      "season": 2026,
-      "role": "batting",
-      "stats": {
-        "AVG": ".359",
-        "RBI": "17",
-        "GP": "28"
-      },
-      "source": "https://pacifictigers.com/news/2026/8/25/baseball-announces-29-newcomers-for-2027-season.aspx",
-      "partial": true
-    },
-    {
-      "name": "Hank Hansen",
       "id": "6ba15f27b7cc4160ae16fabf",
+      "name": "Hank Hansen",
       "current_team": "pac",
       "previous_team": "Cuesta College",
       "season": 2026,
@@ -2985,8 +2915,8 @@
       "partial": true
     },
     {
-      "name": "Trevor Stowe",
       "id": "6a884167ede6dae544acd7c4",
+      "name": "Trevor Stowe",
       "current_team": "pep",
       "previous_team": "Washington State",
       "season": 2026,
@@ -3020,8 +2950,8 @@
       "partial": false
     },
     {
-      "name": "Trevor Stowe",
       "id": "6a884167ede6dae544acd7c4",
+      "name": "Trevor Stowe",
       "current_team": "pep",
       "previous_team": "Washington State",
       "season": 2025,
@@ -3055,8 +2985,8 @@
       "partial": false
     },
     {
-      "name": "Jude Abbadessa",
       "id": "ed8ea0e2792bf71d47acd988",
+      "name": "Jude Abbadessa",
       "current_team": "pep",
       "previous_team": "Connecticut",
       "season": 2025,
@@ -3090,8 +3020,8 @@
       "partial": false
     },
     {
-      "name": "Magnus Nelson",
       "id": "2ad26c795788e655a8dedc64",
+      "name": "Magnus Nelson",
       "current_team": "usf",
       "previous_team": "usf",
       "season": 2026,
@@ -3125,8 +3055,8 @@
       "partial": false
     },
     {
-      "name": "Zach Nagy",
       "id": "e977a9b70c800182cbd6b517",
+      "name": "Zach Nagy",
       "current_team": "usf",
       "previous_team": "usf",
       "season": 2026,
@@ -3711,25 +3641,6 @@
       "id": "f40e21c2cfc2b1ddba5daeec",
       "current_team": "lmu",
       "previous_team": "Lane Community College",
-      "season": 2026,
-      "role": "pitching",
-      "stats": {
-        "APP": "15",
-        "GS": "13",
-        "W": "8",
-        "ERA": "3.16",
-        "WHIP": "1.13",
-        "SO": "66",
-        "IP": "68.1"
-      },
-      "source": "https://lmulions.com/sports/baseball/roster/player/lucas-geren",
-      "partial": true
-    },
-    {
-      "name": "Lucas Geren",
-      "id": "f40e21c2cfc2b1ddba5daeec",
-      "current_team": "lmu",
-      "previous_team": "Lane Community College",
       "season": 2025,
       "role": "pitching",
       "stats": {
@@ -3747,34 +3658,6 @@
       },
       "source": "https://lmulions.com/sports/baseball/roster/player/lucas-geren",
       "partial": false
-    },
-    {
-      "name": "Lucas Geren",
-      "id": "f40e21c2cfc2b1ddba5daeec",
-      "current_team": "lmu",
-      "previous_team": "Lane Community College",
-      "season": 2026,
-      "role": "fielding",
-      "stats": {
-        "TC": "20",
-        "FLD%": ".950"
-      },
-      "source": "https://lmulions.com/sports/baseball/roster/player/lucas-geren",
-      "partial": true
-    },
-    {
-      "name": "Lucas Geren",
-      "id": "f40e21c2cfc2b1ddba5daeec",
-      "current_team": "lmu",
-      "previous_team": "Lane Community College",
-      "season": 2025,
-      "role": "fielding",
-      "stats": {
-        "TC": "8",
-        "FLD%": "1.000"
-      },
-      "source": "https://lmulions.com/sports/baseball/roster/player/lucas-geren",
-      "partial": true
     },
     {
       "name": "Preston Armstrong",
@@ -3958,8 +3841,8 @@
       "partial": false
     },
     {
-      "name": "Matt Moreno",
       "id": "f1dfc7b72b6ad24e56c1e24b",
+      "name": "Matt Moreno",
       "current_team": "lmu",
       "previous_team": "lmu",
       "season": 2026,
@@ -3975,8 +3858,8 @@
       "partial": false
     },
     {
-      "name": "Noah Malone",
       "id": "f1e4e891b82300630f6c5bca",
+      "name": "Noah Malone",
       "current_team": "lmu",
       "previous_team": "lmu",
       "season": 2026,
@@ -3992,8 +3875,8 @@
       "partial": false
     },
     {
-      "name": "Alex Gamboa",
       "id": "983a05fafc13dc128146f8ff",
+      "name": "Alex Gamboa",
       "current_team": "lmu",
       "previous_team": "lmu",
       "season": 2026,
@@ -4009,8 +3892,8 @@
       "partial": false
     },
     {
-      "name": "JD Dunn",
       "id": "e956f4c0fcda1ef480c386b8",
+      "name": "JD Dunn",
       "current_team": "lmu",
       "previous_team": "lmu",
       "season": 2026,
@@ -4026,8 +3909,8 @@
       "partial": false
     },
     {
-      "name": "Nate Stiveson",
       "id": "cc69ed37589a1895885105d6",
+      "name": "Nate Stiveson",
       "current_team": "lmu",
       "previous_team": "lmu",
       "season": 2026,
@@ -4043,8 +3926,8 @@
       "partial": false
     },
     {
-      "name": "Matt Champion",
       "id": "cd3b8d4d72b4f434f6eae9dd",
+      "name": "Matt Champion",
       "current_team": "lmu",
       "previous_team": "lmu",
       "season": 2026,
@@ -4060,8 +3943,8 @@
       "partial": false
     },
     {
-      "name": "Max Schneider",
       "id": "8c39f77f6162d3a7c8b484f1",
+      "name": "Max Schneider",
       "current_team": "lmu",
       "previous_team": "lmu",
       "season": 2026,
@@ -4077,8 +3960,8 @@
       "partial": false
     },
     {
-      "name": "Adam Behrens",
       "id": "d37cd0923568cb6cc7e327d6",
+      "name": "Adam Behrens",
       "current_team": "lmu",
       "previous_team": "lmu",
       "season": 2026,
@@ -4094,8 +3977,8 @@
       "partial": false
     },
     {
-      "name": "Caleb Sweeney",
       "id": "0f213c5c10419037ff4d500d",
+      "name": "Caleb Sweeney",
       "current_team": "lmu",
       "previous_team": "lmu",
       "season": 2026,
@@ -4111,8 +3994,8 @@
       "partial": false
     },
     {
-      "name": "Niko Riera",
       "id": "d754ff1b15c8917afac9be21",
+      "name": "Niko Riera",
       "current_team": "lmu",
       "previous_team": "lmu",
       "season": 2026,
@@ -4128,8 +4011,8 @@
       "partial": false
     },
     {
-      "name": "Alec Johnson",
       "id": "a531fbd9e9887233fbe9faa2",
+      "name": "Alec Johnson",
       "current_team": "lmu",
       "previous_team": "lmu",
       "season": 2026,
@@ -4145,8 +4028,8 @@
       "partial": false
     },
     {
-      "name": "JD Dunn",
       "id": "e956f4c0fcda1ef480c386b8",
+      "name": "JD Dunn",
       "current_team": "lmu",
       "previous_team": "lmu",
       "season": 2025,
@@ -4162,8 +4045,8 @@
       "partial": false
     },
     {
-      "name": "Ryan Hughes",
       "id": "15d49713c11b4ad4731c9cbc",
+      "name": "Ryan Hughes",
       "current_team": "usd",
       "previous_team": "Toledo",
       "season": 2026,
@@ -4179,8 +4062,8 @@
       "partial": false
     },
     {
-      "name": "Ryan Hughes",
       "id": "15d49713c11b4ad4731c9cbc",
+      "name": "Ryan Hughes",
       "current_team": "usd",
       "previous_team": "Toledo",
       "season": 2025,
@@ -4196,8 +4079,8 @@
       "partial": false
     },
     {
-      "name": "Jude Abbadessa",
       "id": "ed8ea0e2792bf71d47acd988",
+      "name": "Jude Abbadessa",
       "current_team": "pep",
       "previous_team": "Connecticut",
       "season": 2025,
@@ -4213,8 +4096,8 @@
       "partial": false
     },
     {
-      "name": "Trevor Stowe",
       "id": "6a884167ede6dae544acd7c4",
+      "name": "Trevor Stowe",
       "current_team": "pep",
       "previous_team": "Washington State",
       "season": 2026,
@@ -4235,8 +4118,8 @@
       "partial": false
     },
     {
-      "name": "Trevor Stowe",
       "id": "6a884167ede6dae544acd7c4",
+      "name": "Trevor Stowe",
       "current_team": "pep",
       "previous_team": "Washington State",
       "season": 2025,
@@ -4258,8 +4141,8 @@
       "partial": false
     },
     {
-      "name": "Zach Nagy",
       "id": "e977a9b70c800182cbd6b517",
+      "name": "Zach Nagy",
       "current_team": "usf",
       "previous_team": "usf",
       "season": 2026,
@@ -4275,8 +4158,8 @@
       "partial": false
     },
     {
-      "name": "Jayden Garrison",
       "id": "bed767c45b5b9615c4c9636b",
+      "name": "Jayden Garrison",
       "current_team": "usf",
       "previous_team": "usf",
       "season": 2026,
@@ -4309,8 +4192,8 @@
       "partial": false
     },
     {
-      "name": "Magnus Nelson",
       "id": "2ad26c795788e655a8dedc64",
+      "name": "Magnus Nelson",
       "current_team": "usf",
       "previous_team": "usf",
       "season": 2026,
@@ -4326,8 +4209,8 @@
       "partial": false
     },
     {
-      "name": "Dylan Westbrook",
       "id": "745f444420f5178c1f21e838",
+      "name": "Dylan Westbrook",
       "current_team": "pac",
       "previous_team": "American River College",
       "season": 2025,
@@ -4363,8 +4246,8 @@
       "partial": false
     },
     {
-      "name": "Dylan Westbrook",
       "id": "745f444420f5178c1f21e838",
+      "name": "Dylan Westbrook",
       "current_team": "pac",
       "previous_team": "American River College",
       "season": 2025,
@@ -4389,8 +4272,8 @@
       "partial": false
     },
     {
-      "name": "Andrew Wasilchuk",
       "id": "4137ed7fb1227cc1906d40cc",
+      "name": "Andrew Wasilchuk",
       "current_team": "smc",
       "previous_team": "Monterey Peninsula College",
       "season": 2026,
@@ -4427,8 +4310,8 @@
       "partial": false
     },
     {
-      "name": "Andrew Wasilchuk",
       "id": "4137ed7fb1227cc1906d40cc",
+      "name": "Andrew Wasilchuk",
       "current_team": "smc",
       "previous_team": "Sierra College",
       "season": 2025,
@@ -4464,8 +4347,8 @@
       "partial": false
     },
     {
-      "name": "Cole Leschak",
       "id": "ea4126bd35964a6dd60d52c9",
+      "name": "Cole Leschak",
       "current_team": "sea",
       "previous_team": "Cañada College",
       "season": 2025,
@@ -4502,8 +4385,8 @@
       "partial": false
     },
     {
-      "name": "Alex Dolan",
       "id": "c2f40dc28fac368f858aaf66",
+      "name": "Alex Dolan",
       "current_team": "smc",
       "previous_team": "Glendale Community College",
       "season": 2025,
@@ -4519,8 +4402,8 @@
       "partial": false
     },
     {
-      "name": "Cam Casado",
       "id": "79a9dc7f0acb86a69bdd4263",
+      "name": "Cam Casado",
       "current_team": "lmu",
       "previous_team": "Citrus College",
       "season": 2026,
@@ -4537,8 +4420,8 @@
       "partial": false
     },
     {
-      "name": "Hank Hansen",
       "id": "6ba15f27b7cc4160ae16fabf",
+      "name": "Hank Hansen",
       "current_team": "pac",
       "previous_team": "Cuesta College",
       "season": 2026,
@@ -4555,8 +4438,8 @@
       "partial": false
     },
     {
-      "name": "Dylan Westbrook",
       "id": "745f444420f5178c1f21e838",
+      "name": "Dylan Westbrook",
       "current_team": "pac",
       "previous_team": "American River College",
       "season": 2025,
@@ -4572,8 +4455,8 @@
       "partial": false
     },
     {
-      "name": "Dylan Westbrook",
       "id": "745f444420f5178c1f21e838",
+      "name": "Dylan Westbrook",
       "current_team": "pac",
       "previous_team": "American River College",
       "season": 2026,
@@ -4589,8 +4472,8 @@
       "partial": false
     },
     {
-      "name": "Andrew Wasilchuk",
       "id": "4137ed7fb1227cc1906d40cc",
+      "name": "Andrew Wasilchuk",
       "current_team": "smc",
       "previous_team": "Monterey Peninsula College",
       "season": 2026,
@@ -4607,7 +4490,6 @@
     },
     {
       "name": "CJ Snowden",
-      "id": "8e4bf8b52547239e936b03de",
       "current_team": "sea",
       "previous_team": "Arkansas-Fort Smith",
       "season": 2025,
@@ -4637,11 +4519,11 @@
         "OPS": ".660"
       },
       "source": "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/uafortsmithlions.com/stats/baseball/2025/pdf/cume.pdf",
+      "id": "8e4bf8b52547239e936b03de",
       "partial": false
     },
     {
       "name": "CJ Snowden",
-      "id": "8e4bf8b52547239e936b03de",
       "current_team": "sea",
       "previous_team": "Arkansas-Fort Smith",
       "season": 2025,
@@ -4659,11 +4541,11 @@
         "CI": "0"
       },
       "source": "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/uafortsmithlions.com/stats/baseball/2025/pdf/cume.pdf",
+      "id": "8e4bf8b52547239e936b03de",
       "partial": false
     },
     {
       "name": "Joaquin Stuart",
-      "id": "2074080a1c9741973ae5cb42",
       "current_team": "sea",
       "previous_team": "Ohlone College",
       "season": 2025,
@@ -4689,11 +4571,11 @@
         "OPS": "0.725"
       },
       "source": "https://cccaastats.org/sports/bsb/2024-25/Conference/Coast-South/players?pos=h&r=0&sort=h&view=",
+      "id": "2074080a1c9741973ae5cb42",
       "partial": false
     },
     {
       "name": "Joaquin Stuart",
-      "id": "2074080a1c9741973ae5cb42",
       "current_team": "sea",
       "previous_team": "Ohlone College",
       "season": 2026,
@@ -4719,11 +4601,11 @@
         "OPS": "0.985"
       },
       "source": "https://www.cccaastats.org/sports/bsb/2025-26/Conference/All/players?pos=h&r=0&sort=gp&view=",
+      "id": "2074080a1c9741973ae5cb42",
       "partial": false
     },
     {
       "name": "Brendan Comerford",
-      "id": "619daf39f3f814717b73a902",
       "current_team": "sea",
       "previous_team": "Ohlone College",
       "season": 2025,
@@ -4749,11 +4631,11 @@
         "OPS": "1.137"
       },
       "source": "https://cccaastats.org/sports/bsb/2024-25/players?pos=f&r=1&sort=dp&view=",
+      "id": "619daf39f3f814717b73a902",
       "partial": false
     },
     {
       "name": "Brendan Comerford",
-      "id": "619daf39f3f814717b73a902",
       "current_team": "sea",
       "previous_team": "Ohlone College",
       "season": 2025,
@@ -4767,11 +4649,11 @@
         "DP": "28"
       },
       "source": "https://www.cccaastats.org/sports/bsb/2024-25/players?pos=br&r=0&sort=r&view=",
+      "id": "619daf39f3f814717b73a902",
       "partial": false
     },
     {
       "name": "Jackson Norton",
-      "id": "dccdf183961d7e6a331a7d26",
       "current_team": "smc",
       "previous_team": "Sacramento City College",
       "season": 2025,
@@ -4797,11 +4679,11 @@
         "OPS": ".712"
       },
       "source": "https://www.cccaastats.org/sports/bsb/2024-25/players?pos=f&r=0&sort=gp&view=",
+      "id": "dccdf183961d7e6a331a7d26",
       "partial": false
     },
     {
       "name": "Jackson Norton",
-      "id": "dccdf183961d7e6a331a7d26",
       "current_team": "smc",
       "previous_team": "Sacramento City College",
       "season": 2026,
@@ -4828,6 +4710,7 @@
         "OPS": ".990"
       },
       "source": "https://www.cccaastats.org/sports/bsb/2025-26/Conference/All/players?pos=h&r=0&sort=bb&view=",
+      "id": "dccdf183961d7e6a331a7d26",
       "partial": false
     },
     {
@@ -5540,6 +5423,8 @@
       "current_team": "pac",
       "previous_team": "Wichita State",
       "season": 2026,
+      "source": "https://goshockers.com/sports/baseball/stats/2026",
+      "partial": false,
       "role": "batting",
       "stats": {
         "AVG": ".333",
@@ -5564,9 +5449,7 @@
         "SH": "1",
         "SB": "0",
         "CS": "0"
-      },
-      "source": "https://goshockers.com/sports/baseball/stats/2026",
-      "partial": false
+      }
     },
     {
       "name": "Nico Rodriguez",
@@ -5574,6 +5457,8 @@
       "current_team": "pac",
       "previous_team": "Wichita State",
       "season": 2026,
+      "source": "https://goshockers.com/sports/baseball/stats/2026",
+      "partial": false,
       "role": "fielding",
       "stats": {
         "TC": "21",
@@ -5586,13 +5471,11 @@
         "CSB": "0",
         "PB": "0",
         "CI": "0"
-      },
-      "source": "https://goshockers.com/sports/baseball/stats/2026",
-      "partial": false
+      }
     },
     {
-      "name": "Malachi Bosschart",
       "id": "6d321488e72ea4c8988adc57",
+      "name": "Malachi Bosschart",
       "current_team": "smc",
       "previous_team": "San Joaquin Delta College",
       "season": 2025,
@@ -5618,8 +5501,8 @@
       "partial": false
     },
     {
-      "name": "Malachi Bosschart",
       "id": "6d321488e72ea4c8988adc57",
+      "name": "Malachi Bosschart",
       "current_team": "smc",
       "previous_team": "San Joaquin Delta College",
       "season": 2025,
@@ -5644,8 +5527,8 @@
       "partial": false
     },
     {
-      "name": "Malachi Bosschart",
       "id": "6d321488e72ea4c8988adc57",
+      "name": "Malachi Bosschart",
       "current_team": "smc",
       "previous_team": "San Joaquin Delta College",
       "season": 2025,
@@ -5665,8 +5548,8 @@
       "partial": false
     },
     {
-      "name": "Owen Rodgers",
       "id": "2f5fa07a3f33272b85d07a04",
+      "name": "Owen Rodgers",
       "current_team": "usd",
       "previous_team": "Grossmont College",
       "season": 2025,
@@ -5692,8 +5575,8 @@
       "partial": false
     },
     {
-      "name": "Owen Rodgers",
       "id": "2f5fa07a3f33272b85d07a04",
+      "name": "Owen Rodgers",
       "current_team": "usd",
       "previous_team": "Grossmont College",
       "season": 2026,
@@ -5719,8 +5602,8 @@
       "partial": false
     },
     {
-      "name": "Owen Rodgers",
       "id": "2f5fa07a3f33272b85d07a04",
+      "name": "Owen Rodgers",
       "current_team": "usd",
       "previous_team": "Grossmont College",
       "season": 2026,
@@ -5741,8 +5624,8 @@
       "partial": false
     },
     {
-      "name": "Gilbert Roth",
       "id": "8dddea15795f11bee9903650",
+      "name": "Gilbert Roth",
       "current_team": "scu",
       "previous_team": "College of Marin",
       "season": 2026,
@@ -5768,8 +5651,8 @@
       "partial": false
     },
     {
-      "name": "Gilbert Roth",
       "id": "8dddea15795f11bee9903650",
+      "name": "Gilbert Roth",
       "current_team": "scu",
       "previous_team": "College of Marin",
       "season": 2026,
@@ -5791,8 +5674,8 @@
       "partial": false
     },
     {
-      "name": "Lucas Gabay",
       "id": "bcef75b41d467a0eeed17901",
+      "name": "Lucas Gabay",
       "current_team": "lmu",
       "previous_team": "LA Valley College",
       "season": 2025,
@@ -5818,8 +5701,8 @@
       "partial": false
     },
     {
-      "name": "Lucas Gabay",
       "id": "bcef75b41d467a0eeed17901",
+      "name": "Lucas Gabay",
       "current_team": "lmu",
       "previous_team": "LA Valley College",
       "season": 2025,
@@ -6400,12 +6283,14 @@
       "partial": false
     },
     {
-      "name": "Jack Soares",
       "id": "5d5481433f87b08b6b87247b",
+      "name": "Jack Soares",
       "current_team": "smc",
-      "previous_team": "Sacramento City",
       "season": 2026,
+      "previous_team": "Sacramento City",
       "role": "pitching",
+      "source": "https://www.sccpanthers.com/sports/bsb/2025-26/bios/soares_jack_oa32",
+      "partial": false,
       "stats": {
         "ERA": "7.55",
         "W": "2",
@@ -6420,17 +6305,17 @@
         "BB": "20",
         "SO": "52",
         "HR": "3"
-      },
-      "source": "https://www.sccpanthers.com/sports/bsb/2025-26/bios/soares_jack_oa32",
-      "partial": false
+      }
     },
     {
-      "name": "Murdoch Taylor",
       "id": "71520383fef85984bb9e55ce",
+      "name": "Murdoch Taylor",
       "current_team": "usd",
-      "previous_team": "Fullerton",
       "season": 2026,
+      "previous_team": "Fullerton",
       "role": "pitching",
+      "source": "https://www.fchornets.com/sports/bsb/2025-26/bios/taylor_murdoch_rd4k",
+      "partial": false,
       "stats": {
         "ERA": "2.30",
         "W": "3",
@@ -6445,17 +6330,17 @@
         "BB": "15",
         "SO": "34",
         "HR": "1"
-      },
-      "source": "https://www.fchornets.com/sports/bsb/2025-26/bios/taylor_murdoch_rd4k",
-      "partial": false
+      }
     },
     {
-      "name": "Andrew Padova",
       "id": "7815b40e3a3e29d83713c2f1",
+      "name": "Andrew Padova",
       "current_team": "usd",
-      "previous_team": "Saddleback",
       "season": 2025,
+      "previous_team": "Saddleback",
       "role": "pitching",
+      "source": "https://www.saddlebackbobcats.com/sports/bsb/2024-25/bios/padova_andrew_gwr3",
+      "partial": false,
       "stats": {
         "ERA": "4.15",
         "W": "2",
@@ -6469,17 +6354,17 @@
         "ER": "10",
         "BB": "8",
         "SO": "23"
-      },
-      "source": "https://www.saddlebackbobcats.com/sports/bsb/2024-25/bios/padova_andrew_gwr3",
-      "partial": false
+      }
     },
     {
-      "name": "Andrew Padova",
       "id": "7815b40e3a3e29d83713c2f1",
+      "name": "Andrew Padova",
       "current_team": "usd",
-      "previous_team": "Saddleback",
       "season": 2026,
+      "previous_team": "Saddleback",
       "role": "pitching",
+      "source": "https://www.saddlebackbobcats.com/sports/bsb/2025-26/bios/padova_andrew_ig09",
+      "partial": false,
       "stats": {
         "ERA": "2.45",
         "W": "0",
@@ -6494,17 +6379,17 @@
         "BB": "1",
         "SO": "3",
         "HR": "1"
-      },
-      "source": "https://www.saddlebackbobcats.com/sports/bsb/2025-26/bios/padova_andrew_ig09",
-      "partial": false
+      }
     },
     {
-      "name": "Dane Leblanc",
       "id": "82bd95caa7b0e15f3868b759",
+      "name": "Dane Leblanc",
       "current_team": "usd",
-      "previous_team": "Ohlone",
       "season": 2025,
+      "previous_team": "Ohlone",
       "role": "pitching",
+      "source": "https://www.ohloneathletics.com/sports/bsb/2024-25/bios/leblanc_dane_819g",
+      "partial": false,
       "stats": {
         "APP": "9",
         "GS": "6",
@@ -6519,17 +6404,17 @@
         "SO": "41",
         "HR": "2",
         "ERA": "3.46"
-      },
-      "source": "https://www.ohloneathletics.com/sports/bsb/2024-25/bios/leblanc_dane_819g",
-      "partial": false
+      }
     },
     {
-      "name": "Dane Leblanc",
       "id": "82bd95caa7b0e15f3868b759",
+      "name": "Dane Leblanc",
       "current_team": "usd",
-      "previous_team": "Ohlone",
       "season": 2026,
+      "previous_team": "Ohlone",
       "role": "pitching",
+      "source": "https://www.ohloneathletics.com/sports/bsb/2025-26/bios/leblanc_dane_vdve",
+      "partial": false,
       "stats": {
         "APP": "14",
         "GS": "0",
@@ -6544,17 +6429,17 @@
         "SO": "29",
         "HR": "5",
         "ERA": "4.34"
-      },
-      "source": "https://www.ohloneathletics.com/sports/bsb/2025-26/bios/leblanc_dane_vdve",
-      "partial": false
+      }
     },
     {
-      "name": "Joey Halter",
       "id": "8981bab21c6199b6337a7f23",
+      "name": "Joey Halter",
       "current_team": "scu",
-      "previous_team": "Palomar",
       "season": 2026,
+      "previous_team": "Palomar",
       "role": "pitching",
+      "source": "https://palomarathletics.com/sports/bsb/2025-26/bios/halter_joey_fjt6",
+      "partial": false,
       "stats": {
         "ERA": "2.84",
         "W": "6",
@@ -6569,17 +6454,17 @@
         "BB": "15",
         "SO": "37",
         "HR": "2"
-      },
-      "source": "https://palomarathletics.com/sports/bsb/2025-26/bios/halter_joey_fjt6",
-      "partial": false
+      }
     },
     {
-      "name": "Joey Halter",
       "id": "8981bab21c6199b6337a7f23",
+      "name": "Joey Halter",
       "current_team": "scu",
-      "previous_team": "Palomar",
       "season": 2025,
+      "previous_team": "Palomar",
       "role": "pitching",
+      "source": "https://palomarathletics.com/sports/bsb/2024-25/bios/halter_joey_3jio",
+      "partial": false,
       "stats": {
         "ERA": "3.65",
         "W": "2",
@@ -6594,17 +6479,17 @@
         "BB": "11",
         "SO": "30",
         "HR": "3"
-      },
-      "source": "https://palomarathletics.com/sports/bsb/2024-25/bios/halter_joey_3jio",
-      "partial": false
+      }
     },
     {
-      "name": "Matthew Anderson",
       "id": "fc6e5ac525e5dfe7972bc005",
+      "name": "Matthew Anderson",
       "current_team": "scu",
-      "previous_team": "Ohlone",
       "season": 2026,
+      "previous_team": "Ohlone",
       "role": "pitching",
+      "source": "https://www.ohloneathletics.com/sports/bsb/2025-26/bios/anderson_matthew_swvq",
+      "partial": false,
       "stats": {
         "APP": "18",
         "GS": "15",
@@ -6619,9 +6504,7 @@
         "SO": "112",
         "HR": "11",
         "ERA": "3.38"
-      },
-      "source": "https://www.ohloneathletics.com/sports/bsb/2025-26/bios/anderson_matthew_swvq",
-      "partial": false
+      }
     },
     {
       "name": "Jack Soares",
@@ -6646,6 +6529,718 @@
         "HR": "11"
       },
       "source": "https://www.deltacollegeathletics.com/sports/bsb/2024-25/bios/soares_jack_ejr2",
+      "partial": false
+    },
+    {
+      "name": "Malachi Bosschart",
+      "id": "6d321488e72ea4c8988adc57",
+      "current_team": "smc",
+      "previous_team": "San Joaquin Delta College",
+      "season": 2026,
+      "role": "pitching",
+      "stats": {
+        "APP": "11",
+        "GS": "1",
+        "W": "0",
+        "L": "1",
+        "SV": "1",
+        "IP": "17.2",
+        "H": "16",
+        "R": "10",
+        "ER": "7",
+        "BB": "12",
+        "SO": "25",
+        "ERA": "3.57",
+        "WHIP": "1.58",
+        "HR": "1"
+      },
+      "source": "https://www.deltacollegeathletics.com/sports/bsb/2025-26/bios/bosschart_malachi_8eu6",
+      "partial": false
+    },
+    {
+      "name": "Malachi Bosschart",
+      "id": "6d321488e72ea4c8988adc57",
+      "current_team": "smc",
+      "previous_team": "San Joaquin Delta College",
+      "season": 2026,
+      "role": "fielding",
+      "stats": {
+        "GP": "11",
+        "TC": "4",
+        "PO": "1",
+        "A": "2",
+        "E": "1",
+        "FLD%": ".750",
+        "SBA": "4"
+      },
+      "source": "https://www.deltacollegeathletics.com/sports/bsb/2025-26/bios/bosschart_malachi_8eu6",
+      "partial": false
+    },
+    {
+      "name": "Andrew Phillips",
+      "id": "8975a405a09e2a199b0858f4",
+      "current_team": "lmu",
+      "previous_team": "Santa Ana College",
+      "season": 2026,
+      "role": "pitching",
+      "stats": {
+        "ERA": "4.45",
+        "W": "10",
+        "L": "0",
+        "APP": "19",
+        "GS": "12",
+        "SV": "0",
+        "IP": "87.0",
+        "H": "97",
+        "R": "51",
+        "ER": "43",
+        "BB": "25",
+        "SO": "69",
+        "K/9": "7.14",
+        "HR": "5",
+        "WHIP": "1.40",
+        "BF": "384",
+        "WP": "7",
+        "HBP": "7"
+      },
+      "source": "https://www.sacdons.com/sports/bsb/2025-26/bios/phillips_andrew_1nd2",
+      "partial": false
+    },
+    {
+      "name": "Andrew Phillips",
+      "id": "8975a405a09e2a199b0858f4",
+      "current_team": "lmu",
+      "previous_team": "Santa Ana College",
+      "season": 2026,
+      "role": "fielding",
+      "stats": {
+        "GP": "19",
+        "TC": "11",
+        "PO": "0",
+        "A": "10",
+        "E": "1",
+        "FLD%": ".909",
+        "SBA": "3",
+        "RCS": "1"
+      },
+      "source": "https://www.sacdons.com/sports/bsb/2025-26/bios/phillips_andrew_1nd2",
+      "partial": false
+    },
+    {
+      "name": "Luke Casarez",
+      "id": "145cb627a5ecabe3a9d806ed",
+      "current_team": "pep",
+      "previous_team": "Los Angeles Valley College",
+      "season": 2026,
+      "role": "pitching",
+      "stats": {
+        "APP": "14",
+        "GS": "12",
+        "W": "2",
+        "L": "4",
+        "SV": "0",
+        "IP": "72.1",
+        "H": "86",
+        "R": "51",
+        "ER": "36",
+        "BB": "23",
+        "SO": "71",
+        "ERA": "4.48",
+        "WHIP": "1.51",
+        "HR": "5"
+      },
+      "source": "https://www.lavcathletics.com/sports/bsb/2025-26/bios/casarez_luke_0c2d",
+      "partial": false
+    },
+    {
+      "name": "Luke Casarez",
+      "id": "145cb627a5ecabe3a9d806ed",
+      "current_team": "pep",
+      "previous_team": "Los Angeles Valley College",
+      "season": 2026,
+      "role": "fielding",
+      "stats": {
+        "PO": "3",
+        "TC": "11",
+        "A": "8",
+        "E": "0",
+        "FLD%": "1.000"
+      },
+      "source": "https://www.lavcathletics.com/sports/bsb/2025-26/bios/casarez_luke_0c2d",
+      "partial": false
+    },
+    {
+      "name": "Will Kaczynski",
+      "id": "a4f9d2e7d2760cf8ddea1358",
+      "current_team": "lmu",
+      "previous_team": "Ventura College",
+      "season": 2026,
+      "role": "pitching",
+      "stats": {
+        "APP": "11",
+        "GS": "11",
+        "W": "5",
+        "L": "3",
+        "SV": "0",
+        "IP": "51.0",
+        "H": "47",
+        "R": "20",
+        "ER": "20",
+        "BB": "15",
+        "SO": "44",
+        "ERA": "3.53",
+        "WHIP": "1.22",
+        "HR": "3"
+      },
+      "source": "https://www.vcweplayhard.com/sports/bsb/2025-26/bios/kaczynski_will_i5sp",
+      "partial": false
+    },
+    {
+      "name": "Luke Ulrich",
+      "id": "850bc320e5906dc11442a0eb",
+      "current_team": "usd",
+      "previous_team": "College of San Mateo",
+      "season": 2026,
+      "role": "pitching",
+      "stats": {
+        "APP": "14",
+        "GS": "7",
+        "W": "2",
+        "L": "2",
+        "SV": "0",
+        "IP": "33.2",
+        "H": "36",
+        "R": "21",
+        "ER": "19",
+        "BB": "15",
+        "SO": "26",
+        "ERA": "5.08",
+        "WHIP": "1.51",
+        "HR": "1"
+      },
+      "source": "https://www.csmbulldogs.com/sports/bsb/2025-26/bios/ulrich_luke_ifwq",
+      "partial": false
+    },
+    {
+      "name": "Luke Ulrich",
+      "id": "850bc320e5906dc11442a0eb",
+      "current_team": "usd",
+      "previous_team": "College of San Mateo",
+      "season": 2026,
+      "role": "fielding",
+      "stats": {
+        "GP": "14",
+        "TC": "13",
+        "PO": "4",
+        "A": "5",
+        "E": "4",
+        "FLD%": ".692",
+        "SBA": "7",
+        "RCS": "1"
+      },
+      "source": "https://www.csmbulldogs.com/sports/bsb/2025-26/bios/ulrich_luke_ifwq",
+      "partial": false
+    },
+    {
+      "name": "Corbin Giesen",
+      "id": "5155b0e42a913994ca36c6ec",
+      "current_team": "lmu",
+      "previous_team": "College of San Mateo",
+      "season": 2026,
+      "role": "pitching",
+      "stats": {
+        "APP": "12",
+        "GS": "1",
+        "W": "2",
+        "L": "0",
+        "SV": "0",
+        "IP": "20.2",
+        "H": "15",
+        "R": "6",
+        "ER": "5",
+        "BB": "14",
+        "SO": "23",
+        "ERA": "2.18",
+        "WHIP": "1.40"
+      },
+      "source": "https://www.csmbulldogs.com/sports/bsb/2025-26/bios/giesen_corbin_vpvb",
+      "partial": false
+    },
+    {
+      "name": "Gilbert Roth",
+      "id": "8dddea15795f11bee9903650",
+      "current_team": "scu",
+      "previous_team": "College of Marin",
+      "season": 2025,
+      "role": "batting",
+      "stats": {
+        "GP": "31",
+        "AB": "94",
+        "R": "25",
+        "H": "23",
+        "RBI": "18",
+        "HR": "2",
+        "SO": "17",
+        "BB": "11",
+        "AVG": ".245",
+        "TB": "37",
+        "PA": "116",
+        "2B": "8",
+        "3B": "0",
+        "OB%": ".365",
+        "SLG%": ".394"
+      },
+      "source": "https://athletics.marin.edu/sports/bsb/2024-25/bios/roth_gilbert_9nif",
+      "partial": false
+    },
+    {
+      "name": "Gilbert Roth",
+      "id": "8dddea15795f11bee9903650",
+      "current_team": "scu",
+      "previous_team": "College of Marin",
+      "season": 2025,
+      "role": "fielding",
+      "stats": {
+        "PO": "37",
+        "TC": "43",
+        "A": "3",
+        "E": "3",
+        "FLD%": ".930",
+        "DP": "0"
+      },
+      "source": "https://athletics.marin.edu/sports/bsb/2024-25/bios/roth_gilbert_9nif",
+      "partial": false
+    },
+    {
+      "name": "Luke Casarez",
+      "id": "145cb627a5ecabe3a9d806ed",
+      "current_team": "pep",
+      "previous_team": "Los Angeles Valley College",
+      "season": 2025,
+      "role": "pitching",
+      "stats": {
+        "APP": "7",
+        "GS": "0",
+        "W": "0",
+        "L": "1",
+        "SV": "0",
+        "IP": "8.0",
+        "H": "11",
+        "R": "12",
+        "ER": "10",
+        "BB": "5",
+        "SO": "6",
+        "ERA": "11.25",
+        "WHIP": "2.00"
+      },
+      "source": "https://www.lavcathletics.com/sports/bsb/2024-25/bios/casarez_luke_3izs",
+      "partial": false
+    },
+    {
+      "name": "Luke Casarez",
+      "id": "145cb627a5ecabe3a9d806ed",
+      "current_team": "pep",
+      "previous_team": "Los Angeles Valley College",
+      "season": 2025,
+      "role": "fielding",
+      "stats": {
+        "PO": "0",
+        "TC": "1",
+        "A": "0",
+        "E": "1",
+        "FLD%": ".000"
+      },
+      "source": "https://www.lavcathletics.com/sports/bsb/2024-25/bios/casarez_luke_3izs",
+      "partial": false
+    },
+    {
+      "name": "Luke Ulrich",
+      "id": "850bc320e5906dc11442a0eb",
+      "current_team": "usd",
+      "previous_team": "College of San Mateo",
+      "season": 2025,
+      "role": "pitching",
+      "stats": {
+        "ERA": "5.28",
+        "W": "3",
+        "L": "0",
+        "APP": "12",
+        "GS": "1",
+        "SV": "0",
+        "IP": "30.2",
+        "H": "31",
+        "R": "21",
+        "ER": "18",
+        "BB": "12",
+        "SO": "30",
+        "K/9": "8.80",
+        "HR": "3",
+        "WHIP": "1.40",
+        "BF": "136",
+        "WP": "6",
+        "HBP": "3"
+      },
+      "source": "https://www.csmbulldogs.com/sports/bsb/2024-25/bios/ulrich_luke_gml3",
+      "partial": false
+    },
+    {
+      "name": "Luke Ulrich",
+      "id": "850bc320e5906dc11442a0eb",
+      "current_team": "usd",
+      "previous_team": "College of San Mateo",
+      "season": 2025,
+      "role": "fielding",
+      "stats": {
+        "GP": "13",
+        "TC": "3",
+        "PO": "1",
+        "A": "2",
+        "E": "0",
+        "FLD%": "1.000",
+        "SBA": "3"
+      },
+      "source": "https://www.csmbulldogs.com/sports/bsb/2024-25/bios/ulrich_luke_gml3",
+      "partial": false
+    },
+    {
+      "name": "Corbin Giesen",
+      "id": "5155b0e42a913994ca36c6ec",
+      "current_team": "lmu",
+      "previous_team": "College of San Mateo",
+      "season": 2025,
+      "role": "pitching",
+      "stats": {
+        "APP": "13",
+        "GS": "11",
+        "W": "4",
+        "L": "4",
+        "SV": "0",
+        "IP": "46.1",
+        "H": "54",
+        "R": "34",
+        "ER": "28",
+        "BB": "25",
+        "SO": "34",
+        "ERA": "5.44",
+        "WHIP": "1.71",
+        "HR": "2"
+      },
+      "source": "https://www.csmbulldogs.com/sports/bsb/2024-25/bios/giesen_corbin_1nlp",
+      "partial": false
+    },
+    {
+      "name": "Corbin Giesen",
+      "id": "5155b0e42a913994ca36c6ec",
+      "current_team": "lmu",
+      "previous_team": "College of San Mateo",
+      "season": 2025,
+      "role": "fielding",
+      "stats": {
+        "GP": "13",
+        "TC": "9",
+        "PO": "2",
+        "A": "4",
+        "E": "3",
+        "FLD%": ".667",
+        "SBA": "9",
+        "RCS": "3"
+      },
+      "source": "https://www.csmbulldogs.com/sports/bsb/2024-25/bios/giesen_corbin_1nlp",
+      "partial": false
+    },
+    {
+      "name": "Jaren Ekkelboom",
+      "id": "b612024a376892b37197c332",
+      "current_team": "pac",
+      "previous_team": "Folsom Lake College",
+      "season": 2025,
+      "role": "pitching",
+      "stats": {
+        "APP": "18",
+        "GS": "2",
+        "W": "2",
+        "L": "2",
+        "SV": "5",
+        "IP": "38.1",
+        "H": "34",
+        "R": "20",
+        "ER": "19",
+        "BB": "16",
+        "SO": "45",
+        "ERA": "4.46",
+        "WHIP": "1.30"
+      },
+      "source": "https://flcfalcons.com/sports/bsb/2024-25/bios/ekkelboom_jarren_hpzs",
+      "partial": false
+    },
+    {
+      "name": "Jaren Ekkelboom",
+      "id": "b612024a376892b37197c332",
+      "current_team": "pac",
+      "previous_team": "Folsom Lake College",
+      "season": 2025,
+      "role": "fielding",
+      "stats": {
+        "PO": "3",
+        "TC": "7",
+        "A": "4",
+        "E": "0",
+        "FLD%": "1.000"
+      },
+      "source": "https://flcfalcons.com/sports/bsb/2024-25/bios/ekkelboom_jarren_hpzs",
+      "partial": false
+    },
+    {
+      "name": "Dylan Westbrook",
+      "id": "745f444420f5178c1f21e838",
+      "current_team": "pac",
+      "previous_team": "American River College",
+      "season": 2026,
+      "role": "pitching",
+      "stats": {
+        "APP": "2",
+        "GS": "0",
+        "W": "0",
+        "L": "1",
+        "SV": "0",
+        "IP": "1.2",
+        "H": "4",
+        "R": "3",
+        "ER": "3",
+        "BB": "3",
+        "SO": "1",
+        "ERA": "16.20",
+        "WHIP": "4.20"
+      },
+      "source": "https://arcbeavers.com/sports/bsb/2025-26/bios/westbrook_dylan_bzo0",
+      "partial": false
+    },
+    {
+      "name": "Dylan Westbrook",
+      "id": "745f444420f5178c1f21e838",
+      "current_team": "pac",
+      "previous_team": "American River College",
+      "season": 2026,
+      "role": "batting",
+      "stats": {
+        "GP": "28",
+        "AB": "92",
+        "R": "23",
+        "H": "33",
+        "RBI": "17",
+        "HR": "1",
+        "SO": "16",
+        "BB": "27",
+        "AVG": ".359",
+        "TB": "46",
+        "PA": "130",
+        "2B": "6",
+        "3B": "2",
+        "OB%": ".535",
+        "SLG%": ".500"
+      },
+      "source": "https://arcbeavers.com/sports/bsb/2025-26/bios/westbrook_dylan_bzo0",
+      "partial": false
+    },
+    {
+      "name": "Niko Riera",
+      "id": "d754ff1b15c8917afac9be21",
+      "current_team": "lmu",
+      "previous_team": "Long Beach City College",
+      "season": 2025,
+      "role": "pitching",
+      "stats": {
+        "ERA": "7.64",
+        "W": "2",
+        "L": "1",
+        "APP": "13",
+        "GS": "0",
+        "SV": "4",
+        "IP": "17.2",
+        "H": "22",
+        "R": "19",
+        "ER": "15",
+        "BB": "15",
+        "SO": "29",
+        "K/9": "14.77",
+        "WHIP": "2.09",
+        "BF": "97",
+        "WP": "7",
+        "HBP": "4"
+      },
+      "source": "https://www.lbccvikings.com/sports/bsb/2024-25/bios/riera_niko_k4by",
+      "partial": false
+    },
+    {
+      "name": "Niko Riera",
+      "id": "d754ff1b15c8917afac9be21",
+      "current_team": "lmu",
+      "previous_team": "Long Beach City College",
+      "season": 2025,
+      "role": "fielding",
+      "stats": {
+        "GP": "13",
+        "TC": "5",
+        "PO": "2",
+        "A": "2",
+        "E": "1",
+        "FLD%": ".800",
+        "SBA": "8"
+      },
+      "source": "https://www.lbccvikings.com/sports/bsb/2024-25/bios/riera_niko_k4by",
+      "partial": false
+    },
+    {
+      "name": "Lucas Geren",
+      "id": "f40e21c2cfc2b1ddba5daeec",
+      "current_team": "lmu",
+      "previous_team": "Lane Community College",
+      "season": 2026,
+      "role": "pitching",
+      "stats": {
+        "APP": "15",
+        "GS": "13",
+        "W": "8",
+        "L": "4",
+        "SV": "0",
+        "IP": "68.1",
+        "H": "47",
+        "R": "26",
+        "ER": "24",
+        "BB": "30",
+        "SO": "66",
+        "ERA": "3.16",
+        "WHIP": "1.13"
+      },
+      "source": "https://www.lanetitans.com/sports/bsb/2025-26/bios/geren_lucas_4zkh",
+      "partial": false
+    },
+    {
+      "name": "Lucas Geren",
+      "id": "f40e21c2cfc2b1ddba5daeec",
+      "current_team": "lmu",
+      "previous_team": "Lane Community College",
+      "season": 2026,
+      "role": "fielding",
+      "stats": {
+        "PO": "4",
+        "TC": "20",
+        "A": "15",
+        "E": "1",
+        "FLD%": ".950",
+        "DP": "1"
+      },
+      "source": "https://www.lanetitans.com/sports/bsb/2025-26/bios/geren_lucas_4zkh",
+      "partial": false
+    },
+    {
+      "name": "Lucas Geren",
+      "id": "f40e21c2cfc2b1ddba5daeec",
+      "current_team": "lmu",
+      "previous_team": "Lane Community College",
+      "season": 2025,
+      "role": "fielding",
+      "stats": {
+        "PO": "1",
+        "TC": "8",
+        "A": "7",
+        "E": "0",
+        "FLD%": "1.000"
+      },
+      "source": "https://www.lanetitans.com/sports/bsb/2024-25/bios/geren_lucas_x9q2",
+      "partial": false
+    },
+    {
+      "name": "Gino Rossi",
+      "id": "2806bbac0a1ef8d39a8f1cee",
+      "current_team": "usf",
+      "previous_team": "College of San Mateo",
+      "season": 2025,
+      "role": "pitching",
+      "stats": {
+        "APP": "17",
+        "GS": "1",
+        "W": "3",
+        "L": "1",
+        "SV": "5",
+        "IP": "23.2",
+        "H": "25",
+        "R": "13",
+        "ER": "10",
+        "BB": "8",
+        "SO": "16",
+        "ERA": "3.80",
+        "WHIP": "1.39",
+        "HR": "2"
+      },
+      "source": "https://www.csmbulldogs.com/sports/bsb/2024-25/bios/rossi_gino_nls8",
+      "partial": false
+    },
+    {
+      "name": "Gino Rossi",
+      "id": "2806bbac0a1ef8d39a8f1cee",
+      "current_team": "usf",
+      "previous_team": "College of San Mateo",
+      "season": 2025,
+      "role": "fielding",
+      "stats": {
+        "GP": "17",
+        "TC": "5",
+        "PO": "1",
+        "A": "3",
+        "E": "1",
+        "PB": "0",
+        "FLD%": ".800",
+        "DP": "0",
+        "SBA": "5",
+        "RCS": "0"
+      },
+      "source": "https://www.csmbulldogs.com/sports/bsb/2024-25/bios/rossi_gino_nls8",
+      "partial": false
+    },
+    {
+      "name": "Justin Heffler",
+      "id": "c8ae8a216421566d585fe1ab",
+      "current_team": "usd",
+      "previous_team": "Grossmont College",
+      "season": 2026,
+      "role": "batting",
+      "stats": {
+        "GP": "43",
+        "AB": "176",
+        "R": "62",
+        "H": "75",
+        "RBI": "52",
+        "HR": "12",
+        "SO": "13",
+        "BB": "15",
+        "AVG": ".426",
+        "TB": "134",
+        "PA": "220",
+        "2B": "15",
+        "3B": "4",
+        "OB%": ".523",
+        "SLG%": ".761"
+      },
+      "source": "https://www.grossmontgriffins.com/sports/bsb/2025-26/bios/heffler_justin_l40g",
+      "partial": false
+    },
+    {
+      "name": "Justin Heffler",
+      "id": "c8ae8a216421566d585fe1ab",
+      "current_team": "usd",
+      "previous_team": "Grossmont College",
+      "season": 2026,
+      "role": "fielding",
+      "stats": {
+        "GP": "43",
+        "TC": "123",
+        "PO": "118",
+        "A": "2",
+        "E": "3",
+        "FLD%": ".976"
+      },
+      "source": "https://www.grossmontgriffins.com/sports/bsb/2025-26/bios/heffler_justin_l40g",
       "partial": false
     }
   ]

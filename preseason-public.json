@@ -1,6 +1,6 @@
 {
   "season": 2027,
-  "as_of": "2026-12-25",
+  "as_of": "2026-12-29",
   "model": "historical-editorial-preseason-v1",
   "teams": [
     {
@@ -450,6 +450,24 @@
           ]
         },
         {
+          "id": "6d321488e72ea4c8988adc57",
+          "name": "Malachi Bosschart",
+          "position": "RHP",
+          "role": "pitching",
+          "baseline": 53.05,
+          "score": 53.05,
+          "method": "historical",
+          "history": [
+            {
+              "year": 2026,
+              "score": 53.05,
+              "source": "https://www.deltacollegeathletics.com/sports/bsb/2025-26/bios/bosschart_malachi_8eu6",
+              "sample": 53,
+              "unit": "outs"
+            }
+          ]
+        },
+        {
           "id": "56f2234966fa9351ab5a1e3d",
           "name": "Micah Boo",
           "position": "LHP",
@@ -696,16 +714,6 @@
         {
           "id": "cedfc59bedb13747053a9000",
           "name": "Jake Sekany",
-          "position": "RHP",
-          "role": "pitching",
-          "baseline": null,
-          "score": null,
-          "method": "unranked",
-          "history": []
-        },
-        {
-          "id": "6d321488e72ea4c8988adc57",
-          "name": "Malachi Bosschart",
           "position": "RHP",
           "role": "pitching",
           "baseline": null,
@@ -1117,6 +1125,24 @@
           ]
         },
         {
+          "id": "2806bbac0a1ef8d39a8f1cee",
+          "name": "Gino Rossi",
+          "position": "RHP",
+          "role": "pitching",
+          "baseline": 52.09,
+          "score": 52.09,
+          "method": "historical",
+          "history": [
+            {
+              "year": 2025,
+              "score": 52.09,
+              "source": "https://www.csmbulldogs.com/sports/bsb/2024-25/bios/rossi_gino_nls8",
+              "sample": 71,
+              "unit": "outs"
+            }
+          ]
+        },
+        {
           "id": "f2afc733c7fe3b35f2a808c1",
           "name": "Devin Morganfield",
           "position": "RHP",
@@ -1318,16 +1344,6 @@
           "history": []
         },
         {
-          "id": "2806bbac0a1ef8d39a8f1cee",
-          "name": "Gino Rossi",
-          "position": "RHP",
-          "role": "pitching",
-          "baseline": null,
-          "score": null,
-          "method": "unranked",
-          "history": []
-        },
-        {
           "id": "2ad26c795788e655a8dedc64",
           "name": "Magnus Nelson",
           "position": "RHP",
@@ -1398,24 +1414,6 @@
       "roster_available": true,
       "players": [
         {
-          "id": "8dddea15795f11bee9903650",
-          "name": "Gilbert Roth",
-          "position": "C",
-          "role": "batting",
-          "baseline": 60.31,
-          "score": 60.31,
-          "method": "historical",
-          "history": [
-            {
-              "year": 2026,
-              "score": 60.31,
-              "source": "https://www.cccaastats.org/sports/bsb/2025-26/Conference/All/players?pos=h&r=0&sort=hr&view=",
-              "sample": 159,
-              "unit": "AB"
-            }
-          ]
-        },
-        {
           "id": "0c4de7a00de7e028a25bc67c",
           "name": "Jacob Freer",
           "position": "INF",
@@ -1436,6 +1434,31 @@
               "score": 63.72,
               "source": "https://athletics.apu.edu/sports/baseball/stats/2026",
               "sample": 215,
+              "unit": "AB"
+            }
+          ]
+        },
+        {
+          "id": "8dddea15795f11bee9903650",
+          "name": "Gilbert Roth",
+          "position": "C",
+          "role": "batting",
+          "baseline": 57.11,
+          "score": 57.11,
+          "method": "historical",
+          "history": [
+            {
+              "year": 2025,
+              "score": 51.18,
+              "source": "https://athletics.marin.edu/sports/bsb/2024-25/bios/roth_gilbert_9nif",
+              "sample": 94,
+              "unit": "AB"
+            },
+            {
+              "year": 2026,
+              "score": 60.31,
+              "source": "https://www.cccaastats.org/sports/bsb/2025-26/Conference/All/players?pos=h&r=0&sort=hr&view=",
+              "sample": 159,
               "unit": "AB"
             }
           ]
@@ -2195,6 +2218,24 @@
       "roster_available": true,
       "players": [
         {
+          "id": "c8ae8a216421566d585fe1ab",
+          "name": "Justin Heffler",
+          "position": "OF",
+          "role": "batting",
+          "baseline": 71.09,
+          "score": 71.09,
+          "method": "historical",
+          "history": [
+            {
+              "year": 2026,
+              "score": 71.09,
+              "source": "https://www.grossmontgriffins.com/sports/bsb/2025-26/bios/heffler_justin_l40g",
+              "sample": 176,
+              "unit": "AB"
+            }
+          ]
+        },
+        {
           "id": "a0133de8b2c0ad35d9f505ab",
           "name": "Kyle Becker",
           "position": "OF",
@@ -2480,16 +2521,6 @@
           "history": []
         },
         {
-          "id": "c8ae8a216421566d585fe1ab",
-          "name": "Justin Heffler",
-          "position": "OF",
-          "role": "batting",
-          "baseline": null,
-          "score": null,
-          "method": "unranked",
-          "history": []
-        },
-        {
           "id": "71520383fef85984bb9e55ce",
           "name": "Murdoch Taylor",
           "position": "RHP",
@@ -2667,6 +2698,31 @@
           ]
         },
         {
+          "id": "850bc320e5906dc11442a0eb",
+          "name": "Luke Ulrich",
+          "position": "RHP",
+          "role": "pitching",
+          "baseline": 48.95,
+          "score": 48.95,
+          "method": "historical",
+          "history": [
+            {
+              "year": 2025,
+              "score": 49.98,
+              "source": "https://www.csmbulldogs.com/sports/bsb/2024-25/bios/ulrich_luke_gml3",
+              "sample": 92,
+              "unit": "outs"
+            },
+            {
+              "year": 2026,
+              "score": 48.4,
+              "source": "https://www.csmbulldogs.com/sports/bsb/2025-26/bios/ulrich_luke_ifwq",
+              "sample": 101,
+              "unit": "outs"
+            }
+          ]
+        },
+        {
           "id": "ea0626c14a8318210935c56b",
           "name": "Chaz McRoberts",
           "position": "RHP",
@@ -2811,16 +2867,6 @@
           "history": []
         },
         {
-          "id": "850bc320e5906dc11442a0eb",
-          "name": "Luke Ulrich",
-          "position": "RHP",
-          "role": "pitching",
-          "baseline": null,
-          "score": null,
-          "method": "unranked",
-          "history": []
-        },
-        {
           "id": "37f01a51d59496908c753e2f",
           "name": "Phoenix Brant",
           "position": "OF/RHP",
@@ -2865,8 +2911,8 @@
           "name": "Dylan Westbrook",
           "position": "OF/RHP",
           "role": "batting",
-          "baseline": 67.07,
-          "score": 67.07,
+          "baseline": 68.9,
+          "score": 68.9,
           "method": "historical",
           "history": [
             {
@@ -2874,6 +2920,13 @@
               "score": 67.07,
               "source": "https://www.cccaastats.org/sports/bsb/2024-25/players?pos=br&r=1&sort=r&view=",
               "sample": 125,
+              "unit": "AB"
+            },
+            {
+              "year": 2026,
+              "score": 69.88,
+              "source": "https://arcbeavers.com/sports/bsb/2025-26/bios/westbrook_dylan_bzo0",
+              "sample": 92,
               "unit": "AB"
             }
           ]
@@ -3085,6 +3138,24 @@
           ]
         },
         {
+          "id": "b612024a376892b37197c332",
+          "name": "Jaren Ekkelboom",
+          "position": "RHP",
+          "role": "pitching",
+          "baseline": 53.88,
+          "score": 53.88,
+          "method": "historical",
+          "history": [
+            {
+              "year": 2025,
+              "score": 53.88,
+              "source": "https://flcfalcons.com/sports/bsb/2024-25/bios/ekkelboom_jarren_hpzs",
+              "sample": 115,
+              "unit": "outs"
+            }
+          ]
+        },
+        {
           "id": "745f444420f5178c1f21e838",
           "name": "Dylan Westbrook",
           "position": "OF/RHP",
@@ -3212,16 +3283,6 @@
         {
           "id": "05f08f9ab9e21f5e304da34b",
           "name": "Elias Valdez",
-          "position": "RHP",
-          "role": "pitching",
-          "baseline": null,
-          "score": null,
-          "method": "unranked",
-          "history": []
-        },
-        {
-          "id": "b612024a376892b37197c332",
-          "name": "Jaren Ekkelboom",
           "position": "RHP",
           "role": "pitching",
           "baseline": null,
@@ -4279,6 +4340,24 @@
           "history": []
         },
         {
+          "id": "145cb627a5ecabe3a9d806ed",
+          "name": "Luke Casarez",
+          "position": "RHP",
+          "role": "pitching",
+          "baseline": 52.61,
+          "score": 52.61,
+          "method": "historical",
+          "history": [
+            {
+              "year": 2026,
+              "score": 52.61,
+              "source": "https://www.lavcathletics.com/sports/bsb/2025-26/bios/casarez_luke_0c2d",
+              "sample": 217,
+              "unit": "outs"
+            }
+          ]
+        },
+        {
           "id": "fb7654383576d984d011081b",
           "name": "Eric Nelson",
           "position": "RHP",
@@ -4518,16 +4597,6 @@
           "id": "ce677301f38516288abb2833",
           "name": "Joshua Woodworth",
           "position": "INF/RHP",
-          "role": "pitching",
-          "baseline": null,
-          "score": null,
-          "method": "unranked",
-          "history": []
-        },
-        {
-          "id": "145cb627a5ecabe3a9d806ed",
-          "name": "Luke Casarez",
-          "position": "RHP",
           "role": "pitching",
           "baseline": null,
           "score": null,
@@ -5023,8 +5092,8 @@
           "name": "Lucas Geren",
           "position": "RHP",
           "role": "pitching",
-          "baseline": 62.45,
-          "score": 62.45,
+          "baseline": 60.14,
+          "score": 60.14,
           "method": "historical",
           "history": [
             {
@@ -5032,6 +5101,13 @@
               "score": 62.45,
               "source": "https://lmulions.com/sports/baseball/roster/player/lucas-geren",
               "sample": 197,
+              "unit": "outs"
+            },
+            {
+              "year": 2026,
+              "score": 58.9,
+              "source": "https://www.lanetitans.com/sports/bsb/2025-26/bios/geren_lucas_4zkh",
+              "sample": 205,
               "unit": "outs"
             }
           ]
@@ -5050,6 +5126,24 @@
               "score": 58.99,
               "source": "https://lmulions.com/sports/baseball/stats/season/2025",
               "sample": 62,
+              "unit": "outs"
+            }
+          ]
+        },
+        {
+          "id": "a4f9d2e7d2760cf8ddea1358",
+          "name": "Will Kaczynski",
+          "position": "RHP",
+          "role": "pitching",
+          "baseline": 56.6,
+          "score": 56.6,
+          "method": "historical",
+          "history": [
+            {
+              "year": 2026,
+              "score": 56.6,
+              "source": "https://www.vcweplayhard.com/sports/bsb/2025-26/bios/kaczynski_will_i5sp",
+              "sample": 153,
               "unit": "outs"
             }
           ]
@@ -5108,6 +5202,49 @@
           "method": "precollege",
           "basis": "precollege",
           "history": []
+        },
+        {
+          "id": "8975a405a09e2a199b0858f4",
+          "name": "Andrew Phillips",
+          "position": "RHP",
+          "role": "pitching",
+          "baseline": 52.41,
+          "score": 52.41,
+          "method": "historical",
+          "history": [
+            {
+              "year": 2026,
+              "score": 52.41,
+              "source": "https://www.sacdons.com/sports/bsb/2025-26/bios/phillips_andrew_1nd2",
+              "sample": 261,
+              "unit": "outs"
+            }
+          ]
+        },
+        {
+          "id": "5155b0e42a913994ca36c6ec",
+          "name": "Corbin Giesen",
+          "position": "RHP",
+          "role": "pitching",
+          "baseline": 51.91,
+          "score": 51.91,
+          "method": "historical",
+          "history": [
+            {
+              "year": 2025,
+              "score": 44.99,
+              "source": "https://www.csmbulldogs.com/sports/bsb/2024-25/bios/giesen_corbin_1nlp",
+              "sample": 139,
+              "unit": "outs"
+            },
+            {
+              "year": 2026,
+              "score": 55.64,
+              "source": "https://www.csmbulldogs.com/sports/bsb/2025-26/bios/giesen_corbin_vpvb",
+              "sample": 62,
+              "unit": "outs"
+            }
+          ]
         },
         {
           "id": "9099d247ffb1b75151391d78",
@@ -5218,6 +5355,31 @@
           ]
         },
         {
+          "id": "d754ff1b15c8917afac9be21",
+          "name": "Niko Riera",
+          "position": "RHP",
+          "role": "pitching",
+          "baseline": 39.08,
+          "score": 39.08,
+          "method": "historical",
+          "history": [
+            {
+              "year": 2025,
+              "score": 43.74,
+              "source": "https://www.lbccvikings.com/sports/bsb/2024-25/bios/riera_niko_k4by",
+              "sample": 53,
+              "unit": "outs"
+            },
+            {
+              "year": 2026,
+              "score": 36.57,
+              "source": "https://lmulions.com/sports/baseball/stats/season/2026",
+              "sample": 52,
+              "unit": "outs"
+            }
+          ]
+        },
+        {
           "id": "41b08efc1a134691461f5272",
           "name": "Johnny Casale",
           "position": "OF/LHP",
@@ -5252,44 +5414,6 @@
               "unit": "outs"
             }
           ]
-        },
-        {
-          "id": "d754ff1b15c8917afac9be21",
-          "name": "Niko Riera",
-          "position": "RHP",
-          "role": "pitching",
-          "baseline": 36.57,
-          "score": 36.57,
-          "method": "historical",
-          "history": [
-            {
-              "year": 2026,
-              "score": 36.57,
-              "source": "https://lmulions.com/sports/baseball/stats/season/2026",
-              "sample": 52,
-              "unit": "outs"
-            }
-          ]
-        },
-        {
-          "id": "8975a405a09e2a199b0858f4",
-          "name": "Andrew Phillips",
-          "position": "RHP",
-          "role": "pitching",
-          "baseline": null,
-          "score": null,
-          "method": "unranked",
-          "history": []
-        },
-        {
-          "id": "5155b0e42a913994ca36c6ec",
-          "name": "Corbin Giesen",
-          "position": "RHP",
-          "role": "pitching",
-          "baseline": null,
-          "score": null,
-          "method": "unranked",
-          "history": []
         },
         {
           "id": "03be72f1428f359449af0808",
@@ -5345,16 +5469,6 @@
           "id": "f1e4e891b82300630f6c5bca",
           "name": "Noah Malone",
           "position": "OF",
-          "role": "pitching",
-          "baseline": null,
-          "score": null,
-          "method": "unranked",
-          "history": []
-        },
-        {
-          "id": "a4f9d2e7d2760cf8ddea1358",
-          "name": "Will Kaczynski",
-          "position": "RHP",
           "role": "pitching",
           "baseline": null,
           "score": null,
