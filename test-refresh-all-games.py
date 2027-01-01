@@ -123,10 +123,12 @@ class Tests(unittest.TestCase):
         from copy import deepcopy
         rows=[]
         m.reviewed_opponents(rows,'2026-12-29')
-        self.assertEqual(len(rows),8)
+        self.assertEqual(len(rows),9)
         self.assertEqual([x['game_label'] for x in rows[:4]],['17:30 PT','12:00 PT','13:00 PT','13:00 PT'])
-        self.assertEqual(sum(x['team']=='sea' for x in rows),6)
-        rows.append(dict(rows[5],id='second',game_label='Game 2'))
+        self.assertEqual(sum(x['team']=='sea' for x in rows),7)
+        self.assertEqual([x['game_label'] for x in rows if x['date']=='2027-03-20'],['Game 1','Game 2'])
+        self.assertEqual(len({x['id'] for x in rows}),9)
+        self.assertEqual(next(x['game_label'] for x in rows if x['opponent']=='CSUN'),'17:00 PT')
         before=deepcopy(rows)
         m.reviewed_opponents(rows,'2026-12-29')
         self.assertEqual(rows,before)

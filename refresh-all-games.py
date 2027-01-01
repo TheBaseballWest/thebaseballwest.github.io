@@ -298,19 +298,33 @@ def apply_seattle_times(rows):
         r.update(game_label=entry[2]+' PT',time_source=entry[3])
 
 # Dated opponent listings, checked December 29. Times converted from Phoenix to Pacific.
-# New Mexico announced three games but dated only two. Never infer a DH slot.
+# The printable UNM schedule explicitly identifies Saturday as the doubleheader.
+UNM_DH='https://golobos.com/documents/16facfd0-b8c9-4376-ae60-5ab23bba4692.pdf'
 OPPONENT_DATES = (
     ('sea','Arizona State','away','https://thesundevils.com/sports/baseball/schedule',
      [('03-12','17:30 PT'),('03-13','12:00 PT'),('03-14','13:00 PT'),('03-15','13:00 PT')]),
     ('sea','New Mexico','home','https://golobos.com/sports/baseball/schedule',
      [('03-19',None),('03-20',None)]),
     ('usd','CSUN','home','https://gomatadors.com/sports/baseball/schedule/2027?grid=true',
-     [('02-27',None)]),
+     [('02-27','17:00 PT')]),
     ('usd','UC Riverside','home','https://gohighlanders.com/sports/baseball/schedule/2027?grid=true',
      [('02-28',None)]),
 )
 
 def reviewed_opponents(rows,day):
+    _reviewed_dates(rows,day)
+    games=[r for r in rows if r['team']=='sea' and r['date']=='2027-03-20']
+    if len(games)>2 or any(r['opponent']!='New Mexico' and r['opponent_key']!='other:newmexico' or r['site']!='home' for r in games):
+        raise ValueError('Seattle doubleheader conflict')
+    if len(games)==1 and day<='2027-03-20' and games[0]['status']=='scheduled':
+        first=games[0]
+        if first.get('game_label')=='Game 2':raise ValueError('Seattle game one missing')
+        if not first.get('game_label'):first.update(game_label='Game 1',source=UNM_DH)
+        rows.append(dict(id=digest(['sea','2027-03-20',first['opponent_key'],'DH2'])[:24],
+            team='sea',date='2027-03-20',opponent='New Mexico',opponent_key=first['opponent_key'],
+            site='home',source=UNM_DH,game_label='Game 2',scope='nonconference',status='scheduled'))
+
+def _reviewed_dates(rows,day):
     for team,name,site,url,slots in OPPONENT_DATES:
         op=opkey(name)
         for md,label in slots:
